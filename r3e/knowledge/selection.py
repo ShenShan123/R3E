@@ -33,6 +33,27 @@ Evidence grades, strongest first:
 Two selectors are provided for A/B evaluation: :class:`VerifiedBestSelector`
 (the method) and :class:`LastCandidateSelector` (the "keep the last edit"
 baseline that the failures above describe).
+
+Base revision
+-------------
+Written against ``a1f3d61`` (``ShenShan123/R3E`` ``main``). Only
+``r3e.protocol.hashing.hash_payload`` is imported from the rest of the package.
+
+Usage
+-----
+::
+
+    from r3e.knowledge import CandidateEvidence, VerifiedBestSelector
+
+    sel = VerifiedBestSelector()
+    for attempt in attempts:                      # one per repair round
+        decision = sel.observe(attempt)           # accepts / rolls back / reruns
+        if decision.action == "stop":
+            break
+    final = sel.finalize()                        # never an unverified candidate
+
+A runnable example is in ``examples/selection_demo.py``; tests are in
+``tests/test_candidate_selection.py`` (10 cases, no network).
 """
 from __future__ import annotations
 
