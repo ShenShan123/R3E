@@ -1,0 +1,183 @@
+Rank 1 (Suspicious: 1.0): Branch:  |f: fsm_16_buggy_1.v |l: 38 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 38 |h: testbench.DUT
+ep: 0; ef: 1; np: 2; nf: 0
+-----------------------------------------------------------------------------------
+Rank 2 (Suspicious: 1.0): Branch:  |f: fsm_16_buggy_1.v |l: 39 |n: 17 |page: v_branch/fsm_16 |o: if |S: 39-40 |h: testbench.DUT
+ep: 0; ef: 1; np: 2; nf: 0
+-----------------------------------------------------------------------------------
+Rank 3 (Suspicious: 1.0): Branch:  |f: fsm_16_buggy_1.v |l: 39 |n: 18 |page: v_branch/fsm_16 |o: else |S: 41-42 |h: testbench.DUT
+ep: 0; ef: 1; np: 2; nf: 0
+-----------------------------------------------------------------------------------
+Rank 4 (Suspicious: 1.0): Branch:  |f: fsm_16_buggy_1.v |l: 50 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 50 |h: testbench.DUT
+ep: 0; ef: 1; np: 2; nf: 0
+-----------------------------------------------------------------------------------
+Rank 5 (Suspicious: 1.0): Branch:  |f: fsm_16_buggy_1.v |l: 51 |n: 17 |page: v_branch/fsm_16 |o: if |S: 51-52 |h: testbench.DUT
+ep: 0; ef: 1; np: 2; nf: 0
+-----------------------------------------------------------------------------------
+Rank 6 (Suspicious: 1.0): Branch:  |f: fsm_16_buggy_1.v |l: 74 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 74 |h: testbench.DUT
+ep: 0; ef: 1; np: 2; nf: 0
+-----------------------------------------------------------------------------------
+Rank 7 (Suspicious: 1.0): Branch:  |f: fsm_16_buggy_1.v |l: 75 |n: 18 |page: v_branch/fsm_16 |o: else |S: 77,79 |h: testbench.DUT
+ep: 0; ef: 1; np: 2; nf: 0
+-----------------------------------------------------------------------------------
+Rank 8 (Suspicious: 0.7071067811865475): Branch:  |f: fsm_16_buggy_1.v |l: 33 |n: 17 |page: v_branch/fsm_16 |o: if |S: 33-34 |h: testbench.DUT
+ep: 1; ef: 1; np: 1; nf: 0
+-----------------------------------------------------------------------------------
+Rank 9 (Suspicious: 0.5773502691896258): Branch:  |f: fsm_16_buggy_1.v |l: 27 |n: 1 |page: v_line/fsm_16 |o: block |S: 27-28 |h: testbench.DUT
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 10 (Suspicious: 0.5773502691896258): Branch:  |f: fsm_16_buggy_1.v |l: 29 |n: 5 |page: v_branch/fsm_16 |o: if |S: 29-30 |h: testbench.DUT
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 11 (Suspicious: 0.5773502691896258): Branch:  |f: fsm_16_buggy_1.v |l: 29 |n: 6 |page: v_branch/fsm_16 |o: else |S: 31 |h: testbench.DUT
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 12 (Suspicious: 0.5773502691896258): Branch:  |f: fsm_16_buggy_1.v |l: 32 |n: 13 |page: v_line/fsm_16 |o: elsif |S: 32 |h: testbench.DUT
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 13 (Suspicious: 0.5773502691896258): Branch:  |f: testbench.sv |l: 18 |n: 11 |page: v_line/testbench |o: block |S: 18-20 |h: testbench
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 14 (Suspicious: 0.5773502691896258): Branch:  |f: testbench.sv |l: 25 |n: 5 |page: v_line/testbench |o: block |S: 25,27,38-39 |h: testbench
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 15 (Suspicious: 0.5773502691896258): Branch:  |f: testbench.sv |l: 28 |n: 10 |page: v_branch/testbench |o: else |h: testbench
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 16 (Suspicious: 0.5773502691896258): Branch:  |f: testbench.sv |l: 34 |n: 9 |page: v_line/testbench |o: block |S: 34-36 |h: testbench
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 17 (Suspicious: 0.5773502691896258): Branch:  |f: testbench.sv |l: 46 |n: 8 |page: v_branch/testbench |o: else |h: testbench
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 18 (Suspicious: 0.5773502691896258): Branch:  |f: testbench.sv |l: 52 |n: 7 |page: v_line/testbench |o: block |S: 52-54 |h: testbench
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 19 (Suspicious: 0.5773502691896258): Branch:  |f: testbench.sv |l: 61 |n: 7 |page: v_line/testbench |o: block |S: 61 |h: testbench
+ep: 2; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 20 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 100 |n: 17 |page: v_branch/fsm_16 |o: if |S: 100-101 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 21 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 100 |n: 18 |page: v_branch/fsm_16 |o: else |S: 102-103 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 22 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 105 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 105 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 23 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 106 |n: 17 |page: v_branch/fsm_16 |o: if |S: 106-107 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 24 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 106 |n: 18 |page: v_branch/fsm_16 |o: else |S: 108-109 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 25 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 111 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 111 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 26 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 112 |n: 17 |page: v_branch/fsm_16 |o: if |S: 112-113 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 27 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 112 |n: 18 |page: v_branch/fsm_16 |o: else |S: 114-115 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 28 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 117 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 117 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 29 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 118 |n: 17 |page: v_branch/fsm_16 |o: if |S: 118-119 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 30 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 118 |n: 18 |page: v_branch/fsm_16 |o: else |S: 120-121 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 31 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 124 |n: 17 |page: v_line/fsm_16 |o: if |S: 124-125 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 32 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 124 |n: 18 |page: v_line/fsm_16 |o: else |S: 126-127 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 33 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 33 |n: 18 |page: v_branch/fsm_16 |o: else |S: 35-36 |h: testbench.DUT
+ep: 2; ef: 0; np: 0; nf: 1
+-----------------------------------------------------------------------------------
+Rank 34 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 44 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 44 |h: testbench.DUT
+ep: 2; ef: 0; np: 0; nf: 1
+-----------------------------------------------------------------------------------
+Rank 35 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 45 |n: 17 |page: v_branch/fsm_16 |o: if |S: 45-46 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 36 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 45 |n: 18 |page: v_branch/fsm_16 |o: else |S: 47-48 |h: testbench.DUT
+ep: 2; ef: 0; np: 0; nf: 1
+-----------------------------------------------------------------------------------
+Rank 37 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 51 |n: 18 |page: v_branch/fsm_16 |o: else |S: 53-54 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 38 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 56 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 56 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 39 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 57 |n: 17 |page: v_branch/fsm_16 |o: if |S: 57-58 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 40 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 57 |n: 18 |page: v_branch/fsm_16 |o: else |S: 59-60 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 41 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 62 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 62 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 42 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 63 |n: 17 |page: v_branch/fsm_16 |o: if |S: 63-64 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 43 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 63 |n: 18 |page: v_branch/fsm_16 |o: else |S: 65-66 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 44 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 68 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 68 |h: testbench.DUT
+ep: 2; ef: 0; np: 0; nf: 1
+-----------------------------------------------------------------------------------
+Rank 45 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 69 |n: 17 |page: v_branch/fsm_16 |o: if |S: 69-70 |h: testbench.DUT
+ep: 2; ef: 0; np: 0; nf: 1
+-----------------------------------------------------------------------------------
+Rank 46 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 69 |n: 18 |page: v_branch/fsm_16 |o: else |S: 71-72 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 47 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 75 |n: 17 |page: v_branch/fsm_16 |o: if |S: 75-76 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 48 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 81 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 81 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 49 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 82 |n: 17 |page: v_branch/fsm_16 |o: if |S: 82-83 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 50 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 82 |n: 18 |page: v_branch/fsm_16 |o: else |S: 84-85 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 51 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 87 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 87 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 52 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 88 |n: 17 |page: v_branch/fsm_16 |o: if |S: 88-89 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 53 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 88 |n: 18 |page: v_branch/fsm_16 |o: else |S: 90-91 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 54 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 93 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 93 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 55 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 94 |n: 17 |page: v_branch/fsm_16 |o: if |S: 94-95 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 56 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 94 |n: 18 |page: v_branch/fsm_16 |o: else |S: 96-97 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 57 (Suspicious: 0): Branch:  |f: fsm_16_buggy_1.v |l: 99 |n: 18 |page: v_line/fsm_16 |o: elsif |S: 99 |h: testbench.DUT
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 58 (Suspicious: 0): Branch:  |f: testbench.sv |l: 28 |n: 9 |page: v_branch/testbench |o: if |S: 28-30 |h: testbench
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 59 (Suspicious: 0): Branch:  |f: testbench.sv |l: 43 |n: 5 |page: v_line/testbench |o: block |S: 43,45,50-51 |h: testbench
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 60 (Suspicious: 0): Branch:  |f: testbench.sv |l: 46 |n: 7 |page: v_branch/testbench |o: if |S: 46-48 |h: testbench
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------
+Rank 61 (Suspicious: 0): Branch:  |f: testbench.sv |l: 59 |n: 5 |page: v_line/testbench |o: block |S: 59-60 |h: testbench
+ep: 0; ef: 0; np: 2; nf: 1
+-----------------------------------------------------------------------------------

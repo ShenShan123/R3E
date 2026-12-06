@@ -1,0 +1,6 @@
+Benchmark cases: 10 (ALU 4, Counter 3, FSM 3)
+Wit-HW iterations: 10
+Tarsel delta_F: 2
+Tarsel delta_f: 1
+Per-case timeout: 180 seconds
+Shared input: each tool receives the same bug-info JSON and its configured initial bug-trigger input.

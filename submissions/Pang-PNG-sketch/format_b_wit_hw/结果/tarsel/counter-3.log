@@ -1,0 +1,29 @@
+Compiling correct design...
+Simulating correct design...
+Compiling buggy design...
+Simulating buggy design...
+Tarsel sampled input files:
+['example/formal_10_iter10/tarsel/counter-3/inputs/input_end-time=3.txt', 'example/formal_10_iter10/tarsel/counter-3/inputs/input_end-time=4.txt', 'example/formal_10_iter10/tarsel/counter-3/inputs/input_end-time=5.txt', 'example/formal_10_iter10/tarsel/counter-3/inputs/input_end-time=6.txt']
+=== Coverage Matrix ===
+[[3, 1, 2, 0, 0, 3, 1, 1, 1, 0, 3, 0, 0, 1, 3, 0, 6], [1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2], [1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2], [1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2]]
+=== Error Matrix ===
+[False, False, True, True]
+Rank 1 (Suspicious: 2.8284271247461903): Branch:  |f: first_counter_overflow_buggy_3.v |l: 43 |n: 10 |page: v_branch/first_counter |o: if |S: 43-44 |h: testbench.DUT
+Rank 2 (Suspicious: 0.0): Branch:  |f: first_counter_overflow_buggy_3.v |l: 34 |n: 1 |page: v_line/first_counter |o: block |S: 34-35 |h: testbench.DUT
+Rank 3 (Suspicious: 0.0): Branch:  |f: first_counter_overflow_buggy_3.v |l: 38 |n: 5 |page: v_line/first_counter |o: elsif |S: 38,40 |h: testbench.DUT
+Rank 4 (Suspicious: 0.0): Branch:  |f: first_counter_overflow_buggy_3.v |l: 43 |n: 11 |page: v_branch/first_counter |o: else |h: testbench.DUT
+Rank 5 (Suspicious: 0.0): Branch:  |f: first_counter_overflow_buggy_3.v |l: 48 |n: 5 |page: v_branch/first_counter |o: if |S: 48-50 |h: testbench.DUT
+Rank 6 (Suspicious: 0.0): Branch:  |f: first_counter_overflow_buggy_3.v |l: 48 |n: 6 |page: v_branch/first_counter |o: else |h: testbench.DUT
+Rank 7 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 19 |n: 11 |page: v_line/testbench |o: block |S: 19-21 |h: testbench
+Rank 8 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 26 |n: 5 |page: v_line/testbench |o: block |S: 26,28,39-40 |h: testbench
+Rank 9 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 29 |n: 10 |page: v_branch/testbench |o: else |h: testbench
+Rank 10 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 29 |n: 9 |page: v_branch/testbench |o: if |S: 29-31 |h: testbench
+Rank 11 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 35 |n: 9 |page: v_line/testbench |o: block |S: 35-37 |h: testbench
+Rank 12 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 44 |n: 5 |page: v_line/testbench |o: block |S: 44,46,51-52 |h: testbench
+Rank 13 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 47 |n: 7 |page: v_branch/testbench |o: if |S: 47-49 |h: testbench
+Rank 14 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 47 |n: 8 |page: v_branch/testbench |o: else |h: testbench
+Rank 15 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 53 |n: 7 |page: v_line/testbench |o: block |S: 53-55 |h: testbench
+Rank 16 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 60 |n: 5 |page: v_line/testbench |o: block |S: 60-61 |h: testbench
+Rank 17 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 62 |n: 7 |page: v_line/testbench |o: block |S: 62 |h: testbench
+Tarsel time: 28.64
+Tarsel artifacts: example/formal_10_iter10/tarsel

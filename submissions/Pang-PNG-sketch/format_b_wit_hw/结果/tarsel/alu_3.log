@@ -1,0 +1,39 @@
+Compiling correct design...
+Simulating correct design...
+Compiling buggy design...
+Simulating buggy design...
+Tarsel sampled input files:
+['example/formal_10_iter10/tarsel/alu_3/inputs/input_end-time=1.txt', 'example/formal_10_iter10/tarsel/alu_3/inputs/input_end-time=2.txt', 'example/formal_10_iter10/tarsel/alu_3/inputs/input_end-time=3.txt', 'example/formal_10_iter10/tarsel/alu_3/inputs/input_end-time=4.txt']
+=== Coverage Matrix ===
+[[5, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 0, 1, 1, 1, 0, 1, 0, 0, 1, 1, 0, 2], [4, -2, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, -2, -2, 6, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2], [4, 6, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 6, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2], [4, -2, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2]]
+=== Error Matrix ===
+[False, True, False, False]
+Rank 1 (Suspicious: 1.7320508075688772): Branch:  |f: alu_buggy_3.v |l: 25 |n: 5 |page: v_branch/alu |o: if |S: 25-26 |h: testbench.DUT
+Rank 2 (Suspicious: 1.4142135623730951): Branch:  |f: alu_buggy_3.v |l: 10 |n: 1 |page: v_line/alu |o: block |S: 10-11 |h: testbench.DUT
+Rank 3 (Suspicious: 1.4142135623730951): Branch:  |f: testbench.sv |l: 32 |n: 9 |page: v_line/testbench |o: block |S: 32-34 |h: testbench
+Rank 4 (Suspicious: 1.4142135623730951): Branch:  |f: testbench.sv |l: 50 |n: 7 |page: v_line/testbench |o: block |S: 50-52 |h: testbench
+Rank 5 (Suspicious: 1.4142135623730951): Branch:  |f: testbench.sv |l: 59 |n: 7 |page: v_line/testbench |o: block |S: 59 |h: testbench
+Rank 6 (Suspicious: 1.0): Branch:  |f: alu_buggy_3.v |l: 13 |n: 16 |page: v_line/alu |o: case |S: 13 |h: testbench.DUT
+Rank 7 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 12 |n: 16 |page: v_line/alu |o: case |S: 12 |h: testbench.DUT
+Rank 8 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 14 |n: 16 |page: v_line/alu |o: case |S: 14 |h: testbench.DUT
+Rank 9 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 15 |n: 16 |page: v_line/alu |o: case |S: 15 |h: testbench.DUT
+Rank 10 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 16 |n: 16 |page: v_line/alu |o: case |S: 16 |h: testbench.DUT
+Rank 11 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 17 |n: 16 |page: v_line/alu |o: case |S: 17 |h: testbench.DUT
+Rank 12 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 18 |n: 16 |page: v_line/alu |o: case |S: 18 |h: testbench.DUT
+Rank 13 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 19 |n: 16 |page: v_line/alu |o: case |S: 19 |h: testbench.DUT
+Rank 14 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 20 |n: 16 |page: v_line/alu |o: case |S: 20 |h: testbench.DUT
+Rank 15 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 21 |n: 16 |page: v_line/alu |o: case |S: 21 |h: testbench.DUT
+Rank 16 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 22 |n: 9 |page: v_line/alu |o: case |S: 22 |h: testbench.DUT
+Rank 17 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 25 |n: 6 |page: v_branch/alu |o: else |S: 28 |h: testbench.DUT
+Rank 18 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 30 |n: 5 |page: v_branch/alu |o: if |S: 30,32 |h: testbench.DUT
+Rank 19 (Suspicious: 0.0): Branch:  |f: alu_buggy_3.v |l: 30 |n: 6 |page: v_branch/alu |o: else |S: 34 |h: testbench.DUT
+Rank 20 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 16 |n: 7 |page: v_line/testbench |o: block |S: 16-18 |h: testbench
+Rank 21 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 23 |n: 5 |page: v_line/testbench |o: block |S: 23,25,36-37 |h: testbench
+Rank 22 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 26 |n: 10 |page: v_branch/testbench |o: else |h: testbench
+Rank 23 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 26 |n: 9 |page: v_branch/testbench |o: if |S: 26-28 |h: testbench
+Rank 24 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 41 |n: 5 |page: v_line/testbench |o: block |S: 41,43,48-49 |h: testbench
+Rank 25 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 44 |n: 7 |page: v_branch/testbench |o: if |S: 44-46 |h: testbench
+Rank 26 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 44 |n: 8 |page: v_branch/testbench |o: else |h: testbench
+Rank 27 (Suspicious: 0.0): Branch:  |f: testbench.sv |l: 57 |n: 5 |page: v_line/testbench |o: block |S: 57-58 |h: testbench
+Tarsel time: 28.63
+Tarsel artifacts: example/formal_10_iter10/tarsel

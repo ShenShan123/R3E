@@ -1,0 +1,17 @@
+diff --git a/case_manifest.tsv b/case_manifest.tsv
+new file mode 100644
+index 0000000..234962a
+--- /dev/null
++++ b/case_manifest.tsv
+@@ -0,0 +1,11 @@
++design_id	bug_id	case_info	correct_rtl	buggy_rtl	testbench	bug_trigger_input	sequential	included	note
++alu	alu_1	buggy_designs/alu/bug-info-1.json	buggy_designs/alu/alu.v	buggy_designs/alu/alu_buggy_1.v	buggy_designs/alu/alu_tb.sv	buggy_designs/alu/bug_trigger_input_1.txt	false	yes	fixed before running
++alu	alu_2	buggy_designs/alu/bug-info-2.json	buggy_designs/alu/alu.v	buggy_designs/alu/alu_buggy_2.v	buggy_designs/alu/alu_tb.sv	buggy_designs/alu/bug_trigger_input_1.txt	false	yes	fixed before running
++alu	alu_3	buggy_designs/alu/bug-info-3.json	buggy_designs/alu/alu.v	buggy_designs/alu/alu_buggy_3.v	buggy_designs/alu/alu_tb.sv	buggy_designs/alu/bug_trigger_input_2.txt	false	yes	fixed before running
++alu	alu_4	buggy_designs/alu/bug-info-4.json	buggy_designs/alu/alu.v	buggy_designs/alu/alu_buggy_4.v	buggy_designs/alu/alu_tb.sv	buggy_designs/alu/bug_trigger_input_2.txt	false	yes	fixed before running
++counter	counter-1	buggy_designs/counter/bug-info-1.json	buggy_designs/counter/first_counter_overflow.v	buggy_designs/counter/first_counter_overflow_buggy_1.v	buggy_designs/counter/first_counter_overflow_tb.sv	buggy_designs/counter/bug_trigger_input_1.txt	true	yes	fixed before running
++counter	counter-2	buggy_designs/counter/bug-info-2.json	buggy_designs/counter/first_counter_overflow.v	buggy_designs/counter/first_counter_overflow_buggy_2.v	buggy_designs/counter/first_counter_overflow_tb.sv	buggy_designs/counter/bug_trigger_input_2.txt	true	yes	fixed before running
++counter	counter-3	buggy_designs/counter/bug-info-3.json	buggy_designs/counter/first_counter_overflow.v	buggy_designs/counter/first_counter_overflow_buggy_3.v	buggy_designs/counter/first_counter_overflow_tb.sv	buggy_designs/counter/bug_trigger_input_3.txt	true	yes	fixed before running
++fsm_16	fsm_16-1	buggy_designs/fsm_16/bug-info-1.json	buggy_designs/fsm_16/fsm_16.v	buggy_designs/fsm_16/fsm_16_buggy_1.v	buggy_designs/fsm_16/fsm_16_tb.sv	buggy_designs/fsm_16/bug_trigger_input_1.txt	true	yes	fixed before running
++fsm_16	fsm_16-2	buggy_designs/fsm_16/bug-info-2.json	buggy_designs/fsm_16/fsm_16.v	buggy_designs/fsm_16/fsm_16_buggy_2.v	buggy_designs/fsm_16/fsm_16_tb.sv	buggy_designs/fsm_16/bug_trigger_input_2.txt	true	yes	fixed before running
++fsm_16	fsm_16-3	buggy_designs/fsm_16/bug-info-3.json	buggy_designs/fsm_16/fsm_16.v	buggy_designs/fsm_16/fsm_16_buggy_3.v	buggy_designs/fsm_16/fsm_16_tb.sv	buggy_designs/fsm_16/bug_trigger_input_3.txt	true	yes	fixed before running
