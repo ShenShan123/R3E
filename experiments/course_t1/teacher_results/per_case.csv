@@ -1,0 +1,13 @@
+case_id,design,evidence_status,evidence_s,label_in_candidates,tarsel_status,tarsel_rank,tarsel_top1,tarsel_top5,tarsel_rank_ms,tarsel_total_s
+decoder_3_to_8-1,decoder_3_to_8,ok,19.05538271,True,ok,1,True,True,0.68788,19.05607059
+decoder_3_to_8-2,decoder_3_to_8,ok,20.423384002,True,ok,1,True,True,1.1139,20.424497902
+decoder_3_to_8-3,decoder_3_to_8,ok,21.89499094,True,ok,1,True,True,0.894267,21.895885207
+alu-1,alu,ok,21.289491469,True,ok,4,False,True,0.902208,21.290393677
+alu-2,alu,ok,21.960113725,True,ok,1,True,True,0.896081,21.961009806
+alu-3,alu,ok,21.229657395,False,ok,,False,False,1.022416,21.230679811
+counter-1,counter,ok,22.460575928,False,ok,,False,False,0.775301,22.461351229
+counter-2,counter,ok,20.139465091,False,ok,,False,False,0.740154,20.140205245
+counter-3,counter,ok,18.906917361,False,ok,,False,False,0.716963,18.907634324
+fsm_16-1,fsm_16,ok,18.555083279,False,ok,,False,False,0.836175,18.555919454
+fsm_16-2,fsm_16,ok,18.351033491,False,ok,,False,False,0.83115,18.351864641
+fsm_16-3,fsm_16,ok,18.60616098,True,ok,30,False,False,0.816661,18.606977641

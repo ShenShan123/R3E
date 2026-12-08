@@ -1,0 +1,63 @@
+Rank 1 (Suspicious: 1.0): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 20 |n: 18 |page: v_line/decoder_3to8 |o: case |S: 20 |h: testbench.DUT
+ep: 0; ef: 1; np: 10; nf: 0
+-----------------------------------------------------------------------------------
+Rank 2 (Suspicious: 0.35355339059327373): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 24 |n: 18 |page: v_line/decoder_3to8 |o: case |S: 24 |h: testbench.DUT
+ep: 7; ef: 1; np: 3; nf: 0
+-----------------------------------------------------------------------------------
+Rank 3 (Suspicious: 0.3333333333333333): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 22 |n: 18 |page: v_line/decoder_3to8 |o: case |S: 22 |h: testbench.DUT
+ep: 8; ef: 1; np: 2; nf: 0
+-----------------------------------------------------------------------------------
+Rank 4 (Suspicious: 0.31622776601683794): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 25 |n: 18 |page: v_line/decoder_3to8 |o: case |S: 25 |h: testbench.DUT
+ep: 9; ef: 1; np: 1; nf: 0
+-----------------------------------------------------------------------------------
+Rank 5 (Suspicious: 0.30151134457776363): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 17 |n: 5 |page: v_line/decoder_3to8 |o: block |S: 17-19 |h: testbench.DUT
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 6 (Suspicious: 0.30151134457776363): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 26 |n: 18 |page: v_line/decoder_3to8 |o: case |S: 26 |h: testbench.DUT
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 7 (Suspicious: 0.30151134457776363): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 28 |n: 11 |page: v_line/decoder_3to8 |o: case |S: 28 |h: testbench.DUT
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 8 (Suspicious: 0.30151134457776363): Branch:  |f: testbench.sv |l: 15 |n: 7 |page: v_line/testbench |o: block |S: 15-17 |h: testbench
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 9 (Suspicious: 0.30151134457776363): Branch:  |f: testbench.sv |l: 22 |n: 5 |page: v_line/testbench |o: block |S: 22,24,35-36 |h: testbench
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 10 (Suspicious: 0.30151134457776363): Branch:  |f: testbench.sv |l: 25 |n: 10 |page: v_branch/testbench |o: else |h: testbench
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 11 (Suspicious: 0.30151134457776363): Branch:  |f: testbench.sv |l: 31 |n: 9 |page: v_line/testbench |o: block |S: 31-33 |h: testbench
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 12 (Suspicious: 0.30151134457776363): Branch:  |f: testbench.sv |l: 43 |n: 8 |page: v_branch/testbench |o: else |h: testbench
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 13 (Suspicious: 0.30151134457776363): Branch:  |f: testbench.sv |l: 49 |n: 7 |page: v_line/testbench |o: block |S: 49-51 |h: testbench
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 14 (Suspicious: 0.30151134457776363): Branch:  |f: testbench.sv |l: 58 |n: 7 |page: v_line/testbench |o: block |S: 58 |h: testbench
+ep: 10; ef: 1; np: 0; nf: 0
+-----------------------------------------------------------------------------------
+Rank 15 (Suspicious: 0): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 21 |n: 18 |page: v_line/decoder_3to8 |o: case |S: 21 |h: testbench.DUT
+ep: 3; ef: 0; np: 7; nf: 1
+-----------------------------------------------------------------------------------
+Rank 16 (Suspicious: 0): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 23 |n: 18 |page: v_line/decoder_3to8 |o: case |S: 23 |h: testbench.DUT
+ep: 3; ef: 0; np: 7; nf: 1
+-----------------------------------------------------------------------------------
+Rank 17 (Suspicious: 0): Branch:  |f: decoder_3_to_8_buggy_1.v |l: 27 |n: 18 |page: v_line/decoder_3to8 |o: case |S: 27 |h: testbench.DUT
+ep: 2; ef: 0; np: 8; nf: 1
+-----------------------------------------------------------------------------------
+Rank 18 (Suspicious: 0): Branch:  |f: testbench.sv |l: 25 |n: 9 |page: v_branch/testbench |o: if |S: 25-27 |h: testbench
+ep: 0; ef: 0; np: 10; nf: 1
+-----------------------------------------------------------------------------------
+Rank 19 (Suspicious: 0): Branch:  |f: testbench.sv |l: 40 |n: 5 |page: v_line/testbench |o: block |S: 40,42,47-48 |h: testbench
+ep: 0; ef: 0; np: 10; nf: 1
+-----------------------------------------------------------------------------------
+Rank 20 (Suspicious: 0): Branch:  |f: testbench.sv |l: 43 |n: 7 |page: v_branch/testbench |o: if |S: 43-45 |h: testbench
+ep: 0; ef: 0; np: 10; nf: 1
+-----------------------------------------------------------------------------------
+Rank 21 (Suspicious: 0): Branch:  |f: testbench.sv |l: 56 |n: 5 |page: v_line/testbench |o: block |S: 56-57 |h: testbench
+ep: 0; ef: 0; np: 10; nf: 1
+-----------------------------------------------------------------------------------

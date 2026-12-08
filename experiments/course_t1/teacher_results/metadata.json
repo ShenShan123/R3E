@@ -1,0 +1,50 @@
+{
+  "python": "3.11.6",
+  "verilator": "Verilator 5.035 devel rev v5.034-106-ge6a997e31",
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "make": "GNU Make 4.3",
+  "os": "Ubuntu 22.04.5 LTS",
+  "machine": "x86_64",
+  "jobs": 1,
+  "wit_hw_commit": "0ac47ed716e9a40b30de6a42f0a19a82ef51ed15",
+  "r3e_feedback_commit": "03440711708b5fa419f40ebb71db95e97dc703b6",
+  "model_calls": 0,
+  "split": "public",
+  "action": "baseline",
+  "implementation": null,
+  "config": {
+    "wit_hw_commit": "0ac47ed716e9a40b30de6a42f0a19a82ef51ed15",
+    "r3e_feedback_commit": "03440711708b5fa419f40ebb71db95e97dc703b6",
+    "delta_F": 2,
+    "delta_f": 1,
+    "top_k": 5,
+    "case_timeout_s": 180,
+    "rank_timeout_s": 5,
+    "rank_trials": 3,
+    "smoke_case": "decoder_3_to_8-1",
+    "wit_hw_sha256": {
+      "tarsel/Input_Generator_Verilator.py": "6f76878b11d8611e093951aad389b7320a4bf40cfedeb930dc434418e95b85db",
+      "tarsel/Input_Simulator_Verilator.py": "141c2ac04489831ad3c43ad56bb50b8298ee0c4077a2c55adefacddecd1e8801",
+      "tarsel/Tarsel_Bug_Loc_Verilator.py": "6c7de675ffd196eac283d9e5727082cd24251b781ab6651404e86cc44a2234b4",
+      "tarsel/run.py": "08ed7ea1ff252a59fb22a7b6dc41dc8c94caec2119f2568589807283f8368c08",
+      "tarsel/run_script.py": "46aa759df12d2bcbc86dd6b4218bff4ad5392f272f4aa46d2aacea12b801433a",
+      "simulator/run_verilator.py": "0a586620d88765590004ff9b7a7f59b96fd8647444f224751d2dc0013f071433",
+      "simulator/vcdvcd/__init__.py": "d4804d660b4b0470f7d6463203c5c1431a0147ec7bcebc2a38f9c1d577f9ffb8",
+      "simulator/vcdvcd/vcdvcd.py": "50620aa36e5000f9676124a502bfd83c744b75e12c35c569482da98628386aef",
+      "simulator/verilator_coverage.py": "b3f0485bf7075fa199b746b84d7396a0e0946bcb405dc66c3023eca6f4c09d33",
+      "simulator/verilator_vcd.py": "db453fce76d462035f40f48c70759659c52c0d9ee054a90c68337ecc7aeba4bc",
+      "withw/Fuzz_Bug_Loc.py": "b9d55a7850a46ce0d11e4baf861bebb11e8fda48ff408f58c59a0db09cba8dba",
+      "withw/Fuzz_Engine.py": "9f87ea55ffc7a94b99764ff7826992b58af11a00e2e6a28679c7380b5485dfe2",
+      "withw/Init_Input_Simulator.py": "b927cbc116a75931fc120aa27add2b45c3964acc755631ea3a0909b4ec61c45f",
+      "withw/Seed.py": "35dc1e4d9e5e52cb784dda84948418737b501ac4834eb52b0e7bc689bc01f617",
+      "withw/run.py": "f54d38c49ea570a627ce147ce3a4186376def38dca1814de1fd8c424379e491b",
+      "withw/run_script.py": "aa2ced2e52063681c5530f815d8d386435eac2925915328127cd107b30e3c1c6",
+      "withw/run_script_parallel.py": "98445b70af7dc2c31f41698434df2947bbe32e4736bcc3b67149e61bd5a14048"
+    },
+    "r3e_feedback_sha256": {
+      "r3e/knowledge/feedback.py": "c77c41711e6f52c889909b83c0fddc5cc745fa7b8a95ae9dab330613db610fc4",
+      "r3e/knowledge/schema.py": "448e336790ca64540dac81e5744f358af73453fe2b3054a49dfab7804c0c6c16",
+      "r3e/protocol/hashing.py": "47b9ff6177dd7bc9b96f144551ea307c7bd828b593d1cd70170ea0cae4a01947"
+    }
+  }
+}

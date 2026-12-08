@@ -1,0 +1,42 @@
+{
+  "designs": 1,
+  "labels_representable": 2,
+  "methods": {
+    "tarsel": {
+      "top1": 2,
+      "top5": 2,
+      "denominator": 2,
+      "statuses": {
+        "ok": 2
+      },
+      "total_s": 37.716835619,
+      "median_case_s": 18.8584178095,
+      "median_rank_ms": 0.7044945
+    },
+    "student": {
+      "top1": 0,
+      "top5": 2,
+      "denominator": 2,
+      "statuses": {
+        "ok": 2
+      },
+      "total_s": 37.718487207,
+      "median_case_s": 18.8592436035,
+      "median_rank_ms": 1.5302885
+    }
+  },
+  "comparison": {
+    "new_top5_hits": [],
+    "lost_top5_hits": [],
+    "new_top1_hits": [],
+    "lost_top1_hits": [
+      "decoder_3_to_8-1",
+      "decoder_3_to_8-2"
+    ],
+    "paired_timing_cases": 2,
+    "paired_tarsel_rank_ms": 1.408989,
+    "paired_student_rank_ms": 3.060577,
+    "wins_accuracy": false,
+    "wins_latency": false
+  }
+}

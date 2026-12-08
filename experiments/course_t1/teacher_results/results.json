@@ -1,0 +1,1190 @@
+[
+  {
+    "case_id": "decoder_3_to_8-1",
+    "evidence_ns": 19055382710,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 21
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 22
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 23
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 24
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 26
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 28
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 21
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 22
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 23
+        }
+      ],
+      "rank_ns": 687880,
+      "rank_trial_ns": [
+        729297,
+        686186,
+        687880
+      ],
+      "total_ns": 19056070590
+    }
+  },
+  {
+    "case_id": "decoder_3_to_8-2",
+    "evidence_ns": 20423384002,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 21
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 22
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 23
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 24
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 26
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 28
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 21
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 22
+        }
+      ],
+      "rank_ns": 1113900,
+      "rank_trial_ns": [
+        682636,
+        1195069,
+        1113900
+      ],
+      "total_ns": 20424497902
+    }
+  },
+  {
+    "case_id": "decoder_3_to_8-3",
+    "evidence_ns": 21894990940,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 23
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 21
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 22
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 24
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 26
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 28
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 23
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 21
+        },
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 22
+        }
+      ],
+      "rank_ns": 894267,
+      "rank_trial_ns": [
+        765501,
+        894267,
+        951618
+      ],
+      "total_ns": 21895885207
+    }
+  },
+  {
+    "case_id": "alu-1",
+    "evidence_ns": 21289491469,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 10
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 30
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 12
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 13
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 14
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 15
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 16
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 18
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 19
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 21
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 22
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 10
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 30
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 12
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 13
+        }
+      ],
+      "rank_ns": 902208,
+      "rank_trial_ns": [
+        1055229,
+        902208,
+        877047
+      ],
+      "total_ns": 21290393677
+    }
+  },
+  {
+    "case_id": "alu-2",
+    "evidence_ns": 21960113725,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 22
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 10
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 30
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 12
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 13
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 14
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 15
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 16
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 18
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 19
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 21
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 22
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 10
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 30
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 12
+        }
+      ],
+      "rank_ns": 896081,
+      "rank_trial_ns": [
+        911191,
+        896081,
+        755248
+      ],
+      "total_ns": 21961009806
+    }
+  },
+  {
+    "case_id": "alu-3",
+    "evidence_ns": 21229657395,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 10
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 13
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 12
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 14
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 15
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 16
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 17
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 18
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 19
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 20
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 21
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 22
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 30
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 25
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 10
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 13
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 12
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 14
+        }
+      ],
+      "rank_ns": 1022416,
+      "rank_trial_ns": [
+        777254,
+        1168433,
+        1022416
+      ],
+      "total_ns": 21230679811
+    }
+  },
+  {
+    "case_id": "counter-1",
+    "evidence_ns": 22460575928,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 34
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 43
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 47
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 38
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 34
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 43
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 47
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 38
+        }
+      ],
+      "rank_ns": 775301,
+      "rank_trial_ns": [
+        775301,
+        801990,
+        655480
+      ],
+      "total_ns": 22461351229
+    }
+  },
+  {
+    "case_id": "counter-2",
+    "evidence_ns": 20139465091,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 34
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 43
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 48
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 38
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 34
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 43
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 48
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 38
+        }
+      ],
+      "rank_ns": 740154,
+      "rank_trial_ns": [
+        740154,
+        1031795,
+        703323
+      ],
+      "total_ns": 20140205245
+    }
+  },
+  {
+    "case_id": "counter-3",
+    "evidence_ns": 18906917361,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 43
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 34
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 38
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 48
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 43
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 34
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 38
+        },
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 48
+        }
+      ],
+      "rank_ns": 716963,
+      "rank_trial_ns": [
+        693992,
+        717594,
+        716963
+      ],
+      "total_ns": 18907634324
+    }
+  },
+  {
+    "case_id": "fsm_16-1",
+    "evidence_ns": 18555083279,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 39
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 29
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 38
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 100
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 105
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 106
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 111
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 112
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 117
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 118
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 124
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 32
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 33
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 44
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 45
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 50
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 51
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 56
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 57
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 62
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 63
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 68
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 69
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 74
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 75
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 81
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 82
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 87
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 88
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 93
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 94
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 99
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 39
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 29
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 38
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 100
+        }
+      ],
+      "rank_ns": 836175,
+      "rank_trial_ns": [
+        836175,
+        865164,
+        826601
+      ],
+      "total_ns": 18555919454
+    }
+  },
+  {
+    "case_id": "fsm_16-2",
+    "evidence_ns": 18351033491,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 68
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 69
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 29
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 105
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 106
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 111
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 112
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 117
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 118
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 124
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 32
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 33
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 38
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 39
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 44
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 45
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 50
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 51
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 56
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 57
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 62
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 63
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 74
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 75
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 80
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 81
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 86
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 87
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 92
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 93
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 98
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 99
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 68
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 69
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 29
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 105
+        }
+      ],
+      "rank_ns": 831150,
+      "rank_trial_ns": [
+        831150,
+        844800,
+        825995
+      ],
+      "total_ns": 18351864641
+    }
+  },
+  {
+    "case_id": "fsm_16-3",
+    "evidence_ns": 18606160980,
+    "evidence_status": "ok",
+    "tarsel": {
+      "status": "ok",
+      "positions": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 50
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 51
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 29
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 100
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 105
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 106
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 111
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 112
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 117
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 118
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 124
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 32
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 33
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 38
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 39
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 44
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 45
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 56
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 57
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 62
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 63
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 68
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 69
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 74
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 75
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 80
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 81
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 86
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 88
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 93
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 94
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 99
+        }
+      ],
+      "top_positions": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 50
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 51
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 27
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 29
+        },
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 100
+        }
+      ],
+      "rank_ns": 816661,
+      "rank_trial_ns": [
+        816661,
+        784772,
+        830145
+      ],
+      "total_ns": 18606977641
+    }
+  }
+]

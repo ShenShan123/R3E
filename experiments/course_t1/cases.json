@@ -1,0 +1,322 @@
+{
+  "split": "public",
+  "cases": [
+    {
+      "id": "decoder_3_to_8-1",
+      "design": "decoder_3_to_8",
+      "bug_index": 1,
+      "case_info": "buggy_designs/decoder_3_to_8/bug-info-1.json",
+      "buggy_design": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+      "correct_design": "buggy_designs/decoder_3_to_8/decoder_3_to_8.v",
+      "testbench": "buggy_designs/decoder_3_to_8/decoder_3_to_8_tb.sv",
+      "bug_trigger_input": "buggy_designs/decoder_3_to_8/bug_trigger_input_1.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/decoder_3_to_8/bug-info-1.json": "077fcc822428df365da71b453a90ccbb6c5645526c8000dfe530c2223018100d",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v": "500aec0d77c612e72c7fb42038e102c77c5bf3bb0c704b046b0a82f83b6448f9",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8.v": "86f6f223468f6fefb6a6207b34c20af317aaad8da357f2194dd4dfb8b5bb7143",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8_tb.sv": "a6bea4320d635dac9bacef9ed673c0c385836008a182f544c8e93b172d3b6df0",
+        "buggy_designs/decoder_3_to_8/bug_trigger_input_1.txt": "55fae1cc6110b9af56644a9fdbedb5c895c26dfbaf5422236014f695a94f660a"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_1.v",
+          "line": 20,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "decoder_3_to_8-2",
+      "design": "decoder_3_to_8",
+      "bug_index": 2,
+      "case_info": "buggy_designs/decoder_3_to_8/bug-info-2.json",
+      "buggy_design": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+      "correct_design": "buggy_designs/decoder_3_to_8/decoder_3_to_8.v",
+      "testbench": "buggy_designs/decoder_3_to_8/decoder_3_to_8_tb.sv",
+      "bug_trigger_input": "buggy_designs/decoder_3_to_8/bug_trigger_input_1.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/decoder_3_to_8/bug-info-2.json": "a44988bfd5e140c178c7e0cffaa3568631449e4f674a989e2c390c034e907128",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v": "9e9b3a74ad2c5b08ab92af7c45671e8f2394794f456320a380c0010718061f49",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8.v": "86f6f223468f6fefb6a6207b34c20af317aaad8da357f2194dd4dfb8b5bb7143",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8_tb.sv": "a6bea4320d635dac9bacef9ed673c0c385836008a182f544c8e93b172d3b6df0",
+        "buggy_designs/decoder_3_to_8/bug_trigger_input_1.txt": "55fae1cc6110b9af56644a9fdbedb5c895c26dfbaf5422236014f695a94f660a"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_2.v",
+          "line": 25,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "decoder_3_to_8-3",
+      "design": "decoder_3_to_8",
+      "bug_index": 3,
+      "case_info": "buggy_designs/decoder_3_to_8/bug-info-3.json",
+      "buggy_design": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+      "correct_design": "buggy_designs/decoder_3_to_8/decoder_3_to_8.v",
+      "testbench": "buggy_designs/decoder_3_to_8/decoder_3_to_8_tb.sv",
+      "bug_trigger_input": "buggy_designs/decoder_3_to_8/bug_trigger_input_1.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/decoder_3_to_8/bug-info-3.json": "f80c1d87b70c09d8f5041543997b93144d00180646d87d376b833403a76589b4",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v": "a0eca838f7ab362d2ce26ede7723f69169444c12c47c4df6bc389daf727f346e",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8.v": "86f6f223468f6fefb6a6207b34c20af317aaad8da357f2194dd4dfb8b5bb7143",
+        "buggy_designs/decoder_3_to_8/decoder_3_to_8_tb.sv": "a6bea4320d635dac9bacef9ed673c0c385836008a182f544c8e93b172d3b6df0",
+        "buggy_designs/decoder_3_to_8/bug_trigger_input_1.txt": "55fae1cc6110b9af56644a9fdbedb5c895c26dfbaf5422236014f695a94f660a"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/decoder_3_to_8/decoder_3_to_8_buggy_3.v",
+          "line": 23,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "alu-1",
+      "design": "alu",
+      "bug_index": 1,
+      "case_info": "buggy_designs/alu/bug-info-1.json",
+      "buggy_design": "buggy_designs/alu/alu_buggy_1.v",
+      "correct_design": "buggy_designs/alu/alu.v",
+      "testbench": "buggy_designs/alu/alu_tb.sv",
+      "bug_trigger_input": "buggy_designs/alu/bug_trigger_input_1.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/alu/bug-info-1.json": "9564faa47147402f437b05568e71627817cab2cef401486a206defbe9d30ae50",
+        "buggy_designs/alu/alu_buggy_1.v": "6b1fa44c074786d68762d32466ffdfb9339288b9f3ee21067655fae2b872d423",
+        "buggy_designs/alu/alu.v": "4cf0f32de2a77833cb222fb8ac0690753e497e7b4a15a14f87df99cafbf76c2e",
+        "buggy_designs/alu/alu_tb.sv": "d74c2fbeb9808529487f5726c5f8ea770d3ccd5cdbad32c6a7be0cf378f91ee4",
+        "buggy_designs/alu/bug_trigger_input_1.txt": "f12ee00a6fc2dba71d2da9a8ea15c85e155e384a4d3423507dce633352311783"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 12,
+          "kind": "changed_executable_line"
+        },
+        {
+          "file": "buggy_designs/alu/alu_buggy_1.v",
+          "line": 13,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "alu-2",
+      "design": "alu",
+      "bug_index": 2,
+      "case_info": "buggy_designs/alu/bug-info-2.json",
+      "buggy_design": "buggy_designs/alu/alu_buggy_2.v",
+      "correct_design": "buggy_designs/alu/alu.v",
+      "testbench": "buggy_designs/alu/alu_tb.sv",
+      "bug_trigger_input": "buggy_designs/alu/bug_trigger_input_1.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/alu/bug-info-2.json": "2b99c50164ac00461e3dcd74310879d2002b0d0b16cc04fdb7114dbb9a3a0e94",
+        "buggy_designs/alu/alu_buggy_2.v": "a15b80bb8772ec96f2429006a3b72c4e3d3042bc00ab5c4d5af263a4af0fae59",
+        "buggy_designs/alu/alu.v": "4cf0f32de2a77833cb222fb8ac0690753e497e7b4a15a14f87df99cafbf76c2e",
+        "buggy_designs/alu/alu_tb.sv": "d74c2fbeb9808529487f5726c5f8ea770d3ccd5cdbad32c6a7be0cf378f91ee4",
+        "buggy_designs/alu/bug_trigger_input_1.txt": "f12ee00a6fc2dba71d2da9a8ea15c85e155e384a4d3423507dce633352311783"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_2.v",
+          "line": 22,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "alu-3",
+      "design": "alu",
+      "bug_index": 3,
+      "case_info": "buggy_designs/alu/bug-info-3.json",
+      "buggy_design": "buggy_designs/alu/alu_buggy_3.v",
+      "correct_design": "buggy_designs/alu/alu.v",
+      "testbench": "buggy_designs/alu/alu_tb.sv",
+      "bug_trigger_input": "buggy_designs/alu/bug_trigger_input_2.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/alu/bug-info-3.json": "dbd4571ea7d12dab1c903ad536b1bf50d5efd9edc79f9637bdcd62907b5dcd1b",
+        "buggy_designs/alu/alu_buggy_3.v": "8f8f945153ce65002dce32dcd1284f066b9b0570eb9a29e1f0f935498fd35f42",
+        "buggy_designs/alu/alu.v": "4cf0f32de2a77833cb222fb8ac0690753e497e7b4a15a14f87df99cafbf76c2e",
+        "buggy_designs/alu/alu_tb.sv": "d74c2fbeb9808529487f5726c5f8ea770d3ccd5cdbad32c6a7be0cf378f91ee4",
+        "buggy_designs/alu/bug_trigger_input_2.txt": "df98327ce84e779c04ab05596f55e29451ed04d944fd0874f7e860200aee61c5"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/alu/alu_buggy_3.v",
+          "line": 26,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "counter-1",
+      "design": "counter",
+      "bug_index": 1,
+      "case_info": "buggy_designs/counter/bug-info-1.json",
+      "buggy_design": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+      "correct_design": "buggy_designs/counter/first_counter_overflow.v",
+      "testbench": "buggy_designs/counter/first_counter_overflow_tb.sv",
+      "bug_trigger_input": "buggy_designs/counter/bug_trigger_input_1.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/counter/bug-info-1.json": "8f0a6d9c37f54b410db6484f9cba52a9dd98c7e97a030bd0ffeaa2cc3ed5e00c",
+        "buggy_designs/counter/first_counter_overflow_buggy_1.v": "309553b80948ecf15ba5df0104d9dde3aba8c93c71ce0d9c32bb8b7ed7db47e7",
+        "buggy_designs/counter/first_counter_overflow.v": "6ec5e28a7f76ad00f9bab83bbff8003458ccdad3836a1d7b6a51dafdf6938b04",
+        "buggy_designs/counter/first_counter_overflow_tb.sv": "e6d3ea4a9743cf01d14e0980cf6793afa83ebb0beb973664b5e74a924daaece3",
+        "buggy_designs/counter/bug_trigger_input_1.txt": "c5680dc6e797af22590d200f7999eaacc06c798b35de4fd465eaa857a9ac2e7c"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_1.v",
+          "line": 44,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "counter-2",
+      "design": "counter",
+      "bug_index": 2,
+      "case_info": "buggy_designs/counter/bug-info-2.json",
+      "buggy_design": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+      "correct_design": "buggy_designs/counter/first_counter_overflow.v",
+      "testbench": "buggy_designs/counter/first_counter_overflow_tb.sv",
+      "bug_trigger_input": "buggy_designs/counter/bug_trigger_input_2.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/counter/bug-info-2.json": "2749d5d86b0623a0133030be7efe9e62e02c938464c9d7560f10447a01c69bdd",
+        "buggy_designs/counter/first_counter_overflow_buggy_2.v": "0e4d368e93be997294f802ec238b27b51aecc8595a8bf24a6c8a588f30ba9812",
+        "buggy_designs/counter/first_counter_overflow.v": "6ec5e28a7f76ad00f9bab83bbff8003458ccdad3836a1d7b6a51dafdf6938b04",
+        "buggy_designs/counter/first_counter_overflow_tb.sv": "e6d3ea4a9743cf01d14e0980cf6793afa83ebb0beb973664b5e74a924daaece3",
+        "buggy_designs/counter/bug_trigger_input_2.txt": "798817e3a51ba5c6f9b686f5ada97f388e9c1e51d5d2cd23a478983cbcfe8374"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_2.v",
+          "line": 50,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "counter-3",
+      "design": "counter",
+      "bug_index": 3,
+      "case_info": "buggy_designs/counter/bug-info-3.json",
+      "buggy_design": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+      "correct_design": "buggy_designs/counter/first_counter_overflow.v",
+      "testbench": "buggy_designs/counter/first_counter_overflow_tb.sv",
+      "bug_trigger_input": "buggy_designs/counter/bug_trigger_input_3.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/counter/bug-info-3.json": "30893b50c458a46760215b3fa1c854ae85e2ab2bfb0c79a469ed7d365edfda9d",
+        "buggy_designs/counter/first_counter_overflow_buggy_3.v": "f228808ff46b4b160f49affe6c68a7890120d2d45375e5175cdc1680b6c6c7e2",
+        "buggy_designs/counter/first_counter_overflow.v": "6ec5e28a7f76ad00f9bab83bbff8003458ccdad3836a1d7b6a51dafdf6938b04",
+        "buggy_designs/counter/first_counter_overflow_tb.sv": "e6d3ea4a9743cf01d14e0980cf6793afa83ebb0beb973664b5e74a924daaece3",
+        "buggy_designs/counter/bug_trigger_input_3.txt": "f556e3868c13d549e95efa3fd27e0f0a42350761098de113eaf293e7e350f68f"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/counter/first_counter_overflow_buggy_3.v",
+          "line": 39,
+          "kind": "commented_out_statement"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "fsm_16-1",
+      "design": "fsm_16",
+      "bug_index": 1,
+      "case_info": "buggy_designs/fsm_16/bug-info-1.json",
+      "buggy_design": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+      "correct_design": "buggy_designs/fsm_16/fsm_16.v",
+      "testbench": "buggy_designs/fsm_16/fsm_16_tb.sv",
+      "bug_trigger_input": "buggy_designs/fsm_16/bug_trigger_input_1.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/fsm_16/bug-info-1.json": "33a06d10cd146388e8809f48f97125d45a15e90d2defe748c635627f370467fa",
+        "buggy_designs/fsm_16/fsm_16_buggy_1.v": "582546195d361849e1b186b16df4645fe5a189b60a4c37033cad12e42bbe3644",
+        "buggy_designs/fsm_16/fsm_16.v": "32696fcf24766e747fa8a62c2cc0ea7ab09baf0711c34bc55a7485b7dc09c86e",
+        "buggy_designs/fsm_16/fsm_16_tb.sv": "83a31397ca1559d28d0bb37defd2f702976e224a5e17f28bab234659da74ae72",
+        "buggy_designs/fsm_16/bug_trigger_input_1.txt": "b37e17edafdcbfd96e98bf8c30ab6652edddc933d33bc68464cc1ca8c622d7a5"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_1.v",
+          "line": 79,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "fsm_16-2",
+      "design": "fsm_16",
+      "bug_index": 2,
+      "case_info": "buggy_designs/fsm_16/bug-info-2.json",
+      "buggy_design": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+      "correct_design": "buggy_designs/fsm_16/fsm_16.v",
+      "testbench": "buggy_designs/fsm_16/fsm_16_tb.sv",
+      "bug_trigger_input": "buggy_designs/fsm_16/bug_trigger_input_2.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/fsm_16/bug-info-2.json": "31d7822bf4171242b0fbd5bdc981b232058c71897f131ec7edc3ce35dab4d517",
+        "buggy_designs/fsm_16/fsm_16_buggy_2.v": "52f5507f4d2becee76530aebc5326501f634cea7cbb64b5c7f9588b4f9436b01",
+        "buggy_designs/fsm_16/fsm_16.v": "32696fcf24766e747fa8a62c2cc0ea7ab09baf0711c34bc55a7485b7dc09c86e",
+        "buggy_designs/fsm_16/fsm_16_tb.sv": "83a31397ca1559d28d0bb37defd2f702976e224a5e17f28bab234659da74ae72",
+        "buggy_designs/fsm_16/bug_trigger_input_2.txt": "3f0ee45002f664931845a8ab03e2fca6a6ad3d84dcb244f30f14f1baa306a5cf"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_2.v",
+          "line": 101,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    },
+    {
+      "id": "fsm_16-3",
+      "design": "fsm_16",
+      "bug_index": 3,
+      "case_info": "buggy_designs/fsm_16/bug-info-3.json",
+      "buggy_design": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+      "correct_design": "buggy_designs/fsm_16/fsm_16.v",
+      "testbench": "buggy_designs/fsm_16/fsm_16_tb.sv",
+      "bug_trigger_input": "buggy_designs/fsm_16/bug_trigger_input_3.txt",
+      "include_files": [],
+      "input_sha256": {
+        "buggy_designs/fsm_16/bug-info-3.json": "6b07c58dc42f9bba3d74a11f8eae6721815094ed388d5e07c3bb04e217e79876",
+        "buggy_designs/fsm_16/fsm_16_buggy_3.v": "e159320e3b27c4d6a1c2d77edfbb4648a6b11646e2a512f17f525e808c304872",
+        "buggy_designs/fsm_16/fsm_16.v": "32696fcf24766e747fa8a62c2cc0ea7ab09baf0711c34bc55a7485b7dc09c86e",
+        "buggy_designs/fsm_16/fsm_16_tb.sv": "83a31397ca1559d28d0bb37defd2f702976e224a5e17f28bab234659da74ae72",
+        "buggy_designs/fsm_16/bug_trigger_input_3.txt": "31f5bc1f4ec0788df42cdb717a15ebddd9f70cf6d1de458d91e2898c0a47de1d"
+      },
+      "labels": [
+        {
+          "file": "buggy_designs/fsm_16/fsm_16_buggy_3.v",
+          "line": 88,
+          "kind": "changed_executable_line"
+        }
+      ],
+      "label_source": "Verified against the pinned author buggy/reference RTL diff and author inline annotation"
+    }
+  ]
+}

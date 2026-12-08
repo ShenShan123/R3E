@@ -1,0 +1,17 @@
+{
+  "designs": 4,
+  "labels_representable": 6,
+  "methods": {
+    "tarsel": {
+      "top1": 4,
+      "top5": 5,
+      "denominator": 12,
+      "statuses": {
+        "ok": 12
+      },
+      "total_s": 242.88248952700002,
+      "median_case_s": 20.2823515735,
+      "median_rank_ms": 0.8336625
+    }
+  }
+}
