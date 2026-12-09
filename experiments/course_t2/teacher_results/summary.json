@@ -1,0 +1,77 @@
+{
+  "mode": "record_replay",
+  "results": {
+    "latest_verified": {
+      "groups": 7,
+      "groups_with_verified_pass_available": 4,
+      "accepted": 4,
+      "false_accept": 0,
+      "lost_pass": 0,
+      "verification_requests": 25,
+      "repeated_identity_requests": 5,
+      "policy_replay_ns": 79291,
+      "strategy_errors": 0
+    },
+    "last_candidate_control": {
+      "groups": 7,
+      "groups_with_verified_pass_available": 4,
+      "accepted": 2,
+      "false_accept": 0,
+      "lost_pass": 2,
+      "verification_requests": 25,
+      "repeated_identity_requests": 5,
+      "policy_replay_ns": 48887,
+      "strategy_errors": 0
+    }
+  },
+  "by_origin": {
+    "synthetic": {
+      "latest_verified": {
+        "groups": 4,
+        "groups_with_verified_pass_available": 1,
+        "accepted": 1,
+        "false_accept": 0,
+        "lost_pass": 0,
+        "verification_requests": 13,
+        "repeated_identity_requests": 2,
+        "policy_replay_ns": 28544,
+        "strategy_errors": 0
+      },
+      "last_candidate_control": {
+        "groups": 4,
+        "groups_with_verified_pass_available": 1,
+        "accepted": 1,
+        "false_accept": 0,
+        "lost_pass": 0,
+        "verification_requests": 13,
+        "repeated_identity_requests": 2,
+        "policy_replay_ns": 22412,
+        "strategy_errors": 0
+      }
+    },
+    "tool": {
+      "latest_verified": {
+        "groups": 3,
+        "groups_with_verified_pass_available": 3,
+        "accepted": 3,
+        "false_accept": 0,
+        "lost_pass": 0,
+        "verification_requests": 12,
+        "repeated_identity_requests": 3,
+        "policy_replay_ns": 50747,
+        "strategy_errors": 0
+      },
+      "last_candidate_control": {
+        "groups": 3,
+        "groups_with_verified_pass_available": 3,
+        "accepted": 1,
+        "false_accept": 0,
+        "lost_pass": 2,
+        "verification_requests": 12,
+        "repeated_identity_requests": 3,
+        "policy_replay_ns": 26475,
+        "strategy_errors": 0
+      }
+    }
+  }
+}

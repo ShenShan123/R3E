@@ -1,0 +1,112 @@
+{
+  "meic_commit": "5ad0d8a82efdcf8a93fdf99b2cdbbbe4981665c6",
+  "groups": [
+    {
+      "group_id": "adder_8bit",
+      "testbench": "ErrorSet/adder_8bit/tb.v",
+      "testbench_sha256": "19a24b10c170b92fa03216a1e39fddd8fb949e4ff7cdf450ee9dff56fa1f9b2d",
+      "candidates": [
+        {
+          "candidate_id": "syntax",
+          "source": "errorset",
+          "path": "ErrorSet/adder_8bit/adder_8bit_syn_undefined_var.v",
+          "sha256": "82dec9657a8cf54a9aba0af8995e41212542a48edaf417f7b4446016c3ba5490",
+          "expected_status": "compile_fail"
+        },
+        {
+          "candidate_id": "reference",
+          "source": "course_reference",
+          "path": "experiments/course_t2/references/adder_8bit.v",
+          "sha256": "7cd8763b80ea0a356ae2029f0ea8c762ff7f659345afb37ab13512acc29c3e0c",
+          "expected_status": "pass"
+        },
+        {
+          "candidate_id": "logical",
+          "source": "errorset",
+          "path": "ErrorSet/adder_8bit/adder_8bit_func_logical_error.v",
+          "sha256": "58532efaf9fd85182fab32327d685ec9b70170a9e3b32047530ee3c7061e3cde",
+          "expected_status": "functional_fail"
+        },
+        {
+          "candidate_id": "repeat_logical",
+          "source": "errorset",
+          "path": "ErrorSet/adder_8bit/adder_8bit_func_logical_error.v",
+          "sha256": "58532efaf9fd85182fab32327d685ec9b70170a9e3b32047530ee3c7061e3cde",
+          "expected_status": "functional_fail"
+        }
+      ],
+      "time_zero_barrier": true
+    },
+    {
+      "group_id": "adder_32bit",
+      "testbench": "ErrorSet/adder_32bit/tb.v",
+      "testbench_sha256": "d1a9f656eb3a9df59db9e634f0897fd884f1f828c73a078a9be262ee42c2a31c",
+      "candidates": [
+        {
+          "candidate_id": "width",
+          "source": "errorset",
+          "path": "ErrorSet/adder_32bit/adder_32bit_func_insufficient_bitwidth.v",
+          "sha256": "1a8c93cb7dc2d69a0147a3517ee961b8a835b60106fee65d79d73ed7d1467094",
+          "expected_status": "functional_fail"
+        },
+        {
+          "candidate_id": "repeat_width",
+          "source": "errorset",
+          "path": "ErrorSet/adder_32bit/adder_32bit_func_insufficient_bitwidth.v",
+          "sha256": "1a8c93cb7dc2d69a0147a3517ee961b8a835b60106fee65d79d73ed7d1467094",
+          "expected_status": "functional_fail"
+        },
+        {
+          "candidate_id": "syntax",
+          "source": "errorset",
+          "path": "ErrorSet/adder_32bit/adder_32bit_syn_undefined_var.v",
+          "sha256": "8a56d6f0c97b39d50c40aba00d25b2de643e34d1689014eb378459aa4bf3d50e",
+          "expected_status": "compile_fail"
+        },
+        {
+          "candidate_id": "reference",
+          "source": "course_reference",
+          "path": "experiments/course_t2/references/adder_32bit.v",
+          "sha256": "ae86a95179e0034667619a9a6752cb2b92edd9759f14a563de1d18c219b50085",
+          "expected_status": "pass"
+        }
+      ],
+      "time_zero_barrier": true
+    },
+    {
+      "group_id": "traffic_light",
+      "testbench": "ErrorSet/traffic_light/tb.v",
+      "testbench_sha256": "e6ccd2b3affc7500414a678f4130a64d3b4b1c66e4dcffa3af51983a1459291d",
+      "candidates": [
+        {
+          "candidate_id": "width",
+          "source": "errorset",
+          "path": "ErrorSet/traffic_light/traffic_light_func_insufficient_bitwidth.v",
+          "sha256": "b9525d06b1ce463b3fa47ea217340369b57236991b52a9e837627b0a6fd75c20",
+          "expected_status": "functional_fail"
+        },
+        {
+          "candidate_id": "reference",
+          "source": "r3e_clean",
+          "path": "datasets/generated/corpus_v1/designs/rtllm_traffic_light/clean.sv",
+          "sha256": "f4fe30d2867d48011e1c9d459b318d3cae99ed1959cfb419317d98708a9e89bc",
+          "expected_status": "pass"
+        },
+        {
+          "candidate_id": "repeat_reference",
+          "source": "r3e_clean",
+          "path": "datasets/generated/corpus_v1/designs/rtllm_traffic_light/clean.sv",
+          "sha256": "f4fe30d2867d48011e1c9d459b318d3cae99ed1959cfb419317d98708a9e89bc",
+          "expected_status": "pass"
+        },
+        {
+          "candidate_id": "syntax",
+          "source": "errorset",
+          "path": "ErrorSet/traffic_light/traffic_light_syn_undefined_var.v",
+          "sha256": "60f7497429c88c88a9f7013b1434d5382bd17e30c615bac78b30dc5c649512de",
+          "expected_status": "compile_fail"
+        }
+      ]
+    }
+  ]
+}

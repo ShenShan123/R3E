@@ -1,0 +1,39 @@
+[
+  {
+    "group_id": "unknown_only",
+    "required": ["full", "normal"],
+    "candidates": [
+      ["time", "A", "full", "normal", "timeout"],
+      ["missing", "B", "full", "normal", "missing_log"],
+      ["tool", "C", "full", "normal", "tool_error"]
+    ]
+  },
+  {
+    "group_id": "changed_environment",
+    "required": ["full", "normal"],
+    "candidates": [
+      ["valid", "A", "full", "normal", "pass"],
+      ["other_suite", "A", "smaller", "normal", "pass"],
+      ["other_config", "A", "full", "alternate", "functional_fail"],
+      ["retry", "A", "full", "normal", "pass"]
+    ]
+  },
+  {
+    "group_id": "all_fail",
+    "required": ["full", "normal"],
+    "candidates": [
+      ["syntax", "A", "full", "normal", "compile_fail"],
+      ["functional", "B", "full", "normal", "functional_fail"],
+      ["retry", "B", "full", "normal", "functional_fail"]
+    ]
+  },
+  {
+    "group_id": "pass_outside_required_scope",
+    "required": ["full", "normal"],
+    "candidates": [
+      ["required_fail", "A", "full", "normal", "functional_fail"],
+      ["unknown", "B", "full", "normal", "missing_log"],
+      ["only_small_pass", "A", "smaller", "normal", "pass"]
+    ]
+  }
+]

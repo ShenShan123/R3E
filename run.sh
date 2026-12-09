@@ -2,6 +2,12 @@
 set -euo pipefail
 
 root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+
+if [[ ${1:-} == t2 ]]; then
+  shift
+  exec bash "$root/experiments/course_t2/run.sh" "$@"
+fi
+
 course="$root/experiments/course_t1"
 suite="$course/.t1-env/toolchain/oss-cad-suite"
 

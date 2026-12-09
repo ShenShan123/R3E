@@ -20,6 +20,8 @@ the loop rewrites from verified outcomes:
 
 The course branch includes the RTL fault-localization assignment, the teacher's Tarsel baseline, and an archive of 20 RTL designs. Run `bash run.sh t1 quickstart` from the repository root to prepare the data and run the smoke case. [Assignment](experiments/course_t1/TASK.md) · [Run guide](experiments/course_t1/README.md) · [RTL design inventory](experiments/course_t1/rtl_designs/designs.csv)
 
+The candidate selection and rollback assignment includes independent scripts, recorded ErrorSet checks, and a replay baseline. Run `bash run.sh t2 quickstart` to replay the smoke case. [Assignment](experiments/course_t2/TASK.md) · [Run guide](experiments/course_t2/README.md)
+
 ## Layout
 
 | Path | Contents |

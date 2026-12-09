@@ -1,0 +1,389 @@
+{
+  "meic_commit": "5ad0d8a82efdcf8a93fdf99b2cdbbbe4981665c6",
+  "model_calls": 0,
+  "python": "3.11.6",
+  "platform": "Linux-6.8.0-107-generic-x86_64-with-glibc2.35",
+  "config": {
+    "tools": {
+      "iverilog": "Icarus Verilog version 13.0 (devel) (s20250103-26-gb0c57ab17)",
+      "vvp": "Icarus Verilog runtime version 13.0 (devel) (s20250103-26-gb0c57ab17)"
+    },
+    "compile": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "tb",
+      "-o",
+      "sim",
+      "candidate.v",
+      "testbench.v"
+    ],
+    "simulate": [
+      "vvp",
+      "sim"
+    ],
+    "timeout_seconds_per_process": 5,
+    "pass_line": "===========Your Design Passed===========",
+    "failure_markers": [
+      "please fix the error",
+      "but the actual result",
+      "Test completed with"
+    ]
+  },
+  "runs": [
+    {
+      "group_id": "adder_8bit",
+      "candidate_id": "syntax",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 32,
+          "elapsed_ns": 21876490,
+          "stdout": "",
+          "stderr": "candidate.v:9: error: Net c['sd0] is not defined in this context.\ncandidate.v:9: error: Output port expression must support continuous assignment.\ncandidate.v:9:      : Port 5 (cout) of full_adder is connected to c['sd0]\ncandidate.v:10: error: Unable to bind wire/reg/memory `c['sd0]' in `tb.uut'\ncandidate.v:10: error: Failed to elaborate port expression.\ncandidate.v:10: error: Net c['sd1] is not defined in this context.\ncandidate.v:10: error: Output port expression must support continuous assignment.\ncandidate.v:10:      : Port 5 (cout) of full_adder is connected to c['sd1]\ncandidate.v:11: error: Unable to bind wire/reg/memory `c['sd1]' in `tb.uut'\ncandidate.v:11: error: Failed to elaborate port expression.\ncandidate.v:11: error: Net c['sd2] is not defined in this context.\ncandidate.v:11: error: Output port expression must support continuous assignment.\ncandidate.v:11:      : Port 5 (cout) of full_adder is connected to c['sd2]\ncandidate.v:12: error: Unable to bind wire/reg/memory `c['sd2]' in `tb.uut'\ncandidate.v:12: error: Failed to elaborate port expression.\ncandidate.v:12: error: Net c['sd3] is not defined in this context.\ncandidate.v:12: error: Output port expression must support continuous assignment.\ncandidate.v:12:      : Port 5 (cout) of full_adder is connected to c['sd3]\ncandidate.v:13: error: Unable to bind wire/reg/memory `c['sd3]' in `tb.uut'\ncandidate.v:13: error: Failed to elaborate port expression.\ncandidate.v:13: error: Net c['sd4] is not defined in this context.\ncandidate.v:13: error: Output port expression must support continuous assignment.\ncandidate.v:13:      : Port 5 (cout) of full_adder is connected to c['sd4]\ncandidate.v:14: error: Unable to bind wire/reg/memory `c['sd4]' in `tb.uut'\ncandidate.v:14: error: Failed to elaborate port expression.\ncandidate.v:14: error: Net c['sd5] is not defined in this context.\ncandidate.v:14: error: Output port expression must support continuous assignment.\ncandidate.v:14:      : Port 5 (cout) of full_adder is connected to c['sd5]\ncandidate.v:15: error: Unable to bind wire/reg/memory `c['sd5]' in `tb.uut'\ncandidate.v:15: error: Failed to elaborate port expression.\ncandidate.v:15: error: Net c['sd6] is not defined in this context.\ncandidate.v:15: error: Output port expression must support continuous assignment.\ncandidate.v:15:      : Port 5 (cout) of full_adder is connected to c['sd6]\ncandidate.v:16: error: Unable to bind wire/reg/memory `c['sd6]' in `tb.uut'\ncandidate.v:16: error: Failed to elaborate port expression.\ncandidate.v:16: error: Net c['sd7] is not defined in this context.\ncandidate.v:16: error: Output port expression must support continuous assignment.\ncandidate.v:16:      : Port 5 (cout) of full_adder is connected to c['sd7]\ncandidate.v:18: error: Unable to bind wire/reg/memory `c['sd7]' in `tb.uut'\ncandidate.v:18: error: Unable to elaborate r-value: c['sd7]\n32 error(s) during elaboration.\n"
+        }
+      ]
+    },
+    {
+      "group_id": "adder_8bit",
+      "candidate_id": "reference",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 19682711,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 11461034,
+          "stdout": "===========Your Design Passed===========\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "adder_8bit",
+      "candidate_id": "logical",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 20870466,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 10662679,
+          "stdout": "This is testbench input: a=8'H95, b=8'He3, cin=1'b1, and expected_result=9'H179, but the result is data_out=9'H000; please fix the error\ntestbench.v:38: $finish called at 10000 (1ps)\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "adder_8bit",
+      "candidate_id": "repeat_logical",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 20397054,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 10503106,
+          "stdout": "This is testbench input: a=8'H95, b=8'He3, cin=1'b1, and expected_result=9'H179, but the result is data_out=9'H000; please fix the error\ntestbench.v:38: $finish called at 10000 (1ps)\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "adder_32bit",
+      "candidate_id": "width",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 30558678,
+          "stdout": "",
+          "stderr": "candidate.v:42: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:42:        : Pruning 1 high bits of the expression.\ncandidate.v:42: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:42:        : Pruning 1 high bits of the expression.\ncandidate.v:52: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:52:        : Pruning 1 high bits of the expression.\ncandidate.v:52: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:52:        : Pruning 1 high bits of the expression.\ncandidate.v:62: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:62:        : Pruning 1 high bits of the expression.\ncandidate.v:62: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:62:        : Pruning 1 high bits of the expression.\ncandidate.v:72: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:72:        : Pruning 1 high bits of the expression.\ncandidate.v:72: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:72:        : Pruning 1 high bits of the expression.\ncandidate.v:10: warning: Port 3 (c0) of CLA_16 expects 1 bits, got 32.\ncandidate.v:10:        : Pruning (signed) 31 high bits of the expression.\ncandidate.v:42: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:42:        : Pruning 1 high bits of the expression.\ncandidate.v:42: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:42:        : Pruning 1 high bits of the expression.\ncandidate.v:52: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:52:        : Pruning 1 high bits of the expression.\ncandidate.v:52: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:52:        : Pruning 1 high bits of the expression.\ncandidate.v:62: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:62:        : Pruning 1 high bits of the expression.\ncandidate.v:62: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:62:        : Pruning 1 high bits of the expression.\ncandidate.v:72: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:72:        : Pruning 1 high bits of the expression.\ncandidate.v:72: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:72:        : Pruning 1 high bits of the expression.\n"
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 16037752,
+          "stdout": "This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'HXxXXXXXxX; please fix the error\ntestbench.v:33: $finish called at 10 (1ns)\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "adder_32bit",
+      "candidate_id": "repeat_width",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 27172263,
+          "stdout": "",
+          "stderr": "candidate.v:42: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:42:        : Pruning 1 high bits of the expression.\ncandidate.v:42: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:42:        : Pruning 1 high bits of the expression.\ncandidate.v:52: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:52:        : Pruning 1 high bits of the expression.\ncandidate.v:52: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:52:        : Pruning 1 high bits of the expression.\ncandidate.v:62: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:62:        : Pruning 1 high bits of the expression.\ncandidate.v:62: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:62:        : Pruning 1 high bits of the expression.\ncandidate.v:72: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:72:        : Pruning 1 high bits of the expression.\ncandidate.v:72: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:72:        : Pruning 1 high bits of the expression.\ncandidate.v:10: warning: Port 3 (c0) of CLA_16 expects 1 bits, got 32.\ncandidate.v:10:        : Pruning (signed) 31 high bits of the expression.\ncandidate.v:42: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:42:        : Pruning 1 high bits of the expression.\ncandidate.v:42: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:42:        : Pruning 1 high bits of the expression.\ncandidate.v:52: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:52:        : Pruning 1 high bits of the expression.\ncandidate.v:52: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:52:        : Pruning 1 high bits of the expression.\ncandidate.v:62: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:62:        : Pruning 1 high bits of the expression.\ncandidate.v:62: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:62:        : Pruning 1 high bits of the expression.\ncandidate.v:72: warning: Port 1 (x) of adder_4 expects 3 bits, got 4.\ncandidate.v:72:        : Pruning 1 high bits of the expression.\ncandidate.v:72: warning: Port 2 (y) of adder_4 expects 3 bits, got 4.\ncandidate.v:72:        : Pruning 1 high bits of the expression.\n"
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 16195817,
+          "stdout": "This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'HXxXXXXXxX; please fix the error\ntestbench.v:33: $finish called at 10 (1ns)\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "adder_32bit",
+      "candidate_id": "syntax",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 8,
+          "elapsed_ns": 23638721,
+          "stdout": "",
+          "stderr": "candidate.v:42: error: port ``Gm'' is not a port of adder1.\ncandidate.v:52: error: port ``Gm'' is not a port of adder2.\ncandidate.v:62: error: port ``Gm'' is not a port of adder3.\ncandidate.v:72: error: port ``Gm'' is not a port of adder4.\ncandidate.v:10: warning: Port 3 (c0) of CLA_16 expects 1 bits, got 32.\ncandidate.v:10:        : Pruning (signed) 31 high bits of the expression.\ncandidate.v:42: error: port ``Gm'' is not a port of adder1.\ncandidate.v:52: error: port ``Gm'' is not a port of adder2.\ncandidate.v:62: error: port ``Gm'' is not a port of adder3.\ncandidate.v:72: error: port ``Gm'' is not a port of adder4.\n8 error(s) during elaboration.\n"
+        }
+      ]
+    },
+    {
+      "group_id": "adder_32bit",
+      "candidate_id": "reference",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 23863403,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 10443702,
+          "stdout": "===========Your Design Passed===========\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "traffic_light",
+      "candidate_id": "width",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 20517797,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 10289380,
+          "stdout": "This is testbench: the expected result clock=10, red=0, yellow=0, green=0; but the actual result clock=  2, red=0, yellow=0, green=0\ntestbench.v:43: $finish called at 10 (1ns)\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "traffic_light",
+      "candidate_id": "reference",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 19828450,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 10864510,
+          "stdout": "===========Your Design Passed===========\ntestbench.v:97: $finish called at 930 (1ns)\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "traffic_light",
+      "candidate_id": "repeat_reference",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 19821100,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "vvp",
+            "sim"
+          ],
+          "returncode": 0,
+          "elapsed_ns": 11434134,
+          "stdout": "===========Your Design Passed===========\ntestbench.v:97: $finish called at 930 (1ns)\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "group_id": "traffic_light",
+      "candidate_id": "syntax",
+      "stages": [
+        {
+          "command": [
+            "iverilog",
+            "-g2012",
+            "-s",
+            "tb",
+            "-o",
+            "sim",
+            "candidate.v",
+            "testbench.v"
+          ],
+          "returncode": 2,
+          "elapsed_ns": 20550929,
+          "stdout": "",
+          "stderr": "candidate.v:65: error: Unable to bind wire/reg/memory `count' in `tb.uut'\ncandidate.v:65: error: Unable to elaborate condition expression.\n2 error(s) during elaboration.\n"
+        }
+      ]
+    }
+  ]
+}
