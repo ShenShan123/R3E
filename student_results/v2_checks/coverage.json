@@ -1,0 +1,60 @@
+{
+  "max_length": 6,
+  "max_identities": 3,
+  "budgets": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stable_statuses": [
+    "pass",
+    "functional_fail",
+    "timeout"
+  ],
+  "cases": 78375,
+  "strict_wins": 2346,
+  "losses": 0,
+  "ties": 76029,
+  "coverage_violations": 0,
+  "false_accept": 0,
+  "by_length": [
+    {
+      "length": 1,
+      "patterns": 2,
+      "cases": 20,
+      "strict_wins": 0
+    },
+    {
+      "length": 2,
+      "patterns": 5,
+      "cases": 95,
+      "strict_wins": 0
+    },
+    {
+      "length": 3,
+      "patterns": 15,
+      "cases": 515,
+      "strict_wins": 2
+    },
+    {
+      "length": 4,
+      "patterns": 51,
+      "cases": 2705,
+      "strict_wins": 34
+    },
+    {
+      "length": 5,
+      "patterns": 187,
+      "cases": 13295,
+      "strict_wins": 306
+    },
+    {
+      "length": 6,
+      "patterns": 715,
+      "cases": 61745,
+      "strict_wins": 2004
+    }
+  ]
+}

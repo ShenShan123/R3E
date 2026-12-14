@@ -1,0 +1,8 @@
+{
+  "schema_version": 2,
+  "scope_filter": false,
+  "cache_enabled": false,
+  "cache_failures": false,
+  "max_verifications": null,
+  "retry_policy": "fifo"
+}

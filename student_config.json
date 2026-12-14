@@ -1,0 +1,8 @@
+{
+  "schema_version": 2,
+  "scope_filter": true,
+  "cache_enabled": true,
+  "cache_failures": false,
+  "max_verifications": null,
+  "retry_policy": "reserve_novel"
+}

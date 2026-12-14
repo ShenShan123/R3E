@@ -1,0 +1,3 @@
+run.sh text eol=lf
+experiments/course_t2/run.sh text eol=lf
+run_all.sh text eol=lf
