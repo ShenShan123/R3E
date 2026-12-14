@@ -1,0 +1,8 @@
+﻿module_switch_comparison,measurement,n,p05_ns,p50_ns,p95_ns,mean_ns,observer_enabled,warning
+scope_only,paired total replay increment,500,19885.0,27300.0,61919.999999999985,35064.8,False,includes interactions and callback cost; not isolated line-level instrumentation
+cache_only,paired total replay increment,500,21575.0,26600.0,57404.99999999999,33695.0,False,includes interactions and callback cost; not isolated line-level instrumentation
+full,paired total replay increment,500,19785.0,24800.0,50309.99999999999,30346.2,False,includes interactions and callback cost; not isolated line-level instrumentation
+configured_entry,paired total replay increment,500,2267620.0,2665100.0,3486434.9999999995,2749549.4,False,includes interactions and callback cost; not isolated line-level instrumentation
+config_io_increment,paired total replay increment,500,2228305.0,2705950.0,3713374.999999999,2792446.0,False,includes interactions and callback cost; not isolated line-level instrumentation
+cache_increment_with_scope,paired total replay increment,500,-25830.0,-1100.0,14900.0,-1907.0,False,includes interactions and callback cost; not isolated line-level instrumentation
+reserve_increment_b3,paired total replay increment,500,6995.0000000000055,35500.0,76814.99999999999,37017.4,False,includes interactions and callback cost; not isolated line-level instrumentation

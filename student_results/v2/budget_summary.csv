@@ -1,0 +1,16 @@
+﻿method,cap_per_group,allowed_total,groups,groups_with_verified_pass_available,accepted,false_accept,lost_pass,verification_requests,repeated_identity_requests,policy_replay_ns,strategy_errors
+fifo_00,0,0,7,4,0,0,4,0,0,197600,0
+full_fifo,0,0,7,4,0,0,4,0,0,761900,0
+full_reserve,0,0,7,4,0,0,4,0,0,221900,0
+fifo_00,1,7,7,4,1,0,3,7,0,266300,0
+full_fifo,1,7,7,4,1,0,3,7,0,165000,0
+full_reserve,1,7,7,4,1,0,3,7,0,174800,0
+fifo_00,2,14,7,4,3,0,1,14,1,173500,0
+full_fifo,2,14,7,4,3,0,1,13,1,186600,0
+full_reserve,2,14,7,4,3,0,1,13,0,263300,0
+fifo_00,3,21,7,4,3,0,1,21,3,166000,0
+full_fifo,3,21,7,4,3,0,1,18,2,210800,0
+full_reserve,3,21,7,4,4,0,0,18,1,186700,0
+fifo_00,4,25,7,4,4,0,0,25,5,157800,0
+full_fifo,4,25,7,4,4,0,0,20,3,165200,0
+full_reserve,4,25,7,4,4,0,0,20,3,288300,0

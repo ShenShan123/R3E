@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "group_id": "traffic_light",
+      "origin": "tool",
+      "required": {
+        "tests_sha256": "e6ccd2b3affc7500414a678f4130a64d3b4b1c66e4dcffa3af51983a1459291d",
+        "config_sha256": "a4acbdf07cbb28d0042a62e65a9eaee38f8be76061046c929550c447de4d9447"
+      },
+      "testbench": "ErrorSet/traffic_light/tb.v",
+      "candidates": [
+        {
+          "candidate_id": "width",
+          "rtl_sha256": "b9525d06b1ce463b3fa47ea217340369b57236991b52a9e837627b0a6fd75c20",
+          "tests_sha256": "e6ccd2b3affc7500414a678f4130a64d3b4b1c66e4dcffa3af51983a1459291d",
+          "config_sha256": "a4acbdf07cbb28d0042a62e65a9eaee38f8be76061046c929550c447de4d9447",
+          "status": "functional_fail",
+          "source": "errorset",
+          "source_path": "ErrorSet/traffic_light/traffic_light_func_insufficient_bitwidth.v"
+        },
+        {
+          "candidate_id": "reference",
+          "rtl_sha256": "c192056de1f818381bdf0ae02d5539770063cf671d25c6af4fdf77e46ee0f923",
+          "tests_sha256": "e6ccd2b3affc7500414a678f4130a64d3b4b1c66e4dcffa3af51983a1459291d",
+          "config_sha256": "a4acbdf07cbb28d0042a62e65a9eaee38f8be76061046c929550c447de4d9447",
+          "status": "pass",
+          "source": "r3e_clean",
+          "source_path": "datasets/generated/corpus_v1/designs/rtllm_traffic_light/clean.sv"
+        },
+        {
+          "candidate_id": "repeat_reference",
+          "rtl_sha256": "c192056de1f818381bdf0ae02d5539770063cf671d25c6af4fdf77e46ee0f923",
+          "tests_sha256": "e6ccd2b3affc7500414a678f4130a64d3b4b1c66e4dcffa3af51983a1459291d",
+          "config_sha256": "a4acbdf07cbb28d0042a62e65a9eaee38f8be76061046c929550c447de4d9447",
+          "status": "pass",
+          "source": "r3e_clean",
+          "source_path": "datasets/generated/corpus_v1/designs/rtllm_traffic_light/clean.sv"
+        },
+        {
+          "candidate_id": "syntax",
+          "rtl_sha256": "60f7497429c88c88a9f7013b1434d5382bd17e30c615bac78b30dc5c649512de",
+          "tests_sha256": "e6ccd2b3affc7500414a678f4130a64d3b4b1c66e4dcffa3af51983a1459291d",
+          "config_sha256": "a4acbdf07cbb28d0042a62e65a9eaee38f8be76061046c929550c447de4d9447",
+          "status": "compile_fail",
+          "source": "errorset",
+          "source_path": "ErrorSet/traffic_light/traffic_light_syn_undefined_var.v"
+        }
+      ]
+    }
+  ]
+}

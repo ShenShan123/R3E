@@ -1,0 +1,6 @@
+﻿method,groups,groups_with_verified_pass_available,accepted,false_accept,lost_pass,verification_requests,repeated_identity_requests,policy_replay_ns,strategy_errors
+fifo_00,7,4,4,0,0,25,5,236600,0
+scope_only,7,4,4,0,0,22,5,186400,0
+cache_only,7,4,4,0,0,23,3,168900,0
+full,7,4,4,0,0,20,3,161600,0
+official_latest,7,4,4,0,0,25,5,28800,0
