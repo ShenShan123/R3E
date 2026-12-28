@@ -1,0 +1,13 @@
+{
+  "case": "serial2parallel_syn_declared_var",
+  "success": true,
+  "decisions": [
+    {
+      "round": 1,
+      "decision": "accept",
+      "reason": "R1 编译由失败转为通过",
+      "compiles": true,
+      "sim_passed": true
+    }
+  ]
+}

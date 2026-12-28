@@ -1,0 +1,27 @@
+{
+  "case": "radix2_div_func_blocknonblock",
+  "success": true,
+  "decisions": [
+    {
+      "round": 1,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（55 → 82）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 2,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（60 → 75）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 3,
+      "decision": "accept",
+      "reason": "R4 仿真通过",
+      "compiles": true,
+      "sim_passed": true
+    }
+  ]
+}

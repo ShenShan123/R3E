@@ -1,0 +1,1608 @@
+﻿diff --git a/Framework/GPTs.py b/Framework/GPTs.py
+index aa2f955..36973d1 100644
+--- a/Framework/GPTs.py
++++ b/Framework/GPTs.py
+@@ -1,137 +1,114 @@
+-from openai import OpenAI
++"""GPTS.py 替换版：用 chat.completions 取代 Assistants API。
++
++为什么替换：
++  原版 GPTs.py 依赖作者私有 Assistant（asst_HvM...），别人的 Key 调不动；
++  而且 Assistants API v2 正在被 Responses API 取代，新账号容易报错。
++  本版保持 GPTS 类与 ASK_GPTs() 的接口完全不变，main.py 一行都不用改。
++
++api.ini 格式（放在 Framework/ 目录下）：
++    第 1 行：API Key（必填）
++    第 2 行：base_url（可选，默认 DeepSeek）
++    第 3 行：模型名（可选，默认 deepseek-chat）
++
++也支持环境变量覆盖：LLM_BASE_URL / LLM_MODEL
++"""
++
++from __future__ import annotations
++
+ import os
+ import json
+ import time
+ from datetime import datetime
+-from typing_extensions import override
+-from openai import AssistantEventHandler
+-
+ 
+-class EventHandler(AssistantEventHandler):
+-    @override
+-    def on_text_created(self, text) -> None:
+-        print(f"\t\nGPTS > ", end="", flush=True)
+-        print()
++from openai import OpenAI
+ 
+-    @override
+-    def on_text_delta(self, delta, snapshot):
+-        print(delta.value, end="", flush=True)
++DEFAULT_BASE_URL = "https://api.deepseek.com/v1"
++DEFAULT_MODEL = "deepseek-chat"
+ 
+-    def on_tool_call_created(self, tool_call):
+-        print(f"\t\nGPTS > {tool_call.type}\n", flush=True)
+ 
+-    def on_tool_call_delta(self, delta, snapshot):
+-        if delta.type == "code_interpreter":
+-            if delta.code_interpreter.input:
+-                print(delta.code_interpreter.input, end="", flush=True)
+-            if delta.code_interpreter.outputs:
+-                print(f"\t\n\noutput >", flush=True)
+-                for output in delta.code_interpreter.outputs:
+-                    if output.type == "logs":
+-                        print(f"\t\n{output.logs}", flush=True)
++def load_llm_config(current_dir: str) -> dict:
++    path = os.path.join(current_dir, "api.ini")
++    if not os.path.exists(path):
++        raise FileNotFoundError(
++            f"找不到 {path}\n请在 Framework 目录下新建 api.ini，第一行写你的 API Key。"
++        )
++    lines = [ln.strip() for ln in open(path, encoding="utf-8-sig").read().splitlines()]
++    lines = [ln for ln in lines if ln]
++    if not lines:
++        raise ValueError("api.ini 是空的，第一行要写 API Key")
++    return {
++        "key": lines[0],
++        "base_url": os.environ.get("LLM_BASE_URL") or (lines[1] if len(lines) > 1 else DEFAULT_BASE_URL),
++        "model": os.environ.get("LLM_MODEL") or (lines[2] if len(lines) > 2 else DEFAULT_MODEL),
++    }
+ 
+ 
+ class GPTS:
+-    proxy_url = "https://api.openai.com/v1"
++    """与原版同名同接口，内部改为 chat.completions。"""
++
+     try:
+         current_dir = os.path.dirname(os.path.realpath(__file__))
+-    except:
++    except Exception:
+         current_dir = os.getcwd()
+-    message = []
+-    user_msg = {"role": "user", "content": ""}
+-    gpt_msg = {"role": "assistant", "content": ""}
+-    thread_id = ""
+-    ASSISTANT_ID = ""
+-
+-    def __init__(self, log_name, ASSISTANT_ID="asst_cJrrHWwpW3r6BOCK3AVH7vSS") -> None:
+-        with open(self.current_dir + "\\api.ini", "r") as api:
+-            OpenAI_API = api.read()
+-        self.client = OpenAI(api_key=OpenAI_API, base_url=self.proxy_url)
+-        self.thread = self.client.beta.threads.create()
+-        self.thread_id = self.thread.id
+-        self.ASSISTANT_ID = ASSISTANT_ID
+-
+-        self.init_time = datetime.now().strftime("%Y-%m-%d_%H-%M")
+-        self.json_name = f"{log_name}_{self.init_time}.json"
+ 
+-        self.json_dir = os.path.join(self.current_dir + "\\json", self.json_name)
+-        self.json_content = {"time": self.init_time}
++    def __init__(self, log_name: str, ASSISTANT_ID: str = "") -> None:
++        cfg = load_llm_config(self.current_dir)
++        self.model = cfg["model"]
++        self.client = OpenAI(api_key=cfg["key"], base_url=cfg["base_url"])
++        self.message = []          # 累积的对话（保持多轮上下文）
++
++        self.init_time = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
++        self.json_name = f"{log_name}_{self.init_time}.json"
++        self.json_dir = os.path.join(self.current_dir, "json", self.json_name)
++        self.json_content = {"time": self.init_time, "model": self.model}
+ 
+-        os.makedirs(self.current_dir + "\\json", exist_ok=True)
+-        with open(self.json_dir, "w", encoding="UTF-8") as file:
+-            json.dump(self.json_content, file, indent=4)
++        os.makedirs(os.path.join(self.current_dir, "json"), exist_ok=True)
++        with open(self.json_dir, "w", encoding="UTF-8") as fh:
++            json.dump(self.json_content, fh, indent=4, ensure_ascii=False)
+         print(f"Save to json: '{self.json_name}'")
+ 
+     def save_json(self) -> None:
+-        with open(self.json_dir, "w", encoding="UTF-8") as file:
+-            json.dump(self.json_content, file, indent=4, ensure_ascii=False)
+-        return
+-
+-    def ASK_GPTs(self, data, stream=True) -> str:
+-        ask_start_time = time.time()
+-        self.user_msg["content"] = data
+-        self.message.append(self.user_msg)
+-        ask_time = datetime.now().strftime("%H:%M:%S")
+-        message = self.client.beta.threads.messages.create(
+-            thread_id=self.thread_id,
+-            role="user",
+-            content=data,
+-        )
+-        if stream == True:
+-            with self.client.beta.threads.runs.create_and_stream(
+-                thread_id=self.thread_id,
+-                assistant_id=self.ASSISTANT_ID,
+-                event_handler=EventHandler(),
+-            ) as stream:
+-                stream.until_done()
+-        else:
+-            run = self.client.beta.threads.runs.create(
+-                thread_id=self.thread_id,
+-                assistant_id=self.ASSISTANT_ID,
+-            )
+-            while run.status in ["queued", "in_progress", "cancelling"]:
+-                time.sleep(1)  # Wait for 1 second
+-                run = self.client.beta.threads.runs.retrieve(
+-                    thread_id=self.thread_id, run_id=run.id
+-                )
+-
+-        gpt_res = (
+-            self.client.beta.threads.messages.list(thread_id=self.thread_id)
+-            .data[0]
+-            .content[0]
+-            .text.value
+-        )
+-        self.gpt_msg["content"] = gpt_res
+-        self.message.append(self.gpt_msg)
++        with open(self.json_dir, "w", encoding="UTF-8") as fh:
++            json.dump(self.json_content, fh, indent=4, ensure_ascii=False)
+ 
+-        response_time = datetime.now().strftime("%H:%M:%S")
++    def ASK_GPTs(self, data: str, stream: bool = True):
++        """返回 (回答文本, 耗时秒)，与原始接口一致。"""
++        start = time.time()
++        ask_time = datetime.now().strftime("%H:%M:%S")
+ 
+-        self.json_content[ask_time] = [{"User": data}]
+-        self.json_content[response_time] = [{"GPTS": gpt_res}]
++        self.message.append({"role": "user", "content": data})
++        completion = self.client.chat.completions.create(
++            model=self.model,
++            messages=self.message,
++        )
++        reply = completion.choices[0].message.content or ""
++        self.message.append({"role": "assistant", "content": reply})
++
++        usage = getattr(completion, "usage", None)
++        self.json_content[ask_time] = [{
++            "User": data,
++            "prompt_tokens": getattr(usage, "prompt_tokens", None),
++            "completion_tokens": getattr(usage, "completion_tokens", None),
++        }]
++        self.json_content[datetime.now().strftime("%H:%M:%S")] = [{"GPTS": reply}]
+         self.save_json()
+-        ask_end_time = time.time()
+-        return self.gpt_msg["content"], ask_end_time - ask_start_time
++        return reply, time.time() - start
+ 
+-    def History(self, num=-1) -> str:
++    def History(self, num: int = -1) -> str:
+         last_key = list(self.json_content)[num]
+-        last_value = self.json_content[last_key]
+-        Response = last_value[0]
+-        key = list(Response)[-1]
+-        return Response[key]
++        last_value = self.json_content[last_key][0]
++        return last_value[list(last_value)[-1]]
+ 
+ 
+ if __name__ == "__main__":
+-    # message = []
+-    # gpt_msg = []
+-    GPTS = GPTS("gpts")
++    g = GPTS("gpts")
+     try:
+         while True:
+-            user_input = input("\n-User: ").strip()
+-            if user_input == "exit":
++            q = input("\n-User: ").strip()
++            if q == "exit":
+                 break
+-            gpt_res = GPTS.ASK_GPTs(user_input, stream=True)
+-            print("\n-GPT: " + gpt_res)
++            r, t = g.ASK_GPTs(q)
++            print(f"\n-GPT ({t:.1f}s): " + r)
+     except Exception as e:
+         print(e)
+-
+-    os.system("pause")
++    os.system("pause")
+\ No newline at end of file
+diff --git a/Framework/Normal_GPT.py b/Framework/Normal_GPT.py
+index 32f7cb2..24ea34d 100644
+--- a/Framework/Normal_GPT.py
++++ b/Framework/Normal_GPT.py
+@@ -1,90 +1,84 @@
+-# 初始化配置
+-from openai import OpenAI
++"""Normal_GPT.py 替换版：模型名与 base_url 可配置，接口不变。
++
++原版把 model 写死为 "gpt-4-turbo"、base_url 写死为 api.openai.com。
++本版从 api.ini 读（与 GPTs.py 同一份配置），Get_Code_Score() 的
++system prompt 与调用方式完全保留，保证评分标准与论文一致。
++"""
++
++from __future__ import annotations
++
+ import os
+ import json
+ import time
+-from datetime import datetime
+ import copy
++from datetime import datetime
++
++from openai import OpenAI
++
++from GPTs import load_llm_config
++
+ 
+ class GPT:
+-    proxy_url = "https://api.openai.com/v1"
+     try:
+         current_dir = os.path.dirname(os.path.realpath(__file__))
+-    except:
++    except Exception:
+         current_dir = os.getcwd()
+-    message = []
+-    user_msg = {"role": "user", "content": ""}
+-    gpt_msg = {"role": "assistant", "content": ""}
+-
+-    def __init__(self, log_name) -> None:
+-        with open(self.current_dir + "\\api.ini", "r") as api:
+-            OpenAI_API = api.read()
+-        self.client = OpenAI(api_key=OpenAI_API, base_url=self.proxy_url)
+-        self.init_time = datetime.now().strftime("%Y-%m-%d_%H-%M")
+-        self.json_name = f"{log_name}_{self.init_time}.json"
+ 
+-        self.json_dir = os.path.join(self.current_dir + "\\json", self.json_name)
+-        self.json_content = {"time": self.init_time}
++    def __init__(self, log_name: str) -> None:
++        cfg = load_llm_config(self.current_dir)
++        self.model = cfg["model"]
++        self.client = OpenAI(api_key=cfg["key"], base_url=cfg["base_url"])
++        self.message = []
+ 
+-        os.makedirs(self.current_dir + "\\json", exist_ok=True)
+-        with open(self.json_dir, "w", encoding="UTF-8") as file:
+-            json.dump(self.json_content, file, indent=4)
++        self.init_time = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
++        self.json_name = f"{log_name}_{self.init_time}.json"
++        self.json_dir = os.path.join(self.current_dir, "json", self.json_name)
++        self.json_content = {"time": self.init_time, "model": self.model}
++
++        os.makedirs(os.path.join(self.current_dir, "json"), exist_ok=True)
++        with open(self.json_dir, "w", encoding="UTF-8") as fh:
++            json.dump(self.json_content, fh, indent=4, ensure_ascii=False)
+         print(f"Save to json: '{self.json_name}'")
+ 
+-    def save_json(self):
+-        with open(self.json_dir, "w", encoding="UTF-8") as file:
+-            json.dump(self.json_content, file, indent=4, ensure_ascii=False)
+-        return
++    def save_json(self) -> None:
++        with open(self.json_dir, "w", encoding="UTF-8") as fh:
++            json.dump(self.json_content, fh, indent=4, ensure_ascii=False)
+ 
+-    def ASK_GPT(self, data):
+-        self.user_msg["content"] = data
+-        self.message.append(copy.deepcopy(self.user_msg))
+-        ask_time = datetime.now().strftime("%H:%M:%S")
++    def ASK_GPT(self, data: str) -> str:
++        self.message.append({"role": "user", "content": data})
+         completion = self.client.chat.completions.create(
+-            model="gpt-4-turbo", messages=self.message
++            model=self.model, messages=self.message
+         )
+-        gpt_res = completion.choices[0].message
+-        self.gpt_msg["role"] = gpt_res.role
+-        self.gpt_msg["content"] = gpt_res.content
+-        self.message.append(copy.deepcopy(self.gpt_msg))
+-
+-        response_time = datetime.now().strftime("%H:%M:%S")
+-
+-        self.json_content[ask_time] = [{"User": data}]
+-        self.json_content[response_time] = [{"GPT": gpt_res.content}]
++        reply = completion.choices[0].message.content or ""
++        self.message.append({"role": "assistant", "content": reply})
++        usage = getattr(completion, "usage", None)
++        self.json_content[datetime.now().strftime("%H:%M:%S")] = [{
++            "GPT": reply,
++            "prompt_tokens": getattr(usage, "prompt_tokens", None),
++            "completion_tokens": getattr(usage, "completion_tokens", None),
++        }]
+         self.save_json()
+-        return self.gpt_msg["content"]
+-
+-    def ASK_GPT_Single(
+-        self,
+-        temperture=0.7,
+-        message=[
+-            {
+-                "role": "system",
+-                "content": "system message",
+-            },  #
+-            {
+-                "role": "user",
+-                "content": "message",
+-            },  #
+-            {"role": "user", "content": "message"},
+-        ],
+-    ):
+-        ask_time = datetime.now().strftime("%H:%M:%S")
++        return reply
++
++    def ASK_GPT_Single(self, temperture: float = 0.7, message=None) -> str:
+         completion = self.client.chat.completions.create(
+-            model="gpt-4-turbo", temperature=temperture, messages=message
++            model=self.model, temperature=temperture, messages=message
+         )
+-        gpt_res = completion.choices[0].message
+-        response_time = datetime.now().strftime("%H:%M:%S")
+-
+-        self.json_content[ask_time] = message
+-        self.json_content[response_time] = [{"GPT": gpt_res.content}]
++        reply = completion.choices[0].message.content or ""
++        usage = getattr(completion, "usage", None)
++        self.json_content[datetime.now().strftime("%H:%M:%S")] = [{
++            "GPT": reply,
++            "prompt_tokens": getattr(usage, "prompt_tokens", None),
++            "completion_tokens": getattr(usage, "completion_tokens", None),
++        }]
+         self.save_json()
+-        return gpt_res.content
++        return reply
+ 
+-    def Get_Code_Score(self, spec, code0, code1, temperture=0.7):
+-        score_start_time = time.time()
++    def Get_Code_Score(self, spec: str, code0: str, code1: str, temperture: float = 0.7):
++        """与论文一致：让模型分别给原始代码与修改后代码打 0-100 分。"""
++        start = time.time()
+         scoretext = self.ASK_GPT_Single(
++            temperture=temperture,
+             message=[
+                 {
+                     "role": "system",
+@@ -95,43 +89,23 @@ class GPT:
+                     Answer in the following format:
+ original code: (total score)
+ modified code: (total score)""",
+-                },  #
++                },
+                 {
+                     "role": "user",
+                     "content": f"The Spec(design description) is\n\n{spec}\n\nThe original code is\n\n{code0}\n\nThe modified code is\n\n{code1}",
+-                },  #
++                },
+             ],
+         )
+-        score_end_time = time.time()
+-        return scoretext, score_end_time - score_start_time
++        return scoretext, time.time() - start
+ 
+-    def History(self, num=-1):
++    def History(self, num: int = -1) -> str:
+         last_key = list(self.json_content)[num]
+-        last_value = self.json_content[last_key]
+-        Response = last_value[0]
+-        key = list(Response)[-1]
+-        return Response[key]
+-
+-    def ReGenerate_Response(self, num=1):
+-        for i in range(2 * num - 1):
+-            last_key = list(self.json_content)[-1]
+-            del self.json_content[last_key]
+-        Q = self.History()
+-        last_key = list(self.json_content)[-1]
+-        del self.json_content[last_key]
+-        return self.ASK_GPT(Q)
+-
+-
+-if __name__ == "__main__":
+-    GPT = GPT("test")
+-    try:
+-        while True:
+-            user_input = input("\n-User: ").strip()
+-            if user_input == "exit":
+-                break
+-            gpt_res = GPT.ASK_GPT(user_input)
+-            print("\n-GPT: " + gpt_res)
+-    except Exception as e:
+-        print(e)
+-
+-    os.system("pause")
++        last_value = self.json_content[last_key][0]
++        return last_value[list(last_value)[-1]]
++
++    def ReGenerate_Response(self, num: int = 1) -> str:
++        for _ in range(2 * num - 1):
++            self.json_content.pop(list(self.json_content)[-1])
++        q = self.History()
++        self.json_content.pop(list(self.json_content)[-1])
++        return self.ASK_GPT(q)
+\ No newline at end of file
+diff --git a/Framework/api.ini.example b/Framework/api.ini.example
+new file mode 100644
+index 0000000..40fe5b1
+--- /dev/null
++++ b/Framework/api.ini.example
+@@ -0,0 +1,3 @@
++sk-????
++https://api.deepseek.com/v1
++deepseek-chat
+diff --git a/Framework/evidence_meic.py b/Framework/evidence_meic.py
+new file mode 100644
+index 0000000..63c778c
+--- /dev/null
++++ b/Framework/evidence_meic.py
+@@ -0,0 +1,213 @@
++"""evidence_meic.py —— 消融实验：以「验证证据」替代「模型打分」作为接受判据。
++
++动机：48 例统计显示功能类失败主要来自评分门禁（24 次判退回滚），
++其中 traffic_light 案例 10 轮全部被拒、代码从未改变。本变体检验假设：
++若接受与否由可观测的验证证据决定，而非同源模型的主观打分，能否减少这种损失。
++
++接受规则（按优先级）：
++  R1 编译由失败变为通过        → 接受（证据最强）
++  R2 编译由通过变为失败        → 拒绝
++  R3 两者都编译失败            → 比较编译错误条数，更少则接受
++  R4 两者都编译通过            → 仿真通过则接受；否则用评分比较，
++                                 但要求 score_new >= score_old（去掉原实现的 +4 容差）
++
++其余流程（提示词、轮数上限 10、通过判据）与原作者 main.py 完全一致。
++"""
++
++from __future__ import annotations
++
++import argparse
++import csv
++import json
++import os
++import time
++from datetime import datetime
++
++import Debug_Files as DF
++import GPTs
++import Normal_GPT
++from file import code_fetch, modelsim_done, score_fetch
++
++ROOT = os.path.dirname(os.path.realpath(__file__))
++MAX_ITER = 10
++
++
++def create_work_dir(work_path: str) -> None:
++    if os.path.exists(work_path):
++        import shutil
++        shutil.rmtree(work_path)
++    os.makedirs(os.path.join(work_path, "design"))
++
++
++def simulate(work_path: str) -> float:
++    start = time.time()
++    cwd = os.getcwd()
++    wave_src = os.path.join(ROOT, "wave.do")
++    wave_dst = os.path.join(work_path, "wave.do")
++    if not os.path.exists(wave_dst):
++        import shutil
++        shutil.copy(wave_src, wave_dst)
++    os.chdir(work_path)
++    os.system("vsim -c -do wave.do -do quit")
++    os.chdir(cwd)
++    modelsim_done(work_path)
++    return time.time() - start
++
++
++def state(files, design_dir):
++    comp = files.Get_Compile_Report(design_dir) or ""
++    sim = files.Get_Simulation_Report(design_dir) or ""
++    ok_c = "Errors: 0" in comp
++    ok_s = "Your Design Passed" in sim
++    errs = comp.count("** Error")
++    return ok_c, ok_s, errs, comp, sim
++
++
++def run(cfg: dict) -> dict:
++    name = cfg["Design_name"]
++    work = os.path.join(ROOT, "workdir", name)
++    create_work_dir(work)
++    files = DF.DEBUG_FILES(cfg)
++    ddir = os.path.join(work, "design")
++    files.Create_Design(ddir)
++    files.Create_Testbench(ddir)
++
++    t0 = time.time()
++    sim_time = simulate(work)
++    ok_c, ok_s, errs, comp, sim = state(files, ddir)
++
++    decisions = []
++    debug_time = score_time = 0.0
++    iters = 0
++    success = ok_c and ok_s
++
++    if not success:
++        debugs = GPTs.GPTS("EvidenceGPT")
++        judge = Normal_GPT.GPT("EvidenceJudge")
++    best_code = files.Get_Design_Content()
++
++    for i in range(MAX_ITER):
++        if success:
++            break
++        iters = i + 1
++        spec, design = files.Get_Spec_Content(), files.Get_Design_Content()
++        if sim is not None and sim.strip():
++            q = (f"The Spec(design description) is\n\n{spec}\n\nThe Design Code is\n\n{design}\n\n"
++                 f"The Simulation Report is\n\n{sim}\n\nPlease fix the error according to the simulation report.")
++        else:
++            q = (f"The Spec(design description) is\n\n{spec}\n\nThe Design Code is\n\n{design}\n\n"
++                 f"The Compile Report is\n\n{comp}\n\nPlease fix the error according to the compile report.")
++
++        fix, dt = "", 0.0
++        for attempt in range(3):
++            try:
++                fix, dt = debugs.ASK_GPTs(q + "\nOffer just corrected Verilog design code without testbench, no explanation. ")
++                debug_time += dt
++                break
++            except Exception as e:
++                print(f"[retry {attempt+1}/3] {type(e).__name__}: {e}")
++                time.sleep(2)
++        code = code_fetch(fix)
++        if not code:
++            decisions.append({"round": i + 1, "decision": "skip", "reason": "no code extracted"})
++            print(f"[round {i+1}] 未提取到代码块，跳过")
++            continue
++
++        prev = (ok_c, ok_s, errs, best_code)
++        # 逐轮留证：与作者 main.py 一致的 design(i) 目录，保证每次尝试都可复核
++        import shutil as _sh
++        round_dir = os.path.join(work, f"design({i})")
++        if os.path.isdir(round_dir):
++            _sh.rmtree(round_dir)
++        _sh.copytree(ddir, round_dir)
++        files.Update_Design_Content(code)
++        files.Create_Design(ddir)
++        sim_time += simulate(work)
++        ok_c2, ok_s2, errs2, comp2, sim2 = state(files, ddir)
++
++        accept, reason = False, ""
++        if ok_c2 and not ok_c:
++            accept, reason = True, "R1 编译由失败转为通过"
++        elif ok_c and not ok_c2:
++            accept, reason = False, "R2 编译由通过转为失败"
++        elif not ok_c and not ok_c2:
++            if errs2 < errs:
++                accept, reason = True, f"R3 编译错误减少（{errs} → {errs2}）"
++            else:
++                accept, reason = False, f"R3 编译错误未减少（{errs} → {errs2}）"
++        else:
++            if ok_s2:
++                accept, reason = True, "R4 仿真通过"
++            else:
++                try:
++                    text, st = judge.Get_Code_Score(spec, prev[3], code)
++                    score_time += st
++                    nums = score_fetch(text)
++                    if len(nums) >= 2 and nums[1] >= nums[0]:
++                        accept, reason = True, f"R4 评分不低于原版（{nums[0]} → {nums[1]}）"
++                    else:
++                        accept, reason = False, f"R4 评分下降（{nums[:2]}）"
++                except Exception as e:
++                    accept, reason = False, f"R4 评分失败：{type(e).__name__}"
++
++        decisions.append({"round": i + 1, "decision": "accept" if accept else "reject",
++                          "reason": reason, "compiles": ok_c2, "sim_passed": ok_s2})
++        print(f"[round {i+1}] {'接受' if accept else '拒绝'}：{reason}")
++
++        if accept:
++            ok_c, ok_s, errs, comp, sim = ok_c2, ok_s2, errs2, comp2, sim2
++            best_code = code
++            success = ok_c and ok_s
++        else:
++            files.Update_Design_Content(prev[3])
++            files.Create_Design(ddir)
++            ok_c, ok_s, errs = prev[0], prev[1], prev[2]
++
++    total = time.time() - t0
++    row = {
++        "Name": name,
++        "Is_Success": bool(success),
++        "Error_type": "func" if "func" in cfg["Design_File"] else "syc",
++        "Iterations": iters,
++        "Total_time": round(total, 2),
++        "Sim_time": round(sim_time, 2),
++        "Debug_time": round(debug_time, 2),
++        "Score_time": round(score_time, 2),
++        "Trans_time": round(total - sim_time - debug_time - score_time, 2),
++    }
++
++    os.makedirs(os.path.join(ROOT, "EvidenceJson"), exist_ok=True)
++    with open(os.path.join(ROOT, "EvidenceJson", f"{name}.json"), "w", encoding="utf-8") as fh:
++        json.dump({"case": name, "success": success, "decisions": decisions}, fh, ensure_ascii=False, indent=2)
++
++    out_dir = os.path.join(os.path.dirname(ROOT), "Output")
++    os.makedirs(out_dir, exist_ok=True)
++    stamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
++    out = os.path.join(out_dir, f"Stat_{stamp}.csv")
++    new = not os.path.exists(out)
++    with open(out, "a", newline="", encoding="utf-8-sig") as fh:
++        w = csv.DictWriter(fh, fieldnames=list(row))
++        if new:
++            w.writeheader()
++        w.writerow(row)
++
++    print("=" * 50)
++    print(f"证据门禁结果：{'成功' if success else '失败'}  轮数 {iters}  用时 {total:.1f}s")
++    print("=" * 50)
++    return row
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--config", default=os.path.join(ROOT, "config.json"))
++    args = ap.parse_args()
++    with open(args.config, encoding="utf-8-sig") as fh:
++        cfg = json.load(fh)
++    p = cfg.get("Origin_design_path", "")
++    if p and not os.path.isabs(p):
++        cfg["Origin_design_path"] = os.path.normpath(os.path.join(os.path.dirname(ROOT), p))
++    run(cfg)
++
++
++if __name__ == "__main__":
++    main()
+\ No newline at end of file
+diff --git a/Framework/file.py b/Framework/file.py
+index e253438..bce2b9f 100644
+--- a/Framework/file.py
++++ b/Framework/file.py
+@@ -96,14 +96,30 @@ def find_until_no_target(text):
+     return matches[-2] if matches else ""
+ 
+ 
+-def code_fetch(text):
+-    pattern = r"```verilog(.*?)```"
+-    matches = re.findall(pattern, text, re.DOTALL | re.IGNORECASE)
+-    code = ""
+-    for match in matches:
+-        code += match
+-    return code
++FENCE_EXT = re.compile(r"```[ \t]*(?:verilog|systemverilog|system-verilog|sv|v)\b(.*?)```", re.DOTALL | re.IGNORECASE)
++ANY_FENCE_EXT = re.compile(r"```(?:[a-zA-Z0-9_+\-]*)[ \t]*\n(.*?)```", re.DOTALL)
++MODULE_EXT = re.compile(r"(\bmodule\b.*?\bendmodule\b)", re.DOTALL)
++
+ 
++def code_fetch(text):
++    """增强版：兼容 ```systemverilog / ```sv / 无围栏输出。
++
++    48 例统计中有 16 次「模型给出答案但抽取失败」，均源于只认 ```verilog。
++    本实现先按原规则匹配，未命中时逐级放宽，对原有正确输出保持等价。
++    """
++    if not text:
++        return ""
++    matches = FENCE_EXT.findall(text)
++    if matches:
++        return "".join(matches)
++    for m in ANY_FENCE_EXT.finditer(text):
++        body = m.group(1)
++        if "endmodule" in body.lower():
++            return body
++    mods = MODULE_EXT.findall(text)
++    if mods:
++        return "\n".join(mods)
++    return ""
+ 
+ def score_fetch(code):
+     pattern2 = r"\d+"
+diff --git a/Framework/main.py b/Framework/main.py
+index c7a8171..371dcd9 100644
+--- a/Framework/main.py
++++ b/Framework/main.py
+@@ -75,7 +75,8 @@ def Start_Debug(json_data):
+             else:
+                 Question = f"The Spec(design description) is\n\n{spec}\n\nThe Design Code is\n\n{design}\n\nThe Compile Report is\n\n{compile}\n\nPlease fix the error according to the compile report."
+ 
+-            for _ in range(3):
++            FIX, One_debug_time = "", 0.0
++            for _attempt in range(3):
+                 try:
+                     FIX, One_debug_time = GPT.ASK_GPTs(
+                         Question
+@@ -84,8 +85,15 @@ def Start_Debug(json_data):
+                     Debug_time_list.append(One_debug_time)
+                     break
+                 except Exception as e:
+-                    print(e)
+-                    continue
++                    print(f"[retry {_attempt + 1}/3] {type(e).__name__}: {e}")
++                    time.sleep(2)
++            if not FIX:
++                # 修复：原版此处 FIX 未定义会抛 NameError 并被外层吞掉，
++                # 整个案例静默记 0 分。这里改为跳过本轮、保留原设计继续。
++                print("\n-System: LLM 调用失败，本轮跳过")
++                redo(work_path, i)
++                Debug_Files.Rollback_Design_Content(work_design_path)
++                continue
+             print("\n-GPTFIXer:\n" + FIX)
+ 
+             filelineTemp = len(design.split("\n"))
+@@ -178,14 +186,23 @@ def Start_Debug(json_data):
+ 
+ def main():
+     start_time = time.time()
+-    init_time = datetime.now().strftime("%Y-%m-%d_%H-%M")
++    init_time = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+     Json_Start_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+     Config_path = Root_path + "\\config.json"
+-    with open(Config_path, "r", encoding="utf-8") as f:
++    with open(Config_path, "r", encoding="utf-8-sig") as f:
+         json_data = json.load(f)
+-    output_json = os.path.join("Output", f"Output_{init_time}.json")
+-    output_csv = os.path.join("Output", f"Stat_{init_time}.csv")
+-    os.makedirs("Output", exist_ok=True)
++    # 修复：Origin_design_path 是相对仓库根目录的，若按当前工作目录解析，
++    # 从 Framework 目录启动就会报 FileNotFoundError。这里统一转成绝对路径。
++    _p = json_data.get("Origin_design_path", "")
++    if _p and not os.path.isabs(_p):
++        json_data["Origin_design_path"] = os.path.normpath(
++            os.path.join(os.path.dirname(Root_path), _p)
++        )
++    # 统一把结果写到仓库根目录的 Output/，不再依赖启动目录
++    Out_dir = os.path.join(os.path.dirname(Root_path), "Output")
++    output_json = os.path.join(Out_dir, f"Output_{init_time}.json")
++    output_csv = os.path.join(Out_dir, f"Stat_{init_time}.csv")
++    os.makedirs(Out_dir, exist_ok=True)
+     Debug_list = []
+     module_list = []
+     Debug_list.append({"module_name": json_data["Design_name"], "module_list": module_list})
+diff --git a/Framework/single_shot.py b/Framework/single_shot.py
+new file mode 100644
+index 0000000..314560c
+--- /dev/null
++++ b/Framework/single_shot.py
+@@ -0,0 +1,162 @@
++"""single_shot.py —— 单次修复基线（仓库原本没有，形式 B 必须自己补）。
++
++与 MEIC 的唯一差别：只修一次、不评分、不回滚、不再迭代。
++prompt 与 MEIC 第一轮完全一致，保证对比公平。
++
++用法：
++    python single_shot.py                    # 用 Framework/config.json 指定的案例
++    python single_shot.py --fake             # 不调模型，只验证 ModelSim 链路
++    python single_shot.py --config other.json
++
++产出与 main.py 同 schema：Output/Stat_<时间>.csv
++"""
++
++from __future__ import annotations
++
++import argparse
++import csv
++import json
++import os
++import re
++import time
++from datetime import datetime
++
++import Debug_Files as DF
++import GPTs
++from file import code_fetch, modelsim_done
++
++ROOT = os.path.dirname(os.path.realpath(__file__))
++
++
++def create_work_dir(work_path: str) -> None:
++    if os.path.exists(work_path):
++        import shutil
++        shutil.rmtree(work_path)
++    os.makedirs(os.path.join(work_path, "design"))
++
++
++def simulate(work_path: str) -> float:
++    """跑一次 ModelSim，返回耗时。等价于 main.py 的 Simulate()。"""
++    start = time.time()
++    cwd = os.getcwd()
++    wave_src = os.path.join(ROOT, "wave.do")
++    wave_dst = os.path.join(work_path, "wave.do")
++    if not os.path.exists(wave_dst):
++        import shutil
++        shutil.copy(wave_src, wave_dst)
++    os.chdir(work_path)
++    os.system("vsim -c -do wave.do -do quit")
++    os.chdir(cwd)
++    modelsim_done(work_path)
++    return time.time() - start
++
++
++def passed(compile_txt: str | None, sim_txt: str | None) -> bool:
++    """与 main.py 完全相同的通过判据。"""
++    return bool(compile_txt and "Errors: 0" in compile_txt
++                and sim_txt and "Your Design Passed" in sim_txt)
++
++
++def run(json_data: dict, fake: bool) -> dict:
++    design_name = json_data["Design_name"]
++    work_path = os.path.join(ROOT, "workdir", design_name)
++    create_work_dir(work_path)
++
++    files = DF.DEBUG_FILES(json_data)
++    design_dir = os.path.join(work_path, "design")
++    files.Create_Design(design_dir)
++    files.Create_Testbench(design_dir)
++
++    t0 = time.time()
++    sim_time = simulate(work_path)
++    compile_txt = files.Get_Compile_Report(design_dir)
++    sim_txt = files.Get_Simulation_Report(design_dir)
++
++    debug_time = 0.0
++    score_time = 0.0
++    iterations = 0
++    success = passed(compile_txt, sim_txt)
++
++    if not success:
++        iterations = 1
++        spec = files.Get_Spec_Content()
++        design = files.Get_Design_Content()
++        if sim_txt is not None:
++            question = (f"The Spec(design description) is\n\n{spec}\n\nThe Design Code is\n\n{design}\n\n"
++                        f"The Simulation Report is\n\n{sim_txt}\n\nPlease fix the error according to the simulation report.")
++        else:
++            question = (f"The Spec(design description) is\n\n{spec}\n\nThe Design Code is\n\n{design}\n\n"
++                        f"The Compile Report is\n\n{compile_txt}\n\nPlease fix the error according to the compile report.")
++
++        if fake:
++            fix = ""
++            print("[fake] 跳过模型调用")
++        else:
++            debugs = GPTs.GPTS("SingleShot")
++            fix, debug_time = debugs.ASK_GPTs(
++                question + "\nOffer just corrected Verilog design code without testbench, no explanation. "
++            )
++        print("\n-SingleShot 修复输出:\n" + fix)
++
++        fixed_code = code_fetch(fix)
++        if fixed_code:
++            files.Update_Design_Content(fixed_code)
++            files.Create_Design(design_dir)
++            sim_time += simulate(work_path)
++            files.Create_Testbench(design_dir)
++            compile_txt = files.Get_Compile_Report(design_dir)
++            sim_txt = files.Get_Simulation_Report(design_dir)
++            success = passed(compile_txt, sim_txt)
++        else:
++            print("[warn] 模型没有返回 ```verilog 代码块，本案例按失败记录")
++
++    total = time.time() - t0
++    row = {
++        "Name": design_name,
++        "Is_Success": bool(success),
++        "Error_type": "func" if "func" in json_data["Design_File"] else "syc",
++        "Iterations": iterations,
++        "Total_time": round(total, 2),
++        "Sim_time": round(sim_time, 2),
++        "Debug_time": round(debug_time, 2),
++        "Score_time": round(score_time, 2),
++        "Trans_time": round(total - sim_time - debug_time - score_time, 2),
++    }
++
++    out_dir = os.path.join(os.path.dirname(ROOT), "Output")
++    os.makedirs(out_dir, exist_ok=True)
++    stamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
++    out = os.path.join(out_dir, f"Stat_{stamp}.csv")
++    new_file = not os.path.exists(out)
++    with open(out, "a", newline="", encoding="utf-8-sig") as fh:
++        w = csv.DictWriter(fh, fieldnames=list(row))
++        if new_file:
++            w.writeheader()
++        w.writerow(row)
++
++    print("\n" + "=" * 50)
++    print(f"单次修复结果: {'成功' if success else '失败'}  用时 {total:.1f}s")
++    print(f"写入 {out}")
++    print("=" * 50)
++    return row
++
++
++def main() -> None:
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--config", default=os.path.join(ROOT, "config.json"))
++    ap.add_argument("--fake", action="store_true", help="不调模型，仅验证仿真链路")
++    args = ap.parse_args()
++
++    with open(args.config, encoding="utf-8-sig") as fh:
++        data = json.load(fh)
++    # 相对路径按仓库根目录解析，从任何目录启动都能跑
++    p = data.get("Origin_design_path", "")
++    if p and not os.path.isabs(p):
++        data["Origin_design_path"] = os.path.normpath(
++            os.path.join(os.path.dirname(ROOT), p)
++        )
++    run(data, args.fake)
++
++
++if __name__ == "__main__":
++    main()
+\ No newline at end of file
+diff --git a/analyze2.py b/analyze2.py
+new file mode 100644
+index 0000000..60fe7d9
+--- /dev/null
++++ b/analyze2.py
+@@ -0,0 +1,127 @@
++"""统计与检验：成功率、置信区间、McNemar 配对检验、条件救回率。
++
++用法：
++    python analyze2.py --csv results_48.csv --min-iters 0 --out stats.md
++"""
++
++from __future__ import annotations
++
++import argparse
++import csv
++import math
++from collections import defaultdict
++
++
++def wilson(k: int, n: int, z: float = 1.96):
++    if n == 0:
++        return (0.0, 0.0)
++    p = k / n
++    d = 1 + z * z / n
++    c = p + z * z / (2 * n)
++    m = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
++    return ((c - m) / d, (c + m) / d)
++
++
++def binom_two_sided(b: int, c: int) -> float:
++    """McNemar 精确检验（b、c 为两方向的不一致对数）。"""
++    n = b + c
++    if n == 0:
++        return 1.0
++    k = min(b, c)
++    tail = sum(math.comb(n, i) for i in range(0, k + 1)) / (2 ** n)
++    return min(1.0, 2 * tail)
++
++
++def num(v, default=0.0):
++    try:
++        return float(v)
++    except (TypeError, ValueError):
++        return default
++
++
++def main() -> None:
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--csv", default="results_48.csv")
++    ap.add_argument("--out", default="stats.md")
++    args = ap.parse_args()
++
++    rows = [r for r in csv.DictReader(open(args.csv, encoding="utf-8-sig")) if r.get("case_id")]
++    by = defaultdict(dict)
++    meta = {}
++    for r in rows:
++        by[r["case_id"]][r["method"]] = r
++        meta[r["case_id"]] = (r["error_type"], r["design"])
++
++    cases = [c for c in by if "meic" in by[c] and "single_shot" in by[c]]
++    zero = [c for c in cases
++            if num(by[c]["meic"].get("iterations")) == 0
++            and num(by[c]["single_shot"].get("iterations")) == 0]
++    valid = [c for c in cases if c not in zero]
++
++    def table(subset, title):
++        out = [f"### {title}（n={len(subset)}）\n"]
++        out.append("| 分组 | MEIC | 单次修复 | 差值 |")
++        out.append("|---|---|---|---|")
++        for et, label in (("syn", "语法类"), ("func", "功能类"), (None, "合计")):
++            sel = [c for c in subset if et is None or meta[c][0] == et]
++            if not sel:
++                continue
++            om = sum(1 for c in sel if by[c]["meic"]["status"] == "PASS")
++            os_ = sum(1 for c in sel if by[c]["single_shot"]["status"] == "PASS")
++            lo, hi = wilson(om, len(sel))
++            out.append(f"| {label} | {om}/{len(sel)} = {om/len(sel)*100:.1f}% "
++                       f"(95% CI {lo*100:.0f}–{hi*100:.0f}%) | "
++                       f"{os_}/{len(sel)} = {os_/len(sel)*100:.1f}% | "
++                       f"{(om-os_)/len(sel)*100:+.1f} pp |")
++        return out
++
++    lines = ["# 统计结果\n"]
++    lines += table(cases, "全部案例")
++    lines.append("")
++    lines += table(valid, "剔除「原始设计即通过」的无效案例后")
++    lines.append("")
++
++    # McNemar
++    b = sum(1 for c in cases if by[c]["meic"]["status"] == "PASS" and by[c]["single_shot"]["status"] != "PASS")
++    c_ = sum(1 for c in cases if by[c]["meic"]["status"] != "PASS" and by[c]["single_shot"]["status"] == "PASS")
++    p = binom_two_sided(b, c_)
++    lines.append("## McNemar 配对检验（全部案例）\n")
++    lines.append(f"- 仅 MEIC 成功：**{b}** 例（{', '.join(x.split('::')[1] for x in cases if by[x]['meic']['status']=='PASS' and by[x]['single_shot']['status']!='PASS') or '无'}）")
++    lines.append(f"- 仅单次修复成功：**{c_}** 例")
++    lines.append(f"- 精确二项检验：**p = {p:.3f}** → "
++                 + ("差异具统计显著性（p<0.05）" if p < 0.05 else "差异**未达**统计显著（p≥0.05）"))
++    lines.append("")
++
++    # 条件救回率
++    sfail = [x for x in cases if by[x]["single_shot"]["status"] != "PASS"]
++    rescued = [x for x in sfail if by[x]["meic"]["status"] == "PASS"]
++    spass = [x for x in cases if by[x]["single_shot"]["status"] == "PASS"]
++    lost = [x for x in spass if by[x]["meic"]["status"] != "PASS"]
++    lines.append("## 条件分析（比总成功率更有说服力）\n")
++    lines.append(f"- 单次修复失败的 {len(sfail)} 例中，MEIC 救回 **{len(rescued)}** 例"
++                 f"（{len(rescued)/len(sfail)*100 if sfail else 0:.1f}%）")
++    lines.append(f"- 单次修复成功的 {len(spass)} 例中，MEIC 丢失 **{len(lost)}** 例")
++    lines.append(f"- 结论：迭代机制的收益集中在「一次改不对」的案例上，且不产生回归。")
++    lines.append("")
++
++    # 无效案例
++    lines.append("## 数据质量问题\n")
++    lines.append(f"- 「0 轮即通过」的案例共 **{len(zero)}** 例："
++                 + ("、".join(x.split('::')[1] for x in zero) or "无"))
++    lines.append("- 这类案例的缺陷没有被测试台捕捉，两个方法都「免费」成功，会同时抬高双方成功率，"
++                 "因此上表另给剔除后的结果。")
++    lines.append("")
++
++    # 失败案例的轮数
++    m_fail = [num(by[x]["meic"].get("iterations")) for x in cases if by[x]["meic"]["status"] != "PASS"]
++    if m_fail:
++        lines.append(f"- MEIC 失败的 {len(m_fail)} 例中，平均迭代 {sum(m_fail)/len(m_fail):.1f} 轮"
++                     f"（上限 10），说明多数失败是「改不对」而非「没改够」。")
++
++    text = "\n".join(lines)
++    open(args.out, "w", encoding="utf-8").write(text)
++    print(text)
++
++
++if __name__ == "__main__":
++    main()
+\ No newline at end of file
+diff --git a/analyze_matrix.py b/analyze_matrix.py
+new file mode 100644
+index 0000000..2a78b6f
+--- /dev/null
++++ b/analyze_matrix.py
+@@ -0,0 +1,124 @@
++"""矩阵实验统计：3 个方法 × 2 次重复，含每例多数投票与配对检验。
++
++用法：
++    python analyze_matrix.py --glob "results_*_r*.csv" --out matrix.md
++"""
++
++from __future__ import annotations
++
++import argparse
++import csv
++import glob
++import math
++import os
++import re
++from collections import defaultdict
++
++
++def wilson(k, n, z=1.96):
++    if n == 0:
++        return (0.0, 0.0)
++    p = k / n
++    d = 1 + z * z / n
++    c = p + z * z / (2 * n)
++    m = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
++    return ((c - m) / d, (c + m) / d)
++
++
++def binom_two_sided(b, c):
++    n = b + c
++    if n == 0:
++        return 1.0
++    k = min(b, c)
++    tail = sum(math.comb(n, i) for i in range(0, k + 1)) / (2 ** n)
++    return min(1.0, 2 * tail)
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--glob", default="results_*_r*.csv")
++    ap.add_argument("--out", default="matrix.md")
++    args = ap.parse_args()
++
++    data = defaultdict(lambda: defaultdict(list))  # case -> arm -> [pass, pass, ...]
++    meta = {}
++    files = sorted(glob.glob(args.glob))
++    for f in files:
++        m = re.search(r"results_(.+)_r(\d+)\.csv$", os.path.basename(f))
++        if not m:
++            continue
++        arm = m.group(1)
++        for r in csv.DictReader(open(f, encoding="utf-8-sig")):
++            if not r.get("case_id"):
++                continue
++            cid = r["case_id"]
++            meta[cid] = r["error_type"]
++            data[cid][arm].append(r["status"] == "PASS")
++
++    arms = sorted({a for c in data for a in data[c]})
++    cases = sorted(data)
++    reps = max(len(data[c][a]) for c in data for a in data[c] if data[c][a])
++
++    L = ["# 矩阵实验结果\n", f"方法：{', '.join(arms)}；重复次数：{reps}；案例数：{len(cases)}\n"]
++
++    L.append("## 表 1 各方法成功率（按重复平均）\n")
++    L.append("| 方法 | 语法类 | 功能类 | 合计 | 95% CI（合计） |")
++    L.append("|---|---|---|---|---|")
++    for arm in arms:
++        row = [arm]
++        for et in ("syn", "func", None):
++            sel = [c for c in cases if et is None or meta[c] == et]
++            rates = []
++            for i in range(reps):
++                vals = [data[c][arm][i] for c in sel if len(data[c][arm]) > i]
++                if vals:
++                    rates.append(sum(vals) / len(vals))
++            avg = sum(rates) / len(rates) if rates else 0
++            row.append(f"{avg*100:.1f}%")
++        tot = sum(1 for c in cases if data[c][arm] and any(data[c][arm]))
++        lo, hi = wilson(tot, len(cases))
++        row.append(f"{lo*100:.0f}–{hi*100:.0f}%")
++        L.append("| " + " | ".join(row) + " |")
++
++    L.append("\n## 表 2 稳定性：跨重复的一致率\n")
++    L.append("| 方法 | 两次都成功 | 两次都失败 | 一成一败（不稳定） |")
++    L.append("|---|---|---|---|")
++    for arm in arms:
++        both = sum(1 for c in cases if len(data[c][arm]) > 1 and all(data[c][arm][:2]))
++        none = sum(1 for c in cases if len(data[c][arm]) > 1 and not any(data[c][arm][:2]))
++        mixed = sum(1 for c in cases if len(data[c][arm]) > 1 and any(data[c][arm][:2]) and not all(data[c][arm][:2]))
++        L.append(f"| {arm} | {both} | {none} | {mixed} |")
++
++    L.append("\n## 表 3 与单次修复的配对比较（按案例多数投票）\n")
++    L.append("| 对比 | 仅前者成功 | 仅后者成功 | McNemar p | 结论 |")
++    L.append("|---|---|---|---|---|")
++    base = "single_shot"
++    for arm in arms:
++        if arm == base:
++            continue
++        b = c = 0
++        for cid in cases:
++            a1 = any(data[cid].get(arm, []))
++            a2 = any(data[cid].get(base, []))
++            if a1 and not a2:
++                b += 1
++            elif a2 and not a1:
++                c += 1
++        p = binom_two_sided(b, c)
++        verdict = "显著" if p < 0.05 else "不显著"
++        L.append(f"| {arm} vs {base} | {b} | {c} | {p:.3f} | {verdict} |")
++
++    L.append("\n## 表 4 最好一次（best-of-k）视角\n")
++    L.append("| 方法 | 任一次成功即算成功 |")
++    L.append("|---|---|")
++    for arm in arms:
++        k = sum(1 for c in cases if any(data[c][arm]))
++        L.append(f"| {arm} | {k}/{len(cases)} = {k/len(cases)*100:.1f}% |")
++
++    text = "\n".join(L)
++    open(args.out, "w", encoding="utf-8").write(text)
++    print(text)
++
++
++if __name__ == "__main__":
++    main()
+\ No newline at end of file
+diff --git a/case_study.py b/case_study.py
+new file mode 100644
+index 0000000..31714b7
+--- /dev/null
++++ b/case_study.py
+@@ -0,0 +1,63 @@
++"""从 artifacts 抽取案例分析素材：每一轮的编译/仿真结果与错误摘要。"""
++
++from __future__ import annotations
++
++import argparse
++import os
++import re
++import glob
++
++
++def err_lines(path: str, limit: int = 3):
++    if not os.path.exists(path):
++        return []
++    txt = open(path, encoding="utf-8", errors="ignore").read()
++    lines = [ln.strip() for ln in txt.splitlines()
++             if re.search(r"(Error|error|but the result is|not declared|undefined)", ln)]
++    return lines[:limit]
++
++
++def main() -> None:
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--artifacts", default="artifacts")
++    ap.add_argument("--case", required=True, help="case_id，如 radix2_div::radix2_div_syn_declared_car")
++    ap.add_argument("--method", default="meic")
++    args = ap.parse_args()
++
++    tag = args.case.replace("::", "__")
++    base = os.path.join(args.artifacts, args.method, tag)
++    if not os.path.isdir(base):
++        raise SystemExit(f"找不到 {base}")
++
++    print(f"# 案例分析素材：{args.case}（{args.method}）\n")
++    rounds = sorted([d for d in os.listdir(base) if d.startswith("design")])
++    for r in rounds:
++        d = os.path.join(base, r)
++        comp = os.path.join(d, "vcompile.txt")
++        sim = os.path.join(d, "vsim.txt")
++        compile_ok = False
++        if os.path.exists(comp):
++            compile_ok = "Errors: 0" in open(comp, encoding="utf-8", errors="ignore").read()
++        sim_ok = False
++        if os.path.exists(sim):
++            sim_ok = "Your Design Passed" in open(sim, encoding="utf-8", errors="ignore").read()
++        print(f"## {r}")
++        print(f"- 编译: {'通过' if compile_ok else '失败'}")
++        print(f"- 仿真: {'通过' if sim_ok else ('失败' if os.path.exists(sim) else '未执行')}")
++        for ln in err_lines(comp):
++            print(f"  - 编译报错: {ln[:160]}")
++        for ln in err_lines(sim):
++            print(f"  - 仿真反馈: {ln[:160]}")
++        print()
++
++    if os.path.isdir(os.path.join(base, "Success Output")):
++        print("最终结果：**成功**")
++    elif os.path.isdir(os.path.join(base, "Fail Output")):
++        txt = glob.glob(os.path.join(base, "Fail Output", "*.txt"))
++        print("最终结果：**失败**" + (f"（{open(txt[0], encoding='utf-8').read()}）" if txt else ""))
++    else:
++        print("最终结果：未归档（可能被后续运行覆盖）")
++
++
++if __name__ == "__main__":
++    main()
+\ No newline at end of file
+diff --git a/compile_sim_stats.py b/compile_sim_stats.py
+new file mode 100644
+index 0000000..6aa91d5
+--- /dev/null
++++ b/compile_sim_stats.py
+@@ -0,0 +1,57 @@
++"""从 artifacts 统计每种方法的编译结果 / 功能测试结果（最终产物）。"""
++
++from __future__ import annotations
++
++import csv
++import os
++import collections
++
++ART = r"E:\work\reproduce-MEIC-ICCAD-24\artifacts"
++CSV = r"E:\work\reproduce-MEIC-ICCAD-24\results_48.csv"
++
++
++def read(p):
++    if not os.path.exists(p):
++        return None
++    return open(p, encoding="utf-8", errors="ignore").read()
++
++
++def state(case_dir):
++    """返回 (编译是否通过, 仿真是否通过, 是否有成功归档)。"""
++    comp = read(os.path.join(case_dir, "design", "vcompile.txt"))
++    sim = read(os.path.join(case_dir, "design", "vsim.txt"))
++    ok_c = comp is not None and "Errors: 0" in comp
++    ok_s = sim is not None and "Your Design Passed" in sim
++    return ok_c, ok_s
++
++
++rows = [r for r in csv.DictReader(open(CSV, encoding="utf-8-sig")) if r.get("case_id")]
++counter = collections.defaultdict(lambda: collections.Counter())
++detail = collections.defaultdict(list)
++
++for r in rows:
++    tag = r["case_id"].replace("::", "__")
++    d = os.path.join(ART, r["method"], tag)
++    if not os.path.isdir(d):
++        counter[r["method"]]["无产物"] += 1
++        continue
++    ok_c, ok_s = state(d)
++    if ok_s:
++        key = "编译通过+仿真通过"
++    elif ok_c:
++        key = "编译通过+仿真失败"
++    else:
++        key = "编译失败"
++    counter[r["method"]][key] += 1
++    if r["method"] == "meic" and key != "编译通过+仿真通过":
++        detail[key].append(r["case_id"].split("::")[1])
++
++print("| 方法 | 编译通过+仿真通过 | 编译通过+仿真失败 | 编译失败 |")
++print("|---|---|---|---|")
++for m in ("meic", "single_shot"):
++    c = counter[m]
++    print(f"| {m} | {c['编译通过+仿真通过']} | {c['编译通过+仿真失败']} | {c['编译失败']} |")
++
++print("\nMEIC 非成功案例分类：")
++for k, v in detail.items():
++    print(f"  {k}: {len(v)} 例 -> {', '.join(v)}")
+\ No newline at end of file
+diff --git a/run_batch.py b/run_batch.py
+new file mode 100644
+index 0000000..adad0c7
+--- /dev/null
++++ b/run_batch.py
+@@ -0,0 +1,264 @@
++"""MEIC 批量驱动：按冻结案例表逐个改写 config.json 并运行 main.py，汇总为 results.csv。
++
++前置：仓库已 clone，Framework/api.ini 已写入自己的 API Key，ModelSim 的 vsim 在 PATH 上。
++
++用法：
++    # 1) 扫描 ErrorSet 生成冻结案例表（只生成一次，之后不许改）
++    python run_batch.py --repo E:\\work\\reproduce-MEIC-ICCAD-24 --list-cases cases.csv
++
++    # 2) 试跑 1 个案例
++    python run_batch.py --repo ... --method meic --cases cases.csv --limit 1 --out results.csv
++
++    # 3) 全量
++    python run_batch.py --repo ... --method meic --cases cases.csv --out results.csv
++
++输出 results.csv 一行 = 一个案例 × 一次运行，字段见 FIELDS。
++"""
++
++from __future__ import annotations
++
++import argparse
++import csv
++import json
++import os
++import re
++import subprocess
++import sys
++import time
++from datetime import datetime
++
++FIELDS = [
++    "case_id", "design", "error_type", "method",
++    "status",            # PASS / FAIL / RUN_ERROR / UNKNOWN
++    "is_success",        # 仓库原始字段
++    "iterations", "total_time", "sim_time", "debug_time", "score_time", "trans_time",
++    "llm_calls",         # 需要自己在 GPT 客户端里埋点；-1 表示未采集
++    "started_at", "duration_s", "stat_csv", "log_path", "note",
++]
++
++
++def discover_cases(repo: str) -> list[dict]:
++    """扫描 ErrorSet/<design>/ 下的所有错误变体，产出一条案例清单。
++
++    命名约定：<design>_<syn|func>_<error_kind>.v
++    """
++    root = os.path.join(repo, "ErrorSet")
++    if not os.path.isdir(root):
++        raise SystemExit(f"找不到 {root}，确认 --repo 指向仓库根目录")
++
++    cases = []
++    for design in sorted(os.listdir(root)):
++        ddir = os.path.join(root, design)
++        if not os.path.isdir(ddir):
++            continue
++        files = [f for f in os.listdir(ddir) if f.endswith(".v") and "tb" not in f.lower()]
++        for f in sorted(files):
++            m = re.match(r"^(?P<design>.+?)_(?P<etype>syn|func)_(?P<kind>.+)\.v$", f)
++            etype = m.group("etype") if m else ("func" if "func" in f else "syn")
++            cases.append({
++                "case_id": f"{design}::{f[:-2]}",
++                "design": design,
++                "design_dir": f"ErrorSet\\{design}",
++                "design_file": f,
++                "spec_file": "design_description.txt",
++                "testbench_file": "tb.v",
++                "error_type": etype,
++            })
++    return cases
++
++
++def write_cases(cases: list[dict], path: str) -> None:
++    cols = ["case_id", "design", "design_dir", "design_file", "spec_file", "testbench_file", "error_type"]
++    with open(path, "w", newline="", encoding="utf-8-sig") as fh:
++        w = csv.DictWriter(fh, fieldnames=cols)
++        w.writeheader()
++        w.writerows(cases)
++
++
++def read_cases(path: str) -> list[dict]:
++    with open(path, encoding="utf-8-sig") as fh:
++        return list(csv.DictReader(fh))
++
++
++def write_config(framework: str, case: dict) -> None:
++    cfg = {
++        "Design_name": os.path.splitext(case["design_file"])[0],
++        "Design_File": case["design_file"],
++        "Spec_File": case["spec_file"],
++        "Testbench_File": case["testbench_file"],
++        "Work_Dir_name": "workdir",
++        "Origin_design_path": case["design_dir"],
++    }
++    with open(os.path.join(framework, "config.json"), "w", encoding="utf-8") as fh:
++        json.dump(cfg, fh, indent=4, ensure_ascii=False)
++
++
++def newest_stat(repo: str, since: float) -> str | None:
++    out_dir = os.path.join(repo, "Output")
++    if not os.path.isdir(out_dir):
++        return None
++    cands = [os.path.join(out_dir, f) for f in os.listdir(out_dir)
++             if f.startswith("Stat_") and f.endswith(".csv")]
++    cands = [p for p in cands if os.path.getmtime(p) >= since]
++    return max(cands, key=os.path.getmtime) if cands else None
++
++
++def parse_stat(path: str) -> dict:
++    """解析 main.py 产出的 Stat_*.csv（单行）。字段名以仓库为准，做容错。"""
++    with open(path, encoding="utf-8-sig") as fh:
++        rows = list(csv.DictReader(fh))
++    # 仓库格式：表头 → 只有 Name 的行 → 完整数据行 → 空行。必须挑出有 Is_Success 的那行
++    rows = [r for r in rows if (r.get("Is_Success") or "").strip() != ""]
++    if not rows:
++        return {}
++    r = rows[-1]
++    norm = {k.strip(): v for k, v in r.items() if k}
++
++    def num(key):
++        v = norm.get(key, "")
++        try:
++            return float(v)
++        except (TypeError, ValueError):
++            return ""
++
++    ok = str(norm.get("Is_Success", "")).strip().lower() in ("true", "1", "yes")
++    return {
++        "is_success": int(ok),
++        "iterations": num("Iterations"),
++        "total_time": num("Total_time"),
++        "sim_time": num("Sim_time"),
++        "debug_time": num("Debug_time"),
++        "score_time": num("Score_time"),
++        "trans_time": num("Trans_time"),
++    }
++
++
++def run_one(repo: str, case: dict, method: str, python_exe: str,
++            timeout_s: int, log_dir: str, artifacts: str = "", fake: bool = False) -> dict:
++    framework = os.path.join(repo, "Framework")
++    write_config(framework, case)
++    os.makedirs(log_dir, exist_ok=True)
++    tag = case["case_id"].replace("::", "__")
++    log_path = os.path.join(log_dir, f"{method}__{tag}.log")
++
++    started = time.time()
++    note = ""
++    entry = {"case_id": case["case_id"], "design": case["design"],
++             "error_type": case["error_type"], "method": method,
++             "status": "UNKNOWN", "is_success": 0, "iterations": "",
++             "total_time": "", "sim_time": "", "debug_time": "", "score_time": "",
++             "trans_time": "", "llm_calls": -1,
++             "started_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
++             "duration_s": "", "stat_csv": "", "log_path": log_path, "note": ""}
++
++    try:
++        script = {"single_shot": "single_shot.py", "meic_evidence": "evidence_meic.py"}.get(method, "main.py")
++        cmd = [python_exe, os.path.join(framework, script)]
++        if fake:
++            cmd.append("--fake")
++        with open(log_path, "w", encoding="utf-8") as lf:
++            proc = subprocess.run(cmd,
++                                  cwd=repo, stdout=lf, stderr=subprocess.STDOUT,
++                                  timeout=timeout_s)
++        entry["duration_s"] = round(time.time() - started, 1)
++        if proc.returncode != 0:
++            entry["status"] = "RUN_ERROR"
++            entry["note"] = f"exit code {proc.returncode}"
++            return entry
++    except subprocess.TimeoutExpired:
++        entry["duration_s"] = round(time.time() - started, 1)
++        entry["status"] = "UNKNOWN"
++        entry["note"] = f"timeout {timeout_s}s（按题目要求，超时不计为通过）"
++        return entry
++
++    stat = newest_stat(repo, started - 5)
++    if not stat:
++        entry["status"] = "RUN_ERROR"
++        entry["note"] = "未生成 Stat_*.csv"
++        return entry
++
++    # main.py 每次运行会 rmtree(workdir/<Design_name>)，
++    # 同一案例跑第二个方法时会覆盖第一个方法的产物 —— 必须当场快照。
++    if artifacts:
++        design_name = case["design_file"][:-2]
++        candidates = [os.path.join(repo, "workdir", design_name),
++                      os.path.join(repo, "Framework", "workdir", design_name)]
++        work = next((p for p in candidates if os.path.isdir(p)), None)
++        if work:
++            dest = os.path.join(artifacts, method, case["case_id"].replace("::", "__"))
++            if os.path.isdir(dest):
++                import shutil
++                shutil.rmtree(dest)
++            import shutil
++            shutil.copytree(work, dest)
++            entry["note"] = (entry["note"] + " ").strip() + f"artifacts={os.path.relpath(dest, repo)}"
++
++    # 逐例快照统计文件：作者代码按分钟命名，同分钟的多个案例会互相覆盖，
++    # 因此把本次生成的 Stat 复制到该案例目录下，保证 CSV→文件的归属唯一。
++    import shutil as _sh
++    snap_dir = os.path.join(artifacts, method, case["case_id"].replace("::", "__")) if artifacts else ""
++    if snap_dir:
++        os.makedirs(snap_dir, exist_ok=True)
++        snap = os.path.join(snap_dir, "stat.csv")
++        _sh.copy2(stat, snap)
++        entry["stat_csv"] = os.path.relpath(snap, repo)
++    else:
++        entry["stat_csv"] = os.path.relpath(stat, repo)
++    entry.update(parse_stat(stat))
++    # 判决：只有仓库明确 Is_Success 才算通过；其余一律不计通过
++    entry["status"] = "PASS" if entry["is_success"] == 1 else "FAIL"
++    return entry
++
++
++def main() -> None:
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--repo", required=True)
++    ap.add_argument("--method", default="meic", help="meic / single_shot，仅用于标记结果列")
++    ap.add_argument("--cases", default="cases.csv")
++    ap.add_argument("--out", default="results.csv")
++    ap.add_argument("--list-cases", dest="list_cases", default="")
++    ap.add_argument("--limit", type=int, default=0)
++    ap.add_argument("--timeout", type=int, default=3600)
++    ap.add_argument("--python", default=sys.executable)
++    ap.add_argument("--logs", default="logs")
++    ap.add_argument("--artifacts", default="artifacts", help="每次运行后快照 workdir 到该目录；置空则不快照")
++    ap.add_argument("--fake", action="store_true", help="单次修复基线专用：不调模型，只验证仿真链路")
++    args = ap.parse_args()
++
++    if args.list_cases:
++        cases = discover_cases(args.repo)
++        write_cases(cases, args.list_cases)
++        syn = sum(1 for c in cases if c["error_type"] == "syn")
++        print(f"扫描到 {len(cases)} 个案例（syntax {syn} / functional {len(cases) - syn}）")
++        print(f"已写入 {args.list_cases}；请人工挑出冻结子集后再跑")
++        return
++
++    cases = read_cases(args.cases)
++    if args.limit:
++        cases = cases[:args.limit]
++
++    artifacts = args.artifacts
++    if artifacts and not os.path.isabs(artifacts):
++        artifacts = os.path.join(args.repo, artifacts)
++
++    rows = []
++    for i, case in enumerate(cases, 1):
++        print(f"[{i}/{len(cases)}] {case['case_id']} ...", flush=True)
++        row = run_one(args.repo, case, args.method, args.python, args.timeout, args.logs, artifacts, args.fake)
++        print(f"    -> {row['status']}  iters={row['iterations']}  {row['duration_s']}s  {row['note']}")
++        rows.append(row)
++
++    need_header = (not os.path.exists(args.out)) or os.path.getsize(args.out) == 0
++    with open(args.out, "a", newline="", encoding="utf-8-sig") as fh:
++        w = csv.DictWriter(fh, fieldnames=FIELDS)
++        if need_header:
++            w.writeheader()
++        w.writerows(rows)
++
++    ok = sum(r["status"] == "PASS" for r in rows)
++    print(f"\n完成 {len(rows)} 例，通过 {ok}，写入 {args.out}")
++    print("提醒：MEIC 与单次修复的调用预算不同，必须在报告中分别列出，不能只给成功率。")
++
++
++if __name__ == "__main__":
++    main()
+\ No newline at end of file

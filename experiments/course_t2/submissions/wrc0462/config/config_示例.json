@@ -1,0 +1,8 @@
+{
+    "Design_name": "accu_syn_declared_var",
+    "Design_File": "accu_syn_declared_var.v",
+    "Spec_File": "design_description.txt",
+    "Testbench_File": "tb.v",
+    "Work_Dir_name": "workdir",
+    "Origin_design_path": "ErrorSet\\accu"
+}

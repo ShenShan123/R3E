@@ -1,0 +1,8 @@
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+Start time: 20:44:22 on Nov 22,2026
+vlog -work work ./design/accu_syn_declared_var.v ./design/tb.v -l ./design/vcompile.txt 
+-- Compiling module accu
+** Error (suppressible): ./design/accu_syn_declared_var.v(17): (vlog-2388) 'data_out' already declared in this scope (accu).
+-- Compiling module tb
+End time: 20:44:22 on Nov 22,2026, Elapsed time: 0:00:00
+Errors: 1, Warnings: 0

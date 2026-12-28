@@ -1,0 +1,2109 @@
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:01:00 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:01:00 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:01:00 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'waddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(8).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'raddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(12).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# This is testbench: expected result is wfull=32'H00000001, rempty=32'H00000000, rdata=8'H01, but the actual result is wfull=32'H1, rempty=32'H0, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 560 ns  Iteration: 0  Instance: /tb
+# End time: 21:01:02 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:01:08 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:01:08 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:01:08 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'waddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(9).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'raddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(13).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# This is testbench: expected result is wfull=32'H00000001, rempty=32'H00000000, rdata=8'H01, but the actual result is wfull=32'H1, rempty=32'H0, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 560 ns  Iteration: 0  Instance: /tb
+# End time: 21:01:10 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:01:15 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:01:16 on Nov 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:01:16 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'waddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(9).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'raddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(13).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# This is testbench: expected result is wfull=32'H00000001, rempty=32'H00000000, rdata=8'H01, but the actual result is wfull=32'H1, rempty=32'H0, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 560 ns  Iteration: 0  Instance: /tb
+# End time: 21:01:17 on Nov 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:01:23 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:01:23 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:01:23 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'waddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(9).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'raddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(13).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# This is testbench: expected result is wfull=32'H00000001, rempty=32'H00000000, rdata=8'H01, but the actual result is wfull=32'H1, rempty=32'H0, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 560 ns  Iteration: 0  Instance: /tb
+# End time: 21:01:24 on Nov 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:01:33 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:01:33 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:01:33 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'waddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(9).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'raddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(13).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# This is testbench: expected result is wfull=32'H00000001, rempty=32'H00000000, rdata=8'H01, but the actual result is wfull=32'H1, rempty=32'H0, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 560 ns  Iteration: 0  Instance: /tb
+# End time: 21:01:35 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:01:40 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:01:40 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:01:40 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'waddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(9).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'raddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(13).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# This is testbench: expected result is wfull=32'H00000001, rempty=32'H00000000, rdata=8'H01, but the actual result is wfull=32'H1, rempty=32'H0, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 560 ns  Iteration: 0  Instance: /tb
+# End time: 21:01:42 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:01:47 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:01:47 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:01:47 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'waddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(9).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# ** Warning: (vsim-3015) ./design/asyn_fifo_func_insufficient_bitwidth.v(136): [PCDPC] - Port size (4) does not match connection size (3) for port 'raddr'. The port definition is at: ./design/asyn_fifo_func_insufficient_bitwidth.v(13).
+#    Time: 0 ns  Iteration: 0  Instance: /tb/uut/dual_port_RAM File: ./design/asyn_fifo_func_insufficient_bitwidth.v
+# This is testbench: expected result is wfull=32'H00000001, rempty=32'H00000000, rdata=8'H01, but the actual result is wfull=32'H1, rempty=32'H0, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 560 ns  Iteration: 0  Instance: /tb
+# End time: 21:01:49 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:01:56 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:01:56 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:01:56 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# This is testbench: expected result is wfull=32'H00000000, rempty=32'H00000000, rdata=8'Hb2, but the actual result is wfull=32'H0, rempty=32'H1, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 720 ns  Iteration: 0  Instance: /tb
+# End time: 21:01:58 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:02:03 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:02:03 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:02:03 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# This is testbench: expected result is wfull=32'H00000000, rempty=32'H00000000, rdata=8'Hb2, but the actual result is wfull=32'H0, rempty=32'H1, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 720 ns  Iteration: 0  Instance: /tb
+# End time: 21:02:05 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:02:11 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:02:11 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:02:11 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# This is testbench: expected result is wfull=32'H00000000, rempty=32'H00000000, rdata=8'Hb2, but the actual result is wfull=32'H0, rempty=32'H1, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 720 ns  Iteration: 0  Instance: /tb
+# End time: 21:02:13 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+E:\work\reproduce-MEIC-ICCAD-24
+Save to json: 'DebugGPT_2026-11-22_21-01-02.json'
+Save to json: 'ScoreGPT_2026-11-22_21-01-02.json'
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH)-1;
+
+
+reg 	[ADDR_WIDTH:0]	waddr_bin;
+reg 	[ADDR_WIDTH:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH:0]	waddr_gray;
+wire 	[ADDR_WIDTH:0]	raddr_gray;
+reg 	[ADDR_WIDTH:0]	wptr;
+reg 	[ADDR_WIDTH:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH:0]	wptr_buff;
+reg		[ADDR_WIDTH:0]	wptr_syn;
+reg		[ADDR_WIDTH:0]	rptr_buff;
+reg		[ADDR_WIDTH:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH:ADDR_WIDTH-1],rptr_syn[ADDR_WIDTH-2:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin[ADDR_WIDTH-1:0];
+assign raddr = raddr_bin[ADDR_WIDTH-1:0];
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 85
+modified code: 88
+
+-System: original code: 85
+modified code: 88
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH)-1;
+
+
+reg 	[ADDR_WIDTH:0]	waddr_bin;
+reg 	[ADDR_WIDTH:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH:0]	waddr_gray;
+wire 	[ADDR_WIDTH:0]	raddr_gray;
+reg 	[ADDR_WIDTH:0]	wptr;
+reg 	[ADDR_WIDTH:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH:0]	wptr_buff;
+reg		[ADDR_WIDTH:0]	wptr_syn;
+reg		[ADDR_WIDTH:0]	rptr_buff;
+reg		[ADDR_WIDTH:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH:ADDR_WIDTH-1],rptr_syn[ADDR_WIDTH-2:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH:0]	waddr;
+wire [ADDR_WIDTH:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin;
+assign raddr = raddr_bin;
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr[ADDR_WIDTH-1:0]),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr[ADDR_WIDTH-1:0]),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 90
+modified code: 92
+
+-System: original code: 90
+modified code: 92
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH)-1;
+
+
+reg 	[ADDR_WIDTH:0]	waddr_bin;
+reg 	[ADDR_WIDTH:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH:0]	waddr_gray;
+wire 	[ADDR_WIDTH:0]	raddr_gray;
+reg 	[ADDR_WIDTH:0]	wptr;
+reg 	[ADDR_WIDTH:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH:0]	wptr_buff;
+reg		[ADDR_WIDTH:0]	wptr_syn;
+reg		[ADDR_WIDTH:0]	rptr_buff;
+reg		[ADDR_WIDTH:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH:ADDR_WIDTH-1],rptr_syn[ADDR_WIDTH-2:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin[ADDR_WIDTH-1:0];
+assign raddr = raddr_bin[ADDR_WIDTH-1:0];
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 85
+modified code: 95
+
+-System: original code: 85
+modified code: 95
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH)-1;
+
+
+reg 	[ADDR_WIDTH:0]	waddr_bin;
+reg 	[ADDR_WIDTH:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH:0]	waddr_gray;
+wire 	[ADDR_WIDTH:0]	raddr_gray;
+reg 	[ADDR_WIDTH:0]	wptr;
+reg 	[ADDR_WIDTH:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH:0]	wptr_buff;
+reg		[ADDR_WIDTH:0]	wptr_syn;
+reg		[ADDR_WIDTH:0]	rptr_buff;
+reg		[ADDR_WIDTH:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH:ADDR_WIDTH-1],rptr_syn[ADDR_WIDTH-2:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH:0]	waddr;
+wire [ADDR_WIDTH:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin[ADDR_WIDTH-1:0];
+assign raddr = raddr_bin[ADDR_WIDTH-1:0];
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr[ADDR_WIDTH-1:0]),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr[ADDR_WIDTH-1:0]),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 95
+modified code: 90
+
+-System: original code: 95
+modified code: 90
+
+-System: Please fix the code
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH)-1;
+
+
+reg 	[ADDR_WIDTH:0]	waddr_bin;
+reg 	[ADDR_WIDTH:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH:0]	waddr_gray;
+wire 	[ADDR_WIDTH:0]	raddr_gray;
+reg 	[ADDR_WIDTH:0]	wptr;
+reg 	[ADDR_WIDTH:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH:0]	wptr_buff;
+reg		[ADDR_WIDTH:0]	wptr_syn;
+reg		[ADDR_WIDTH:0]	rptr_buff;
+reg		[ADDR_WIDTH:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH:ADDR_WIDTH-1],rptr_syn[ADDR_WIDTH-2:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin[ADDR_WIDTH-1:0];
+assign raddr = raddr_bin[ADDR_WIDTH-1:0];
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 88
+modified code: 88
+
+-System: original code: 88
+modified code: 88
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH)-1;
+
+
+reg 	[ADDR_WIDTH:0]	waddr_bin;
+reg 	[ADDR_WIDTH:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH:0]	waddr_gray;
+wire 	[ADDR_WIDTH:0]	raddr_gray;
+reg 	[ADDR_WIDTH:0]	wptr;
+reg 	[ADDR_WIDTH:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH:0]	wptr_buff;
+reg		[ADDR_WIDTH:0]	wptr_syn;
+reg		[ADDR_WIDTH:0]	rptr_buff;
+reg		[ADDR_WIDTH:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH:ADDR_WIDTH-1],rptr_syn[ADDR_WIDTH-2:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin[ADDR_WIDTH-1:0];
+assign raddr = raddr_bin[ADDR_WIDTH-1:0];
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 95
+modified code: 95
+
+-System: original code: 95
+modified code: 95
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH)-1;
+
+
+reg 	[ADDR_WIDTH:0]	waddr_bin;
+reg 	[ADDR_WIDTH:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH:0]	waddr_gray;
+wire 	[ADDR_WIDTH:0]	raddr_gray;
+reg 	[ADDR_WIDTH:0]	wptr;
+reg 	[ADDR_WIDTH:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH:0]	wptr_buff;
+reg		[ADDR_WIDTH:0]	wptr_syn;
+reg		[ADDR_WIDTH:0]	rptr_buff;
+reg		[ADDR_WIDTH:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH:ADDR_WIDTH-1],rptr_syn[ADDR_WIDTH-2:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin[ADDR_WIDTH-1:0];
+assign raddr = raddr_bin[ADDR_WIDTH-1:0];
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 85
+modified code: 85
+
+-System: original code: 85
+modified code: 85
+
+-System: Move on
+
+-GPTFIXer:
+Looking at the simulation report, the issue is that `waddr` and `raddr` are declared as `[ADDR_WIDTH-1:0]` (3 bits for DEPTH=16), but the `dual_port_RAM` module expects `[$clog2(DEPTH)-1:0]` which is 4 bits (since $clog2(16)=4). The port connection produces a 4-bit vs 3-bit mismatch warning, and the address bits get misaligned ！ causing writes/reads to land at the wrong RAM locations, so `rdata` reads back as `X`.
+
+The fix is to declare `waddr`/`raddr` as `[ADDR_WIDTH:0]` (matching the RAM port width of `$clog2(DEPTH)` bits) and slice the lower `ADDR_WIDTH` bits when driving the RAM. Also, the `wptr_buff`/`wptr_syn` and `rptr_buff`/`rptr_syn` in the synchronizers must use the correct full width (which they already do). The actual root cause here is the width mismatch on the RAM address connection.
+
+A corrected version ！ declaring `waddr`/`raddr` as `[ADDR_WIDTH:0]` and passing `waddr[ADDR_WIDTH-1:0]` / `raddr[ADDR_WIDTH-1:0]` to RAM ！ will eliminate the warning and give correct behavior. Note the spec says for DEPTH=8 use 4-bit pointer and lower 3 bits as RAM address, which works when passing the sliced binary address (not the gray code).
+
+The proper fix is to drive RAM with the sliced binary address, and ensure the RAM address port width matches. Since `$clog2(16) = 4`, the RAM port is 4-bit, but ADDR_WIDTH-1:0 is 3-bit ！ hence a genuine mismatch. The cleanest fix is to size the RAM address as `$clog2(DEPTH)-1` bits (i.e., `ADDR_WIDTH`) so it matches.
+
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH);
+
+
+reg 	[ADDR_WIDTH-1:0]	waddr_bin;
+reg 	[ADDR_WIDTH-1:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH-1:0]	waddr_gray;
+wire 	[ADDR_WIDTH-1:0]	raddr_gray;
+reg 	[ADDR_WIDTH-1:0]	wptr;
+reg 	[ADDR_WIDTH-1:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH-1:0]	wptr_buff;
+reg		[ADDR_WIDTH-1:0]	wptr_syn;
+reg		[ADDR_WIDTH-1:0]	rptr_buff;
+reg		[ADDR_WIDTH-1:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH-1:ADDR_WIDTH-2],rptr_syn[ADDR_WIDTH-3:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin;
+assign raddr = raddr_bin;
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 70
+modified code: 90
+
+-System: original code: 70
+modified code: 90
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH);
+
+
+reg 	[ADDR_WIDTH-1:0]	waddr_bin;
+reg 	[ADDR_WIDTH-1:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH-1:0]	waddr_gray;
+wire 	[ADDR_WIDTH-1:0]	raddr_gray;
+reg 	[ADDR_WIDTH-1:0]	wptr;
+reg 	[ADDR_WIDTH-1:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH-1:0]	wptr_buff;
+reg		[ADDR_WIDTH-1:0]	wptr_syn;
+reg		[ADDR_WIDTH-1:0]	rptr_buff;
+reg		[ADDR_WIDTH-1:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH-1:ADDR_WIDTH-2],rptr_syn[ADDR_WIDTH-3:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin;
+assign raddr = raddr_bin;
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 85
+modified code: 85
+
+-System: original code: 85
+modified code: 85
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH);
+
+
+reg 	[ADDR_WIDTH-1:0]	waddr_bin;
+reg 	[ADDR_WIDTH-1:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH-1:0]	waddr_gray;
+wire 	[ADDR_WIDTH-1:0]	raddr_gray;
+reg 	[ADDR_WIDTH-1:0]	wptr;
+reg 	[ADDR_WIDTH-1:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH-1:0]	wptr_buff;
+reg		[ADDR_WIDTH-1:0]	wptr_syn;
+reg		[ADDR_WIDTH-1:0]	rptr_buff;
+reg		[ADDR_WIDTH-1:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH-1:ADDR_WIDTH-2],rptr_syn[ADDR_WIDTH-3:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin;
+assign raddr = raddr_bin;
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 95
+modified code: 95
+
+-System: original code: 95
+modified code: 95
+
+-System: Move on

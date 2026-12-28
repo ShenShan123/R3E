@@ -1,0 +1,4 @@
+Name,Is_Success,Error_type,Iterations,Total_time,Sim_time,Debug_time,Score_time,Trans_time
+adder_8bit_func_logical_error,,,,,,,,
+adder_8bit_func_logical_error,False,func,9,38.47,20.61,12.99,4.57,0.3
+,,,,,,,,

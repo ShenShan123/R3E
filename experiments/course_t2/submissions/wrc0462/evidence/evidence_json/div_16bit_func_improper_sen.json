@@ -1,0 +1,76 @@
+{
+  "case": "div_16bit_func_improper_sen",
+  "success": false,
+  "decisions": [
+    {
+      "round": 1,
+      "decision": "accept",
+      "reason": "R1 编译由失败转为通过",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 2,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（40 → 45）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 3,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（20 → 45）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 4,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（60 → 95）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 5,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（85 → 88）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 6,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（55 → 90）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 7,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（60 → 95）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 8,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（75 → 90）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 9,
+      "decision": "accept",
+      "reason": "R4 评分不低于原版（85 → 95）",
+      "compiles": true,
+      "sim_passed": false
+    },
+    {
+      "round": 10,
+      "decision": "reject",
+      "reason": "R4 评分下降（[95, 85]）",
+      "compiles": true,
+      "sim_passed": false
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 17:20:48 on Nov 22,2026
+# vlog -work work ./design/accu_syn_declared_var.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module accu
+# ** Error (suppressible): ./design/accu_syn_declared_var.v(17): (vlog-2388) 'data_out' already declared in this scope (accu).
+# 
+# -- Compiling module tb
+# End time: 17:20:48 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: E:/modeltech64_10.4/win64/vlog failed.
+# Error in macro ./wave.do line 10
+# E:/modeltech64_10.4/win64/vlog failed.
+#     while executing
+# "vlog    -work    work    ./design/*.v -l ./design/vcompile.txt"
+# quit
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 17:20:52 on Nov 22,2026
+# vlog -work work ./design/accu_syn_declared_var.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module accu
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 17:20:52 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 17:20:52 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.accu(fast)
+# ===========Your Design Passed===========
+# ** Note: $finish    : ./design/tb.v(65)
+#    Time: 1630 ns  Iteration: 0  Instance: /tb
+# End time: 17:20:53 on Nov 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+E:\work\reproduce-MEIC-ICCAD-24
+Save to json: 'SingleShot_2026-11-22_17-20-48.json'
+
+-SingleShot 修复输出:
+```verilog
+`timescale 1ns/1ns
+
+module accu(
+    input               clk         ,   
+    input               rst_n       ,
+    input       [7:0]   data_in     ,
+    input               valid_in     ,
+ 
+    output  reg         valid_out     ,
+    output  reg [9:0]   data_out
+);
+    
+   reg [1:0] count;
+   wire add_cnt;
+   wire ready_add;
+   wire end_cnt;
+   reg [9:0]   data_out_reg;
+
+   assign add_cnt = ready_add;
+   assign end_cnt = ready_add && (count == 'd3);
+   
+   //count
+   always @(posedge clk or negedge rst_n) begin
+       if(!rst_n) begin
+          count <= 0;
+       end
+       else if(end_cnt) begin
+          count <= 0;
+       end
+       else if(add_cnt) begin
+          count <= count + 1;
+       end
+   end
+
+    //data_out_reg
+   always @(posedge clk or negedge rst_n) begin
+      if(!rst_n) begin
+        data_out_reg <= 0;
+      end
+      else if (add_cnt && count == 0) begin
+          data_out_reg <= data_in;
+      end
+      else if (add_cnt) begin
+          data_out_reg <= data_out_reg + data_in;
+      end
+   end
+
+    //data_out
+   always @(posedge clk or negedge rst_n) begin
+      if(!rst_n) begin
+        data_out <= 0;
+      end
+      else if (add_cnt && count == 0) begin
+          data_out <= data_in;
+      end
+      else if (add_cnt) begin
+          data_out <= data_out + data_in;
+      end
+   end
+
+   //ready_add
+   assign ready_add = !valid_out | valid_in;
+
+   //valid_out
+   always @(posedge clk or negedge rst_n) begin
+       if(!rst_n) begin
+           valid_out <= 0;
+       end
+       else if(end_cnt) begin
+           valid_out <= 1;
+       end
+       else begin
+           valid_out <= 0;
+       end
+   end  
+     
+endmodule
+```
+
+==================================================
+单次修复结果: 成功  用时 7.6s
+写入 E:\work\reproduce-MEIC-ICCAD-24\Output\Stat_2026-11-22_17-20-53.csv
+==================================================

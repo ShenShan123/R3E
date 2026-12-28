@@ -1,0 +1,9 @@
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:49:09 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# ** Error: ./design/tb.v(19): Module 'radix2_div' is not defined.
+# Optimization failed
+# Error loading design
+# End time: 20:49:10 on Nov 22,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
