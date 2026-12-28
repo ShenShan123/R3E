@@ -1,0 +1,11 @@
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+Start time: 20:49:09 on Nov 22,2026
+vlog -work work ./design/radix2_div_syn_declared_car.v ./design/tb.v -l ./design/vcompile.txt 
+-- Compiling module verified_radix2_div
+-- Compiling module tb
+
+Top level modules:
+	verified_radix2_div
+	tb
+End time: 20:49:09 on Nov 22,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

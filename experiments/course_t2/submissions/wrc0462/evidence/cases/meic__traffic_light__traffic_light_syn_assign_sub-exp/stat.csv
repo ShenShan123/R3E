@@ -1,0 +1,4 @@
+Name,Is_Success,Error_type,Iterations,Total_time,Sim_time,Debug_time,Score_time,Trans_time
+traffic_light_syn_assign_sub-exp,,,,,,,,
+traffic_light_syn_assign_sub-exp,True,syc,1,9.8,6.2,2.69,0.76,0.16
+,,,,,,,,

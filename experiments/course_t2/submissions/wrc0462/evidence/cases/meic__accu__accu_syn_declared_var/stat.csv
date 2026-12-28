@@ -1,0 +1,4 @@
+Name,Is_Success,Error_type,Iterations,Total_time,Sim_time,Debug_time,Score_time,Trans_time
+accu_syn_declared_var,,,,,,,,
+accu_syn_declared_var,True,syc,1,7.62,5.23,1.82,0.44,0.12
+,,,,,,,,

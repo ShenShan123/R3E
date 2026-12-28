@@ -1,0 +1,2 @@
+openai==3.57.0
+typing_extensions==4.16.0

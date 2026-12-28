@@ -1,0 +1,8 @@
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+Start time: 20:49:32 on Nov 22,2026
+vlog -work work ./design/tb.v ./design/traffic_light_syn_assign_sub-exp.v -l ./design/vcompile.txt 
+-- Compiling module tb
+-- Compiling module traffic_light
+** Error: (vlog-13069) ./design/traffic_light_syn_assign_sub-exp.v(45): near "=": syntax error, unexpected '=', expecting ++ or --.
+End time: 20:49:33 on Nov 22,2026, Elapsed time: 0:00:01
+Errors: 1, Warnings: 0

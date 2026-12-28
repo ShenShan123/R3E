@@ -1,0 +1,11 @@
+Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+Start time: 20:49:04 on Nov 22,2026
+vlog -work work ./design/radix2_div_syn_declared_car.v ./design/tb.v -l ./design/vcompile.txt 
+-- Compiling module verified_radix2_div
+** Error (suppressible): ./design/radix2_div_syn_declared_car.v(29): (vlog-2388) 'ready' already declared in this scope (verified_radix2_div).
+** Error (suppressible): ./design/radix2_div_syn_declared_car.v(30): (vlog-2388) 'quotient' already declared in this scope (verified_radix2_div).
+** Error (suppressible): ./design/radix2_div_syn_declared_car.v(31): (vlog-2388) 'remainder' already declared in this scope (verified_radix2_div).
+** Error (suppressible): ./design/radix2_div_syn_declared_car.v(32): (vlog-2388) 'vld_out' already declared in this scope (verified_radix2_div).
+-- Compiling module tb
+End time: 20:49:04 on Nov 22,2026, Elapsed time: 0:00:00
+Errors: 4, Warnings: 0

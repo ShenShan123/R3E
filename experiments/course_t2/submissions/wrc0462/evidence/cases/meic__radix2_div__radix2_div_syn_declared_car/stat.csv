@@ -1,0 +1,4 @@
+Name,Is_Success,Error_type,Iterations,Total_time,Sim_time,Debug_time,Score_time,Trans_time
+radix2_div_syn_declared_car,,,,,,,,
+radix2_div_syn_declared_car,True,syc,2,14.68,9.53,4.14,0.85,0.16
+,,,,,,,,

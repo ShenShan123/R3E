@@ -1,0 +1,26 @@
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:56:29 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_8bit(fast)
+# Loading work.full_adder(fast)
+# This is testbench input: a=8'H95, b=8'He3, cin=1'b1, and expected_result=9'H179, but the result is data_out=9'Hxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(37)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:56:31 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
