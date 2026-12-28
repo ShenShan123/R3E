@@ -1,0 +1,13 @@
+{
+  "case": "booth4_mul_func_insufficient_bitwidth",
+  "success": true,
+  "decisions": [
+    {
+      "round": 1,
+      "decision": "accept",
+      "reason": "R4 仿真通过",
+      "compiles": true,
+      "sim_passed": true
+    }
+  ]
+}

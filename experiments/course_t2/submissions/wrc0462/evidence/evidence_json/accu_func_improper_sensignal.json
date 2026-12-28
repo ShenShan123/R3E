@@ -1,0 +1,13 @@
+{
+  "case": "accu_func_improper_sensignal",
+  "success": true,
+  "decisions": [
+    {
+      "round": 1,
+      "decision": "accept",
+      "reason": "R4 仿真通过",
+      "compiles": true,
+      "sim_passed": true
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:03:01 on Nov 22,2026
+# vlog -work work ./design/freq_div_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module freq_div
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:03:01 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:03:01 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.freq_div(fast)
+# This is testbench: the expected result out1=0, out2=1, out3=1; but the actual result out1=0, out2=1, out3=0
+# ** Note: $finish    : ./design/tb.v(55)
+#    Time: 625 ns  Iteration: 0  Instance: /tb
+# End time: 21:03:02 on Nov 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 21:03:06 on Nov 22,2026
+# vlog -work work ./design/freq_div_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module freq_div
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:03:06 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 21:03:06 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.freq_div(fast)
+# ===========Your Design Passed===========
+# ** Note: $finish    : ./design/tb.v(70)
+#    Time: 1035 ns  Iteration: 0  Instance: /tb
+# End time: 21:03:08 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+E:\work\reproduce-MEIC-ICCAD-24
+Save to json: 'DebugGPT_2026-11-22_21-03-03.json'
+Save to json: 'ScoreGPT_2026-11-22_21-03-03.json'
+
+-GPTFIXer:
+```verilog
+module freq_div (CLK_in,CLK_50,CLK_10,CLK_1,RST);
+input CLK_in,RST;
+output reg CLK_50,CLK_10,CLK_1;
+
+reg [2:0] cnt_10;
+reg [6:0] cnt_100;
+
+always @(posedge CLK_in or posedge RST) begin
+	if (RST) begin
+		CLK_50<= 1'b0;
+	end
+	else begin
+		CLK_50<= ~CLK_50;
+	end
+end
+
+always @(posedge CLK_in or posedge RST) begin
+	if (RST) begin
+		CLK_10<= 1'b0;
+		cnt_10<=0;
+	end
+	else if (cnt_10==4) begin
+		CLK_10<= ~CLK_10;
+		cnt_10<=0;
+	end
+	else begin
+		cnt_10<=cnt_10+1;
+	end
+end
+
+always @(posedge CLK_in or posedge RST) begin
+	if (RST) begin
+		CLK_1<= 1'b0;
+		cnt_100<=0;
+	end
+	else if (cnt_100==49) begin
+		CLK_1<= ~CLK_1;
+		cnt_100<=0;
+	end
+	else begin
+		cnt_100<=cnt_100+1;
+	end
+end
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 85
+modified code: 95
+
+-System: original code: 85
+modified code: 95
+
+-System: Move on
+
+
+-System: RTL code fixed with 1 iteration(s)

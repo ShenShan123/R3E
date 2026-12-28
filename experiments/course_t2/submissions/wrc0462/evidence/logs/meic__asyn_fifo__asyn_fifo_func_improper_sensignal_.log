@@ -1,0 +1,261 @@
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:57:22 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_improper_sensignal_.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:57:22 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:57:23 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# This is testbench: expected result is wfull=32'H00000001, rempty=32'H00000000, rdata=8'H01, but the actual result is wfull=32'H1, rempty=32'H0, rdata=8'Hxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(74)
+#    Time: 560 ns  Iteration: 0  Instance: /tb
+# End time: 20:57:24 on Nov 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:57:30 on Nov 22,2026
+# vlog -work work ./design/asyn_fifo_func_improper_sensignal_.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module dual_port_RAM
+# -- Compiling module asyn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:57:30 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:57:30 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.asyn_fifo(fast)
+# Loading work.dual_port_RAM(fast)
+# ===========Your Design Passed===========
+# ** Note: $finish    : ./design/tb.v(52)
+#    Time: 1050 ns  Iteration: 0  Instance: /tb
+# End time: 20:57:32 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+E:\work\reproduce-MEIC-ICCAD-24
+Save to json: 'DebugGPT_2026-11-22_20-57-24.json'
+Save to json: 'ScoreGPT_2026-11-22_20-57-24.json'
+
+-GPTFIXer:
+```verilog
+`timescale 1ns/1ns
+
+/***************************************RAM*****************************************/
+module dual_port_RAM #(parameter DEPTH = 16,  parameter WIDTH = 8)
+(
+	 input wclk	,
+	 input wenc	,
+	 input [$clog2(DEPTH)-1:0] waddr  ,
+	 input [WIDTH-1:0] wdata ,
+	 input rclk	,
+	 input renc	,
+	 input [$clog2(DEPTH)-1:0] raddr ,
+	 output reg [WIDTH-1:0] rdata 		
+);
+
+reg [WIDTH-1:0] RAM_MEM [0:DEPTH-1];
+
+always @(posedge wclk) begin
+	if(wenc)
+		RAM_MEM[waddr] <= wdata;
+end 
+
+always @(posedge rclk) begin
+	if(renc)
+		rdata <= RAM_MEM[raddr];
+end 
+
+endmodule  
+
+
+/**************************************AFIFO*****************************************/
+module asyn_fifo#(
+	parameter	WIDTH = 8,
+	parameter 	DEPTH = 16
+)(
+	input 					wclk	, 
+	input 					rclk	,   
+	input 					wrstn	,
+	input					rrstn	,
+	input 					winc	,
+	input 			 		rinc	,
+	input 		[WIDTH-1:0]	wdata	,
+
+	output wire				wfull	,
+	output wire				rempty	,
+	output wire [WIDTH-1:0]	rdata
+);
+
+parameter ADDR_WIDTH = $clog2(DEPTH);
+
+
+reg 	[ADDR_WIDTH:0]	waddr_bin;
+reg 	[ADDR_WIDTH:0]	raddr_bin;
+
+always @(posedge wclk or negedge wrstn) begin
+	if(~wrstn) begin
+		waddr_bin <= 'd0;
+	end 
+	else if(!wfull && winc)begin
+		waddr_bin <= waddr_bin + 1'd1;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin
+	if(~rrstn) begin
+		raddr_bin <= 'd0;
+	end 
+	else if(!rempty && rinc)begin
+		raddr_bin <= raddr_bin + 1'd1;
+	end
+end
+
+wire 	[ADDR_WIDTH:0]	waddr_gray;
+wire 	[ADDR_WIDTH:0]	raddr_gray;
+reg 	[ADDR_WIDTH:0]	wptr;
+reg 	[ADDR_WIDTH:0]	rptr;
+assign waddr_gray = waddr_bin ^ (waddr_bin>>1);
+assign raddr_gray = raddr_bin ^ (raddr_bin>>1);
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		wptr <= 'd0;
+	end 
+	else begin
+		wptr <= waddr_gray;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		rptr <= 'd0;
+	end 
+	else begin
+		rptr <= raddr_gray;
+	end
+end
+
+reg		[ADDR_WIDTH:0]	wptr_buff;
+reg		[ADDR_WIDTH:0]	wptr_syn;
+reg		[ADDR_WIDTH:0]	rptr_buff;
+reg		[ADDR_WIDTH:0]	rptr_syn;
+always @(posedge wclk or negedge wrstn) begin 
+	if(~wrstn) begin
+		rptr_buff <= 'd0;
+		rptr_syn <= 'd0;
+	end 
+	else begin
+		rptr_buff <= rptr;
+		rptr_syn <= rptr_buff;
+	end
+end
+always @(posedge rclk or negedge rrstn) begin 
+	if(~rrstn) begin
+		wptr_buff <= 'd0;
+		wptr_syn <= 'd0;
+	end 
+	else begin
+		wptr_buff <= wptr;
+		wptr_syn <= wptr_buff;
+	end
+end
+
+assign wfull = (wptr == {~rptr_syn[ADDR_WIDTH:ADDR_WIDTH-1],rptr_syn[ADDR_WIDTH-2:0]});
+assign rempty = (rptr == wptr_syn);
+
+/***********RAM*********/
+wire 	wen	;
+wire	         ren	;
+wire [ADDR_WIDTH-1:0]	waddr;
+wire [ADDR_WIDTH-1:0]	raddr;
+assign wen = winc & !wfull;
+assign ren = rinc & !rempty;
+assign waddr = waddr_bin[ADDR_WIDTH-1:0];
+assign raddr = raddr_bin[ADDR_WIDTH-1:0];
+
+dual_port_RAM #(.DEPTH(DEPTH),
+				.WIDTH(WIDTH)
+)dual_port_RAM(
+	.wclk (wclk),  
+	.wenc (wen),  
+	.waddr(waddr),  
+	.wdata(wdata),       	
+	.rclk (rclk), 
+	.renc (ren), 
+	.raddr(raddr),   
+	.rdata(rdata)  		
+);
+
+endmodule
+```
+
+-GPTJUDGE:
+original code: 70
+modified code: 85
+
+-System: original code: 70
+modified code: 85
+
+-System: Move on
+
+
+-System: RTL code fixed with 1 iteration(s)

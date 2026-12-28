@@ -1,0 +1,5 @@
+{
+  "case": "alu_func_insufficient_bitwidth",
+  "success": true,
+  "decisions": []
+}

@@ -1,0 +1,2413 @@
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:54:57 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# ** Error: ./design/adder_32bit_func_insufficient_bitwidth.v(124): (vlog-2884) Bit-select into 'x' is out of bounds.
+# 
+# ** Error: ./design/adder_32bit_func_insufficient_bitwidth.v(125): (vlog-2884) Bit-select into 'y' is out of bounds.
+# 
+# ** Warning: ./design/adder_32bit_func_insufficient_bitwidth.v(152): (vlog-2576) [BSOB] - Bit-select into 'x' is out of bounds.
+# 
+# ** Warning: ./design/adder_32bit_func_insufficient_bitwidth.v(152): (vlog-2576) [BSOB] - Bit-select into 'y' is out of bounds.
+# 
+# ** Warning: ./design/adder_32bit_func_insufficient_bitwidth.v(157): (vlog-2576) [BSOB] - Bit-select into 'x' is out of bounds.
+# 
+# ** Warning: ./design/adder_32bit_func_insufficient_bitwidth.v(157): (vlog-2576) [BSOB] - Bit-select into 'y' is out of bounds.
+# 
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# End time: 20:54:57 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 4
+# ** Error: E:/modeltech64_10.4/win64/vlog failed.
+# Error in macro ./wave.do line 10
+# E:/modeltech64_10.4/win64/vlog failed.
+#     while executing
+# "vlog    -work    work    ./design/*.v -l ./design/vcompile.txt"
+# quit
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:55:04 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# ** Error: ./design/adder_32bit_func_insufficient_bitwidth.v(122): (vlog-2884) Bit-select into 'x' is out of bounds.
+# 
+# ** Error: ./design/adder_32bit_func_insufficient_bitwidth.v(123): (vlog-2884) Bit-select into 'y' is out of bounds.
+# 
+# ** Warning: ./design/adder_32bit_func_insufficient_bitwidth.v(148): (vlog-2576) [BSOB] - Bit-select into 'x' is out of bounds.
+# 
+# ** Warning: ./design/adder_32bit_func_insufficient_bitwidth.v(148): (vlog-2576) [BSOB] - Bit-select into 'y' is out of bounds.
+# 
+# ** Warning: ./design/adder_32bit_func_insufficient_bitwidth.v(153): (vlog-2576) [BSOB] - Bit-select into 'x' is out of bounds.
+# 
+# ** Warning: ./design/adder_32bit_func_insufficient_bitwidth.v(153): (vlog-2576) [BSOB] - Bit-select into 'y' is out of bounds.
+# 
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# End time: 20:55:04 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 4
+# ** Error: E:/modeltech64_10.4/win64/vlog failed.
+# Error in macro ./wave.do line 10
+# E:/modeltech64_10.4/win64/vlog failed.
+#     while executing
+# "vlog    -work    work    ./design/*.v -l ./design/vcompile.txt"
+# quit
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:55:10 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:55:10 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:55:10 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_32bit(fast)
+# Loading work.CLA_16(fast)
+# Loading work.adder_4(fast)
+# Loading work.adder(fast)
+# Loading work.CLA(fast)
+# This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'Hxxxxxxxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(32)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:55:12 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:55:17 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:55:17 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:55:17 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_32bit(fast)
+# Loading work.CLA_16(fast)
+# Loading work.adder_4(fast)
+# Loading work.adder(fast)
+# Loading work.CLA(fast)
+# This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'Hxxxxxxxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(32)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:55:19 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:55:25 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:55:25 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:55:25 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_32bit(fast)
+# Loading work.CLA_16(fast)
+# Loading work.adder_4(fast)
+# Loading work.adder(fast)
+# Loading work.CLA(fast)
+# This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'Hxxxxxxxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(32)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:55:27 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:55:33 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:55:33 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:55:33 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_32bit(fast)
+# Loading work.CLA_16(fast)
+# Loading work.adder_4(fast)
+# Loading work.adder(fast)
+# Loading work.CLA(fast)
+# This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'Hxxxxxxxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(32)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:55:34 on Nov 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:55:45 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:55:45 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:55:45 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_32bit(fast)
+# Loading work.CLA_16(fast)
+# Loading work.adder_4(fast)
+# Loading work.CLA(fast)
+# Loading work.adder(fast)
+# This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'Hxxxxxxxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(32)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:55:47 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:55:53 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:55:53 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:55:53 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_32bit(fast)
+# Loading work.CLA_16(fast)
+# Loading work.adder_4(fast)
+# Loading work.CLA(fast)
+# Loading work.adder(fast)
+# This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'Hxxxxxxxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(32)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:55:55 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:56:01 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:56:01 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:56:01 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_32bit(fast)
+# Loading work.CLA_16(fast)
+# Loading work.adder_4(fast)
+# Loading work.CLA(fast)
+# Loading work.adder(fast)
+# This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'Hxxxxxxxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(32)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:56:03 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Reading E:/modeltech64_10.4/tcl/vsim/pref.tcl
+
+# 10.4
+
+# do wave.do
+# Model Technology ModelSim SE-64 vmap 10.4 Lib Mapping Utility 2014.12 Dec  3 2014
+# vmap -modelsim_quiet work ./lib/work 
+# Copying E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied E:/modeltech64_10.4/win64/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# Model Technology ModelSim SE-64 vlog 10.4 Compiler 2014.12 Dec  3 2014
+# Start time: 20:56:08 on Nov 22,2026
+# vlog -work work ./design/adder_32bit_func_insufficient_bitwidth.v ./design/tb.v -l ./design/vcompile.txt 
+# -- Compiling module adder_32bit
+# -- Compiling module CLA_16
+# -- Compiling module adder_4
+# -- Compiling module CLA
+# -- Compiling module adder
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 20:56:08 on Nov 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "wave.do" -do "quit" 
+# Start time: 20:56:09 on Nov 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# //  ModelSim SE-64 10.4 Dec  3 2014 
+# //
+# //  Copyright 1991-2014 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading work.tb(fast)
+# Loading work.adder_32bit(fast)
+# Loading work.CLA_16(fast)
+# Loading work.adder_4(fast)
+# Loading work.CLA(fast)
+# Loading work.adder(fast)
+# This is testbench input: A=32'Hda8fc6a1, B=32'Hefce4657, and expected_result=33'H1ca5e0cf8, but the result is {C32,S}=33'Hxxxxxxxxx; please fix the error
+# ** Note: $finish    : ./design/tb.v(32)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# End time: 20:56:11 on Nov 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+E:\work\reproduce-MEIC-ICCAD-24
+Save to json: 'DebugGPT_2026-11-22_20-54-58.json'
+Save to json: 'ScoreGPT_2026-11-22_20-54-58.json'
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [3:1] x;
+      input [3:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );  
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );      
+
+        CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+  assign   p1 = x[1] ^ y[1],      
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 55
+modified code: 95
+
+-System: original code: 55
+modified code: 95
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );  
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );      
+
+        CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+  assign   p1 = x[1] ^ y[1],      
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 80
+modified code: 80
+
+-System: original code: 80
+modified code: 80
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );  
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );      
+
+        CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+  assign   p1 = x[1] ^ y[1],      
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 85
+modified code: 85
+
+-System: original code: 85
+modified code: 85
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );  
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );      
+
+        CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+  assign   p1 = x[1] ^ y[1],      
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 70
+modified code: 70
+
+-System: original code: 70
+modified code: 70
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );  
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );      
+
+        CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+  assign   p1 = x[1] ^ y[1],      
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 70
+modified code: 70
+
+-System: original code: 70
+modified code: 70
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );  
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );      
+
+        CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+  assign   p1 = x[1] ^ y[1],      
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 85
+modified code: 60
+
+-System: original code: 85
+modified code: 60
+
+-System: Please fix the code
+
+-GPTFIXer:
+Looking at the code, the `S` output is `x` (undriven) ！ this indicates that the `adder_4` instances are not driving `F` correctly. The issue is in `adder_4`: it drives `F[1]`, `F[2]`, `F[3]`, `F[4]`, but the `adder` submodule ports are `F` (single bit) ！ that's fine. However, the CLA module output `c1..c4` and the `p1..p4`, `g1..g4` signals are being driven both by the `CLA` instance AND by the `assign` statements ！ double driver on `p1..p4`, `g1..g4`. This causes `x` propagation.
+
+Also, the `adder_4` uses `c4` output of `adder` sub-blocks but those are unconnected ！ the CLA computes `c4` but the bits `F` use `c1..c3` which come from the CLA instance only.
+
+The key fix: remove the redundant `CLA` instantiation inside `adder_4` (since the `p`/`g` assignments conflict) OR remove the assignments. Also drive `c4` from CLA properly.
+
+Here's the corrected version ！ removing the conflicting `CLA` submodule from `adder_4` and computing `c1..c4` directly, so `F` bits get valid carry-ins:
+
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+      CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );
+
+  assign   p1 = x[1] ^ y[1],
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 55
+modified code: 92
+
+-System: original code: 55
+modified code: 92
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+  assign   p1 = x[1] ^ y[1],
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+
+      CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 70
+modified code: 95
+
+-System: original code: 70
+modified code: 95
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+  assign   p1 = x[1] ^ y[1],
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+
+      CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 40
+modified code: 40
+
+-System: original code: 40
+modified code: 40
+
+-System: Move on
+
+-GPTFIXer:
+```verilog
+module adder_32bit(A,B,S,C32);
+     input [32:1] A;
+     input [32:1] B;
+     output [32:1] S;
+     output C32;
+
+     wire px1,gx1,px2,gx2;
+     wire c16;
+
+  CLA_16 CLA1(
+      .A(A[16:1]),
+        .B(B[16:1]),
+        .c0(1'b0),
+        .S(S[16:1]),
+        .px(px1),
+        .gx(gx1)
+    );
+
+  CLA_16 CLA2(
+        .A(A[32:17]),
+          .B(B[32:17]),
+          .c0(c16),
+          .S(S[32:17]),
+          .px(px2),
+          .gx(gx2)
+    );
+
+  assign c16 = gx1 | (px1 & 1'b0),
+         C32 = gx2 | (px2 & c16);
+endmodule
+
+module CLA_16(A,B,c0,S,px,gx);
+    input [16:1] A;
+    input [16:1] B;
+    input c0;
+    output gx,px;
+    output [16:1] S;
+
+    wire c4,c8,c12;
+    wire Pm1,Gm1,Pm2,Gm2,Pm3,Gm3,Pm4,Gm4;
+
+    adder_4 adder1(
+         .x(A[4:1]),
+          .y(B[4:1]),
+          .c0(c0),
+          .c4(c4),
+          .F(S[4:1]),
+          .Gm(Gm1),
+          .Pm(Pm1)
+    );
+
+    adder_4 adder2(
+         .x(A[8:5]),
+          .y(B[8:5]),
+          .c0(c4),
+          .c4(c8),
+          .F(S[8:5]),
+          .Gm(Gm2),
+          .Pm(Pm2)
+    );
+
+    adder_4 adder3(
+         .x(A[12:9]),
+          .y(B[12:9]),
+          .c0(c8),
+          .c4(c12),
+          .F(S[12:9]),
+          .Gm(Gm3),
+          .Pm(Pm3)
+    );
+
+    adder_4 adder4(
+         .x(A[16:13]),
+          .y(B[16:13]),
+          .c0(c12),
+          .c4(),
+          .F(S[16:13]),
+          .Gm(Gm4),
+          .Pm(Pm4)
+    );
+
+    assign   px = Pm1 & Pm2 & Pm3 & Pm4,
+            gx = Gm4 | (Pm4 & Gm3) | (Pm4 & Pm3 & Gm2) | (Pm4 & Pm3 & Pm2 & Gm1);
+endmodule
+
+module adder_4(x,y,c0,c4,F,Gm,Pm);
+      input [4:1] x;
+      input [4:1] y;
+      input c0;
+      output c4,Gm,Pm;
+      output [4:1] F;
+
+      wire p1,p2,p3,p4,g1,g2,g3,g4;
+      wire c1,c2,c3;
+
+  assign   p1 = x[1] ^ y[1],
+           p2 = x[2] ^ y[2],
+           p3 = x[3] ^ y[3],
+           p4 = x[4] ^ y[4];
+
+  assign   g1 = x[1] & y[1],
+           g2 = x[2] & y[2],
+           g3 = x[3] & y[3],
+           g4 = x[4] & y[4];
+
+  assign Pm = p1 & p2 & p3 & p4,
+         Gm = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1);
+
+      CLA CLA(
+            .c0(c0),
+            .c1(c1),
+            .c2(c2),
+            .c3(c3),
+            .c4(c4),
+            .p1(p1),
+            .p2(p2),
+            .p3(p3),
+            .p4(p4),
+            .g1(g1),
+            .g2(g2),
+            .g3(g3),
+            .g4(g4)
+        );
+
+      adder adder1(
+                 .X(x[1]),
+                     .Y(y[1]),
+                     .Cin(c0),
+                     .F(F[1]),
+                     .Cout()
+                );
+
+      adder adder2(
+                 .X(x[2]),
+                     .Y(y[2]),
+                     .Cin(c1),
+                     .F(F[2]),
+                     .Cout()
+                );
+
+      adder adder3(
+                 .X(x[3]),
+                     .Y(y[3]),
+                     .Cin(c2),
+                     .F(F[3]),
+                     .Cout()
+                );
+
+      adder adder4(
+                 .X(x[4]),
+                     .Y(y[4]),
+                     .Cin(c3),
+                     .F(F[4]),
+                     .Cout()
+                );
+endmodule
+
+module CLA(c0,c1,c2,c3,c4,p1,p2,p3,p4,g1,g2,g3,g4);
+
+     input c0,g1,g2,g3,g4,p1,p2,p3,p4;
+     output c1,c2,c3,c4;
+
+     assign c1 = g1 | (p1 & c0),
+            c2 = g2 | (p2 & g1) | (p2 & p1 & c0),
+            c3 = g3 | (p3 & g2) | (p3 & p2 & g1) | (p3 & p2 & p1 & c0),
+            c4 = g4 | (p4 & g3) | (p4 & p3 & g2) | (p4 & p3 & p2 & g1) | (p4 & p3 & p2 & p1 & c0);
+endmodule
+
+module adder(X,Y,Cin,F,Cout);
+
+  input X,Y,Cin;
+  output F,Cout;
+
+  assign F = X ^ Y ^ Cin;
+  assign Cout = (X ^ Y) & Cin | X & Y;
+endmodule
+```
+
+-GPTJUDGE:
+original code: 85
+modified code: 88
+
+-System: original code: 85
+modified code: 88
+
+-System: Move on

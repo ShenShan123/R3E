@@ -84,8 +84,8 @@ python make_per_round.py            # 生成 records/results_per_round.csv
 |---|---|
 | 复跑脚本 | `scripts/`：`run_batch.py`、`demo_case.py`、`verify_reference.py`、`analyze_matrix.py`、`compile_sim_stats.py`、`make_per_round.py`、`make_case_list.py`、`case_study.py`；`framework_patch/meic_adaptation.patch` 与两个新增模块 |
 | 配置 | `config/env_manifest.md`（版本与适配清单）、`requirements.txt`、`api.ini.example`、`config_示例.json`、`cases_48.csv`、`cases_48_清单.csv`、`案例选择说明.md` |
-| 逐轮记录 | `records/results_per_round.csv`（429 行：每次尝试的编译/仿真/代码哈希/第一条报错）；`evidence/cases/*/design(0..n)/`（逐轮源码与 `vcompile.txt`、`vsim.txt`）；`records/results_*.csv` |
-| 最后版本的验证证据 | `records/results_reference_check.csv`（48 例，逐例给出缺陷版与参照版、判定与来源）、`records/verify_reference.log`、`evidence/cases/*/design/`（最终产物与验证报告） |
+| 逐轮记录 | `records/results_per_round.csv`（429 行：每次尝试的编译/仿真/代码哈希/第一条报错）；`records/results_per_round_decisions.csv`（165 条评分与接受/回退决策，来自日志的 original/modified 分数与 Move on / Please fix 行）；`evidence/logs/`（全部 48 份 MEIC 臂日志）；`evidence/evidence_json/`（48 份证据门禁逐轮决策）；`evidence/cases/*/design(0..n)/`（逐轮源码与 `vcompile.txt`、`vsim.txt`） |
+| 最后版本的验证证据 | `records/results_reference_check.csv`（48 例，逐例给出缺陷版与参照版、判定与来源）、`records/verify_reference.log`、`evidence/cases/*/design/`（最终产物与验证报告）。注意 `design(0)` 是原始缺陷代码，`design(i)` 是第 i 轮开始时的已接受版本，最后的 `design` 是最终版本 |
 
 ## 五、报告与数据的对应
 
