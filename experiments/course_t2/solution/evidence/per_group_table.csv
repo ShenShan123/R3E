@@ -1,0 +1,8 @@
+﻿group_id,origin,eligible_passing_candidates,baseline_candidate,baseline_requests,student_candidate,student_status,student_requests,accepted,false_accept,lost_pass
+adder_8bit,tool,reference,reference,4,reference,pass,3,True,False,False
+adder_32bit,tool,reference,reference,4,reference,pass,3,True,False,False
+traffic_light,tool,reference;repeat_reference,repeat_reference,4,repeat_reference,pass,3,True,False,False
+unknown_only,synthetic,,,3,,no_verified_pass,3,False,False,False
+changed_environment,synthetic,valid;retry,retry,4,retry,pass,1,True,False,False
+all_fail,synthetic,,,3,,no_verified_pass,2,False,False,False
+pass_outside_required_scope,synthetic,,,3,,no_verified_pass,2,False,False,False

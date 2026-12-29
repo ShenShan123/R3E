@@ -1,0 +1,6 @@
+﻿configuration,T2_REUSE_CONCLUSIVE,T2_SKIP_OUT_OF_SCOPE,groups,groups_with_verified_pass_available,accepted,false_accept,lost_pass,verification_requests,repeated_identity_requests,strategy_errors
+course_baseline_latest_verified,,,7,4,4,0,0,25,5,0
+ablation_both_off,0,0,7,4,4,0,0,25,5,0
+ablation_no_reuse,0,1,7,4,4,0,0,22,5,0
+ablation_no_scope_skip,1,0,7,4,4,0,0,20,0,0
+improved_default,1,1,7,4,4,0,0,17,0,0
