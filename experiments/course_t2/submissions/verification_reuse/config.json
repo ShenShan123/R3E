@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "baseline": {"reuse":false},
+    "only_scope": {"memo":false},
+    "old": {"scope":false,"negative":"always"},
+    "positive": {"negative":"never"},
+    "adaptive": {},
+    "static": {"negative":"always"}
+  },
+  "budgets":[1,2,3,4],
+  "replay_rounds":1000,
+  "live_rounds":12,
+  "seed":20261110
+}
