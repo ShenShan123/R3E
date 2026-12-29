@@ -1,0 +1,26 @@
+{
+  "course_commit": "7d00194161f6fc27c47d6c614c3a4e17bd627706",
+  "primary": "guarded",
+  "reference": "latest_verified",
+  "control": "last_candidate_control",
+  "eligibility": "Only original in-scope pass receipts can win. Identity = RTL + tests + configuration, per group.",
+  "improvement": "No strategy errors or false acceptance, accepted >= baseline, requests < baseline.",
+  "timing": {
+    "seed": 20261215,
+    "warmup": 10,
+    "repeats": 501,
+    "unit": "sum of policy_replay_ns across 7 groups",
+    "order": "seeded shuffle inside pairs",
+    "p95": "nearest rank"
+  },
+  "live": {
+    "repeats": 10,
+    "warmup": 1,
+    "order": "AB / BA",
+    "scope": "only 3 tool groups",
+    "unit": "sum of inclusive wall_ns across three groups, per method"
+  },
+  "extended": "8 designs x 16 controlled scenarios. 48 reordered tool sequences + 80 derived boundary sequences.",
+  "stress": "5 layouts x 6^3 states. Synthetic only. Conflicting receipts deliberately included.",
+  "teacher_holdout": "Not accessed or estimated."
+}

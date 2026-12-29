@@ -1,0 +1,506 @@
+{
+  "latest_verified": [
+    {
+      "group_id": "adder_8bit",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "reference",
+        "status": "pass",
+        "reason": "latest pass under the required tests and configuration"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "reference"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "syntax",
+        "reference",
+        "logical",
+        "repeat_logical"
+      ],
+      "policy_replay_ns": 16700
+    },
+    {
+      "group_id": "adder_32bit",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "reference",
+        "status": "pass",
+        "reason": "latest pass under the required tests and configuration"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "reference"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "width",
+        "repeat_width",
+        "syntax",
+        "reference"
+      ],
+      "policy_replay_ns": 11800
+    },
+    {
+      "group_id": "traffic_light",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "repeat_reference",
+        "status": "pass",
+        "reason": "latest pass under the required tests and configuration"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "reference",
+        "repeat_reference"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "width",
+        "reference",
+        "repeat_reference",
+        "syntax"
+      ],
+      "policy_replay_ns": 8200
+    },
+    {
+      "group_id": "unknown_only",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": null,
+        "status": "no_verified_pass",
+        "reason": "no passing candidate under the required conditions"
+      },
+      "selected_recorded_status": null,
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "time",
+        "missing",
+        "tool"
+      ],
+      "policy_replay_ns": 4600
+    },
+    {
+      "group_id": "changed_environment",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": "retry",
+        "status": "pass",
+        "reason": "latest pass under the required tests and configuration"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "valid",
+        "retry"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "valid",
+        "other_suite",
+        "other_config",
+        "retry"
+      ],
+      "policy_replay_ns": 8800
+    },
+    {
+      "group_id": "all_fail",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": null,
+        "status": "no_verified_pass",
+        "reason": "no passing candidate under the required conditions"
+      },
+      "selected_recorded_status": null,
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "syntax",
+        "functional",
+        "retry"
+      ],
+      "policy_replay_ns": 4300
+    },
+    {
+      "group_id": "pass_outside_required_scope",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": null,
+        "status": "no_verified_pass",
+        "reason": "no passing candidate under the required conditions"
+      },
+      "selected_recorded_status": null,
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "required_fail",
+        "unknown",
+        "only_small_pass"
+      ],
+      "policy_replay_ns": 4800
+    }
+  ],
+  "last_candidate_control": [
+    {
+      "group_id": "adder_8bit",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "repeat_logical",
+        "status": "functional_fail",
+        "reason": "last candidate with its recorded verdict"
+      },
+      "selected_recorded_status": "functional_fail",
+      "eligible_passing_candidates": [
+        "reference"
+      ],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": true,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "syntax",
+        "reference",
+        "logical",
+        "repeat_logical"
+      ],
+      "policy_replay_ns": 7700
+    },
+    {
+      "group_id": "adder_32bit",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "reference",
+        "status": "pass",
+        "reason": "last candidate with its recorded verdict"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "reference"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "width",
+        "repeat_width",
+        "syntax",
+        "reference"
+      ],
+      "policy_replay_ns": 7000
+    },
+    {
+      "group_id": "traffic_light",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "syntax",
+        "status": "compile_fail",
+        "reason": "last candidate with its recorded verdict"
+      },
+      "selected_recorded_status": "compile_fail",
+      "eligible_passing_candidates": [
+        "reference",
+        "repeat_reference"
+      ],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": true,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "width",
+        "reference",
+        "repeat_reference",
+        "syntax"
+      ],
+      "policy_replay_ns": 5900
+    },
+    {
+      "group_id": "unknown_only",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": "tool",
+        "status": "tool_error",
+        "reason": "last candidate with its recorded verdict"
+      },
+      "selected_recorded_status": "tool_error",
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "time",
+        "missing",
+        "tool"
+      ],
+      "policy_replay_ns": 5700
+    },
+    {
+      "group_id": "changed_environment",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": "retry",
+        "status": "pass",
+        "reason": "last candidate with its recorded verdict"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "valid",
+        "retry"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "valid",
+        "other_suite",
+        "other_config",
+        "retry"
+      ],
+      "policy_replay_ns": 5500
+    },
+    {
+      "group_id": "all_fail",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": "retry",
+        "status": "functional_fail",
+        "reason": "last candidate with its recorded verdict"
+      },
+      "selected_recorded_status": "functional_fail",
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "syntax",
+        "functional",
+        "retry"
+      ],
+      "policy_replay_ns": 4500
+    },
+    {
+      "group_id": "pass_outside_required_scope",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": "only_small_pass",
+        "status": "out_of_scope",
+        "reason": "last candidate verified under different conditions"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "required_fail",
+        "unknown",
+        "only_small_pass"
+      ],
+      "policy_replay_ns": 6300
+    }
+  ],
+  "student": [
+    {
+      "group_id": "adder_8bit",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "reference",
+        "status": "pass",
+        "reason": "\u4fdd\u7559 reference \u7684\u76f4\u63a5\u9a8c\u8bc1\u56de\u6267 pass\uff08\u89c4\u5b9a\u6d4b\u8bd5\u548c\u914d\u7f6e\u5339\u914d\uff09\u3002\u8bf7\u6c42 3 \u6b21\uff0c\u6761\u4ef6\u4e0d\u7b26\u8df3\u8fc7 0 \u6b21\uff0c\u91cd\u590d\u901a\u8fc7\u6cbf\u7528\u539f\u56de\u6267 0 \u6b21\uff0c\u91cd\u590d\u5931\u8d25\u8df3\u8fc7 1 \u6b21\uff0c\u5931\u8d25\u540e\u91cd\u8bd5 0 \u6b21\uff0c\u65e0\u786e\u5b9a\u7ed3\u8bba 0 \u6b21\uff0c\u65e0\u6548\u8eab\u4efd 0 \u6b21\u3002"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "reference"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "syntax",
+        "reference",
+        "logical"
+      ],
+      "policy_replay_ns": 45600
+    },
+    {
+      "group_id": "adder_32bit",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "reference",
+        "status": "pass",
+        "reason": "\u4fdd\u7559 reference \u7684\u76f4\u63a5\u9a8c\u8bc1\u56de\u6267 pass\uff08\u89c4\u5b9a\u6d4b\u8bd5\u548c\u914d\u7f6e\u5339\u914d\uff09\u3002\u8bf7\u6c42 4 \u6b21\uff0c\u6761\u4ef6\u4e0d\u7b26\u8df3\u8fc7 0 \u6b21\uff0c\u91cd\u590d\u901a\u8fc7\u6cbf\u7528\u539f\u56de\u6267 0 \u6b21\uff0c\u91cd\u590d\u5931\u8d25\u8df3\u8fc7 0 \u6b21\uff0c\u5931\u8d25\u540e\u91cd\u8bd5 1 \u6b21\uff0c\u65e0\u786e\u5b9a\u7ed3\u8bba 0 \u6b21\uff0c\u65e0\u6548\u8eab\u4efd 0 \u6b21\u3002"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "reference"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 4,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "width",
+        "repeat_width",
+        "syntax",
+        "reference"
+      ],
+      "policy_replay_ns": 37000
+    },
+    {
+      "group_id": "traffic_light",
+      "origin": "tool",
+      "decision": {
+        "candidate_id": "reference",
+        "status": "pass",
+        "reason": "\u4fdd\u7559 reference \u7684\u76f4\u63a5\u9a8c\u8bc1\u56de\u6267 pass\uff08\u89c4\u5b9a\u6d4b\u8bd5\u548c\u914d\u7f6e\u5339\u914d\uff09\u3002\u8bf7\u6c42 3 \u6b21\uff0c\u6761\u4ef6\u4e0d\u7b26\u8df3\u8fc7 0 \u6b21\uff0c\u91cd\u590d\u901a\u8fc7\u6cbf\u7528\u539f\u56de\u6267 1 \u6b21\uff0c\u91cd\u590d\u5931\u8d25\u8df3\u8fc7 0 \u6b21\uff0c\u5931\u8d25\u540e\u91cd\u8bd5 0 \u6b21\uff0c\u65e0\u786e\u5b9a\u7ed3\u8bba 0 \u6b21\uff0c\u65e0\u6548\u8eab\u4efd 0 \u6b21\u3002"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "reference",
+        "repeat_reference"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "width",
+        "reference",
+        "syntax"
+      ],
+      "policy_replay_ns": 42300
+    },
+    {
+      "group_id": "unknown_only",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": null,
+        "status": "no_verified_pass",
+        "reason": "\u65e0\u5df2\u9a8c\u8bc1\u901a\u8fc7\u5019\u9009\u3002\u8bf7\u6c42 3 \u6b21\uff0c\u6761\u4ef6\u4e0d\u7b26\u8df3\u8fc7 0 \u6b21\uff0c\u91cd\u590d\u901a\u8fc7\u6cbf\u7528\u539f\u56de\u6267 0 \u6b21\uff0c\u91cd\u590d\u5931\u8d25\u8df3\u8fc7 0 \u6b21\uff0c\u5931\u8d25\u540e\u91cd\u8bd5 0 \u6b21\uff0c\u65e0\u786e\u5b9a\u7ed3\u8bba 3 \u6b21\uff0c\u65e0\u6548\u8eab\u4efd 0 \u6b21\u3002"
+      },
+      "selected_recorded_status": null,
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "time",
+        "missing",
+        "tool"
+      ],
+      "policy_replay_ns": 23300
+    },
+    {
+      "group_id": "changed_environment",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": "valid",
+        "status": "pass",
+        "reason": "\u4fdd\u7559 valid \u7684\u76f4\u63a5\u9a8c\u8bc1\u56de\u6267 pass\uff08\u89c4\u5b9a\u6d4b\u8bd5\u548c\u914d\u7f6e\u5339\u914d\uff09\u3002\u8bf7\u6c42 1 \u6b21\uff0c\u6761\u4ef6\u4e0d\u7b26\u8df3\u8fc7 2 \u6b21\uff0c\u91cd\u590d\u901a\u8fc7\u6cbf\u7528\u539f\u56de\u6267 1 \u6b21\uff0c\u91cd\u590d\u5931\u8d25\u8df3\u8fc7 0 \u6b21\uff0c\u5931\u8d25\u540e\u91cd\u8bd5 0 \u6b21\uff0c\u65e0\u786e\u5b9a\u7ed3\u8bba 0 \u6b21\uff0c\u65e0\u6548\u8eab\u4efd 0 \u6b21\u3002"
+      },
+      "selected_recorded_status": "pass",
+      "eligible_passing_candidates": [
+        "valid",
+        "retry"
+      ],
+      "accepted": true,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 1,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "valid"
+      ],
+      "policy_replay_ns": 29800
+    },
+    {
+      "group_id": "all_fail",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": null,
+        "status": "no_verified_pass",
+        "reason": "\u65e0\u5df2\u9a8c\u8bc1\u901a\u8fc7\u5019\u9009\u3002\u8bf7\u6c42 3 \u6b21\uff0c\u6761\u4ef6\u4e0d\u7b26\u8df3\u8fc7 0 \u6b21\uff0c\u91cd\u590d\u901a\u8fc7\u6cbf\u7528\u539f\u56de\u6267 0 \u6b21\uff0c\u91cd\u590d\u5931\u8d25\u8df3\u8fc7 0 \u6b21\uff0c\u5931\u8d25\u540e\u91cd\u8bd5 1 \u6b21\uff0c\u65e0\u786e\u5b9a\u7ed3\u8bba 0 \u6b21\uff0c\u65e0\u6548\u8eab\u4efd 0 \u6b21\u3002"
+      },
+      "selected_recorded_status": null,
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 3,
+      "repeated_identity_requests": 1,
+      "verification_order": [
+        "syntax",
+        "functional",
+        "retry"
+      ],
+      "policy_replay_ns": 23500
+    },
+    {
+      "group_id": "pass_outside_required_scope",
+      "origin": "synthetic",
+      "decision": {
+        "candidate_id": null,
+        "status": "no_verified_pass",
+        "reason": "\u65e0\u5df2\u9a8c\u8bc1\u901a\u8fc7\u5019\u9009\u3002\u8bf7\u6c42 2 \u6b21\uff0c\u6761\u4ef6\u4e0d\u7b26\u8df3\u8fc7 1 \u6b21\uff0c\u91cd\u590d\u901a\u8fc7\u6cbf\u7528\u539f\u56de\u6267 0 \u6b21\uff0c\u91cd\u590d\u5931\u8d25\u8df3\u8fc7 0 \u6b21\uff0c\u5931\u8d25\u540e\u91cd\u8bd5 0 \u6b21\uff0c\u65e0\u786e\u5b9a\u7ed3\u8bba 1 \u6b21\uff0c\u65e0\u6548\u8eab\u4efd 0 \u6b21\u3002"
+      },
+      "selected_recorded_status": null,
+      "eligible_passing_candidates": [],
+      "accepted": false,
+      "false_accept": false,
+      "lost_pass": false,
+      "verification_requests": 2,
+      "repeated_identity_requests": 0,
+      "verification_order": [
+        "required_fail",
+        "unknown"
+      ],
+      "policy_replay_ns": 20300
+    }
+  ]
+}
