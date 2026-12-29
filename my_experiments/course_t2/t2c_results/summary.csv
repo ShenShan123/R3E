@@ -1,0 +1,4 @@
+method,groups,groups_with_verified_pass_available,accepted,false_accept,lost_pass,verification_requests,repeated_identity_requests,strategy_errors
+latest_verified,7,4,4,0,0,25,5,0
+last_candidate_control,7,4,2,0,2,25,5,0
+student,7,4,4,0,0,15,0,0

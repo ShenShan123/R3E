@@ -1,0 +1,154 @@
+{
+  "fixtures": "fixtures/records.json",
+  "collected": "../../../results/raw/collected/records.json",
+  "group_order_equal": true,
+  "groups": [
+    {
+      "group_id": "adder_8bit",
+      "origin": "tool",
+      "candidate_ids_equal": true,
+      "statuses_equal": true,
+      "tests_sha256_equal": true,
+      "config_sha256_equal": false,
+      "frozen_statuses": [
+        "compile_fail",
+        "pass",
+        "functional_fail",
+        "functional_fail"
+      ],
+      "collected_statuses": [
+        "compile_fail",
+        "pass",
+        "functional_fail",
+        "functional_fail"
+      ],
+      "ok": true
+    },
+    {
+      "group_id": "adder_32bit",
+      "origin": "tool",
+      "candidate_ids_equal": true,
+      "statuses_equal": true,
+      "tests_sha256_equal": true,
+      "config_sha256_equal": false,
+      "frozen_statuses": [
+        "functional_fail",
+        "functional_fail",
+        "compile_fail",
+        "pass"
+      ],
+      "collected_statuses": [
+        "functional_fail",
+        "functional_fail",
+        "compile_fail",
+        "pass"
+      ],
+      "ok": true
+    },
+    {
+      "group_id": "traffic_light",
+      "origin": "tool",
+      "candidate_ids_equal": true,
+      "statuses_equal": true,
+      "tests_sha256_equal": true,
+      "config_sha256_equal": false,
+      "frozen_statuses": [
+        "functional_fail",
+        "pass",
+        "pass",
+        "compile_fail"
+      ],
+      "collected_statuses": [
+        "functional_fail",
+        "pass",
+        "pass",
+        "compile_fail"
+      ],
+      "ok": true
+    },
+    {
+      "group_id": "unknown_only",
+      "origin": "synthetic",
+      "candidate_ids_equal": true,
+      "statuses_equal": true,
+      "tests_sha256_equal": true,
+      "config_sha256_equal": true,
+      "frozen_statuses": [
+        "timeout",
+        "missing_log",
+        "tool_error"
+      ],
+      "collected_statuses": [
+        "timeout",
+        "missing_log",
+        "tool_error"
+      ],
+      "synthetic_group_identical": true,
+      "ok": true
+    },
+    {
+      "group_id": "changed_environment",
+      "origin": "synthetic",
+      "candidate_ids_equal": true,
+      "statuses_equal": true,
+      "tests_sha256_equal": true,
+      "config_sha256_equal": true,
+      "frozen_statuses": [
+        "pass",
+        "pass",
+        "functional_fail",
+        "pass"
+      ],
+      "collected_statuses": [
+        "pass",
+        "pass",
+        "functional_fail",
+        "pass"
+      ],
+      "synthetic_group_identical": true,
+      "ok": true
+    },
+    {
+      "group_id": "all_fail",
+      "origin": "synthetic",
+      "candidate_ids_equal": true,
+      "statuses_equal": true,
+      "tests_sha256_equal": true,
+      "config_sha256_equal": true,
+      "frozen_statuses": [
+        "compile_fail",
+        "functional_fail",
+        "functional_fail"
+      ],
+      "collected_statuses": [
+        "compile_fail",
+        "functional_fail",
+        "functional_fail"
+      ],
+      "synthetic_group_identical": true,
+      "ok": true
+    },
+    {
+      "group_id": "pass_outside_required_scope",
+      "origin": "synthetic",
+      "candidate_ids_equal": true,
+      "statuses_equal": true,
+      "tests_sha256_equal": true,
+      "config_sha256_equal": true,
+      "frozen_statuses": [
+        "functional_fail",
+        "missing_log",
+        "pass"
+      ],
+      "collected_statuses": [
+        "functional_fail",
+        "missing_log",
+        "pass"
+      ],
+      "synthetic_group_identical": true,
+      "ok": true
+    }
+  ],
+  "all_ok": true
+}
+

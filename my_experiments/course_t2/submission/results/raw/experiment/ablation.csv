@@ -1,0 +1,6 @@
+strategy,accepted,false_accept,lost_pass,verification_requests,repeated_identity_requests,strategy_errors
+baseline,4,0,0,25,5,0
+scope_only,4,0,0,22,5,0
+cache_only,4,0,0,20,0,0
+cache_scope_latest,4,0,0,17,0,0
+full,4,0,0,15,0,0

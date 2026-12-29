@@ -1,0 +1,25 @@
+test_all_fail_with_duplicate (test_my_method.ChooseTests.test_all_fail_with_duplicate) ... ok
+test_all_out_of_scope (test_my_method.ChooseTests.test_all_out_of_scope) ... ok
+test_all_unknown_returns_no_verified_pass (test_my_method.ChooseTests.test_all_unknown_returns_no_verified_pass) ... ok
+test_changed_config_skipped_then_in_scope_pass (test_my_method.ChooseTests.test_changed_config_skipped_then_in_scope_pass) ... ok
+test_duplicate_failed_identity_reused_before_pass (test_my_method.ChooseTests.test_duplicate_failed_identity_reused_before_pass) ... ok
+test_duplicate_identity_verified_once (test_my_method.ChooseTests.test_duplicate_identity_verified_once) ... ok
+test_empty_requests (test_my_method.ChooseTests.test_empty_requests) ... ok
+test_fail_then_pass (test_my_method.ChooseTests.test_fail_then_pass) ... ok
+test_missing_log_then_pass (test_my_method.ChooseTests.test_missing_log_then_pass) ... ok
+test_multiple_passes_returns_first_pass (test_my_method.ChooseTests.test_multiple_passes_returns_first_pass) ... ok
+test_only_out_of_scope_pass_is_not_accepted (test_my_method.ChooseTests.test_only_out_of_scope_pass_is_not_accepted) ... ok
+test_out_of_scope_before_in_scope_pass (test_my_method.ChooseTests.test_out_of_scope_before_in_scope_pass) ... ok
+test_pass_then_fail_keeps_pass (test_my_method.ChooseTests.test_pass_then_fail_keeps_pass) ... ok
+test_pass_then_fail_then_duplicate_pass (test_my_method.ChooseTests.test_pass_then_fail_then_duplicate_pass) ... ok
+test_same_rtl_different_tests_not_reused (test_my_method.ChooseTests.test_same_rtl_different_tests_not_reused) ... ok
+test_same_rtl_same_tests_different_config_skipped (test_my_method.ChooseTests.test_same_rtl_same_tests_different_config_skipped) ... ok
+test_same_tests_config_different_rtl_not_reused (test_my_method.ChooseTests.test_same_tests_config_different_rtl_not_reused) ... ok
+test_unknown_status_not_accepted (test_my_method.ChooseTests.test_unknown_status_not_accepted) ... ok
+test_public_set_meets_course_improvement (test_my_method.PublicReplayIntegrationTests.test_public_set_meets_course_improvement) ... ok
+test_randomized_sequences (test_my_method.PublicReplayIntegrationTests.test_randomized_sequences) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.015s
+
+OK
