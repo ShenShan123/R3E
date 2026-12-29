@@ -1,0 +1,10 @@
+method,groups,groups_with_verified_pass_available,accepted,false_accept,lost_pass,verification_requests,repeated_identity_requests,policy_replay_ns,strategy_errors,latest_passing_rtl_kept
+latest_verified,7,4,4,0,0,25,5,51700,0,4
+last_candidate_control,7,4,2,0,2,25,5,39700,0,2
+off,7,4,4,0,0,25,5,193500,0,4
+filter_only,7,4,4,0,0,22,5,168200,0,4
+reuse_only,7,4,4,0,0,22,2,164400,0,4
+positive_only,7,4,4,0,0,20,3,167000,0,4
+guarded,7,4,4,0,0,19,2,158700,0,4
+stable,7,4,4,0,0,17,0,160600,0,4
+first_pass,7,4,4,0,0,17,2,129900,0,4
