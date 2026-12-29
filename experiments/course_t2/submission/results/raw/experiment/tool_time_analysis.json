@@ -1,0 +1,91 @@
+{
+  "source": "../../../results/raw/collected/tool_runs.json",
+  "note": "replay of measured per-candidate elapsed_ns from collect.py",
+  "tool_config": {
+    "tools": {
+      "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+      "vvp": "Icarus Verilog runtime version 13.0 (stable) (v13_0)"
+    },
+    "compile": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "tb",
+      "-o",
+      "sim",
+      "candidate.v",
+      "testbench.v"
+    ],
+    "simulate": [
+      "vvp",
+      "sim"
+    ],
+    "timeout_seconds_per_process": 5,
+    "pass_line": "===========Your Design Passed===========",
+    "failure_markers": [
+      "please fix the error",
+      "but the actual result",
+      "Test completed with"
+    ]
+  },
+  "groups": [
+    {
+      "group_id": "adder_32bit",
+      "baseline_requests": 4,
+      "strategy_requests": 3,
+      "baseline_tool_elapsed_ns": 45550755,
+      "strategy_tool_elapsed_ns": 30582652,
+      "saved_tool_elapsed_ns": 14968103,
+      "baseline_verification_order": [
+        "width",
+        "repeat_width",
+        "syntax",
+        "reference"
+      ],
+      "strategy_verification_order": [
+        "width",
+        "syntax",
+        "reference"
+      ]
+    },
+    {
+      "group_id": "adder_8bit",
+      "baseline_requests": 4,
+      "strategy_requests": 2,
+      "baseline_tool_elapsed_ns": 32258213,
+      "strategy_tool_elapsed_ns": 13739425,
+      "saved_tool_elapsed_ns": 18518788,
+      "baseline_verification_order": [
+        "syntax",
+        "reference",
+        "logical",
+        "repeat_logical"
+      ],
+      "strategy_verification_order": [
+        "syntax",
+        "reference"
+      ]
+    },
+    {
+      "group_id": "traffic_light",
+      "baseline_requests": 4,
+      "strategy_requests": 2,
+      "baseline_tool_elapsed_ns": 30640424,
+      "strategy_tool_elapsed_ns": 17121276,
+      "saved_tool_elapsed_ns": 13519148,
+      "baseline_verification_order": [
+        "width",
+        "reference",
+        "repeat_reference",
+        "syntax"
+      ],
+      "strategy_verification_order": [
+        "width",
+        "reference"
+      ]
+    }
+  ],
+  "total_baseline_tool_elapsed_ns": 108449392,
+  "total_strategy_tool_elapsed_ns": 61443353,
+  "total_saved_tool_elapsed_ns": 47006039
+}

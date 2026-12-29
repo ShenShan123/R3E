@@ -1,0 +1,17 @@
+{
+  "policy": "my_method.py",
+  "records": "fixtures/records.json",
+  "scorer": "replay.py",
+  "baseline": "latest_verified",
+  "control": "last_candidate_control",
+  "identity_fields": ["rtl_sha256", "tests_sha256", "config_sha256"],
+  "scope_fields": ["tests_sha256", "config_sha256"],
+  "timing_repeats": 1000,
+  "base_commit": "7d00194161f6fc27c47d6c614c3a4e17bd627706",
+  "environment": {
+    "python": "3.11.17",
+    "conda_env": "r3e_t2c",
+    "iverilog": "Icarus Verilog 13.0 (stable) v13_0",
+    "meic_commit": "5ad0d8a82efdcf8a93fdf99b2cdbbbe4981665c6"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "group_id": "adder_8bit",
+  "decision": {
+    "candidate_id": "reference",
+    "status": "pass",
+    "reason": "pass in required scope; verified=2, reused=0, skipped=0"
+  },
+  "accepted": true,
+  "false_accept": false,
+  "lost_pass": false,
+  "verification_requests": 2,
+  "verification_order": [
+    "syntax",
+    "reference"
+  ]
+}

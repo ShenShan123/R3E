@@ -1,0 +1,118 @@
+{
+  "baseline": {
+    "adder_8bit": {
+      "repeats": 1001,
+      "median_ns": 1882,
+      "mean_ns": 2012.047952047952,
+      "min_ns": 1696,
+      "p95_ns": 2274,
+      "max_ns": 16320
+    },
+    "adder_32bit": {
+      "repeats": 1001,
+      "median_ns": 1836,
+      "mean_ns": 2121.4525474525476,
+      "min_ns": 1684,
+      "p95_ns": 2185,
+      "max_ns": 93951
+    },
+    "traffic_light": {
+      "repeats": 1001,
+      "median_ns": 2222,
+      "mean_ns": 2479.074925074925,
+      "min_ns": 2035,
+      "p95_ns": 2675,
+      "max_ns": 94668
+    },
+    "unknown_only": {
+      "repeats": 1001,
+      "median_ns": 1099,
+      "mean_ns": 1169.4475524475524,
+      "min_ns": 1003,
+      "p95_ns": 1274,
+      "max_ns": 29900
+    },
+    "changed_environment": {
+      "repeats": 1001,
+      "median_ns": 2578,
+      "mean_ns": 2875.5164835164837,
+      "min_ns": 2357,
+      "p95_ns": 3076,
+      "max_ns": 106947
+    },
+    "all_fail": {
+      "repeats": 1001,
+      "median_ns": 1153,
+      "mean_ns": 1249.5094905094904,
+      "min_ns": 1031,
+      "p95_ns": 1355,
+      "max_ns": 37141
+    },
+    "pass_outside_required_scope": {
+      "repeats": 1001,
+      "median_ns": 1478,
+      "mean_ns": 1627.040959040959,
+      "min_ns": 1361,
+      "p95_ns": 1770,
+      "max_ns": 65289
+    }
+  },
+  "student": {
+    "adder_8bit": {
+      "repeats": 1001,
+      "median_ns": 1862,
+      "mean_ns": 1982.085914085914,
+      "min_ns": 1671,
+      "p95_ns": 2287,
+      "max_ns": 13149
+    },
+    "adder_32bit": {
+      "repeats": 1001,
+      "median_ns": 2894,
+      "mean_ns": 3224.04995004995,
+      "min_ns": 2688,
+      "p95_ns": 3431,
+      "max_ns": 99341
+    },
+    "traffic_light": {
+      "repeats": 1001,
+      "median_ns": 1860,
+      "mean_ns": 2078.5824175824177,
+      "min_ns": 1677,
+      "p95_ns": 2225,
+      "max_ns": 71678
+    },
+    "unknown_only": {
+      "repeats": 1001,
+      "median_ns": 2426,
+      "mean_ns": 2544.98001998002,
+      "min_ns": 2250,
+      "p95_ns": 2754,
+      "max_ns": 36692
+    },
+    "changed_environment": {
+      "repeats": 1001,
+      "median_ns": 1192,
+      "mean_ns": 1299.1458541458542,
+      "min_ns": 1071,
+      "p95_ns": 1436,
+      "max_ns": 36378
+    },
+    "all_fail": {
+      "repeats": 1001,
+      "median_ns": 2207,
+      "mean_ns": 2531.075924075924,
+      "min_ns": 2052,
+      "p95_ns": 3127,
+      "max_ns": 97458
+    },
+    "pass_outside_required_scope": {
+      "repeats": 1001,
+      "median_ns": 2133,
+      "mean_ns": 2435.068931068931,
+      "min_ns": 1981,
+      "p95_ns": 2607,
+      "max_ns": 101894
+    }
+  }
+}
