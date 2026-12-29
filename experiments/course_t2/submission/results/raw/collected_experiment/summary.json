@@ -1,0 +1,133 @@
+{
+  "mode": "record_replay",
+  "environment": {
+    "python": "3.11.17",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+  },
+  "inputs": {
+    "records": "../../../results/raw/collected/records.json",
+    "records_sha256": "6e91a2a9f22989d1b2337587f9cdb69f318b039c88de19571fcf84b9b9a95f3c",
+    "impl": "my_method.py",
+    "impl_sha256": "2ea8227f75db88c3f23652cc24c2442c4928c2fdd7de238e08c875cd77e51ce2"
+  },
+  "config": {
+    "timing_repeats": 1000
+  },
+  "results": {
+    "latest_verified": {
+      "groups": 7,
+      "groups_with_verified_pass_available": 4,
+      "accepted": 4,
+      "false_accept": 0,
+      "lost_pass": 0,
+      "verification_requests": 25,
+      "repeated_identity_requests": 5,
+      "policy_replay_ns": 28326,
+      "strategy_errors": 0
+    },
+    "last_candidate_control": {
+      "groups": 7,
+      "groups_with_verified_pass_available": 4,
+      "accepted": 2,
+      "false_accept": 0,
+      "lost_pass": 2,
+      "verification_requests": 25,
+      "repeated_identity_requests": 5,
+      "policy_replay_ns": 21421,
+      "strategy_errors": 0
+    },
+    "student": {
+      "groups": 7,
+      "groups_with_verified_pass_available": 4,
+      "accepted": 4,
+      "false_accept": 0,
+      "lost_pass": 0,
+      "verification_requests": 15,
+      "repeated_identity_requests": 0,
+      "policy_replay_ns": 31059,
+      "strategy_errors": 0
+    }
+  },
+  "by_origin": {
+    "synthetic": {
+      "latest_verified": {
+        "groups": 4,
+        "groups_with_verified_pass_available": 1,
+        "accepted": 1,
+        "false_accept": 0,
+        "lost_pass": 0,
+        "verification_requests": 13,
+        "repeated_identity_requests": 2,
+        "policy_replay_ns": 10386,
+        "strategy_errors": 0
+      },
+      "last_candidate_control": {
+        "groups": 4,
+        "groups_with_verified_pass_available": 1,
+        "accepted": 1,
+        "false_accept": 0,
+        "lost_pass": 0,
+        "verification_requests": 13,
+        "repeated_identity_requests": 2,
+        "policy_replay_ns": 10115,
+        "strategy_errors": 0
+      },
+      "student": {
+        "groups": 4,
+        "groups_with_verified_pass_available": 1,
+        "accepted": 1,
+        "false_accept": 0,
+        "lost_pass": 0,
+        "verification_requests": 8,
+        "repeated_identity_requests": 0,
+        "policy_replay_ns": 15099,
+        "strategy_errors": 0
+      }
+    },
+    "tool": {
+      "latest_verified": {
+        "groups": 3,
+        "groups_with_verified_pass_available": 3,
+        "accepted": 3,
+        "false_accept": 0,
+        "lost_pass": 0,
+        "verification_requests": 12,
+        "repeated_identity_requests": 3,
+        "policy_replay_ns": 17940,
+        "strategy_errors": 0
+      },
+      "last_candidate_control": {
+        "groups": 3,
+        "groups_with_verified_pass_available": 3,
+        "accepted": 1,
+        "false_accept": 0,
+        "lost_pass": 2,
+        "verification_requests": 12,
+        "repeated_identity_requests": 3,
+        "policy_replay_ns": 11306,
+        "strategy_errors": 0
+      },
+      "student": {
+        "groups": 3,
+        "groups_with_verified_pass_available": 3,
+        "accepted": 3,
+        "false_accept": 0,
+        "lost_pass": 0,
+        "verification_requests": 7,
+        "repeated_identity_requests": 0,
+        "policy_replay_ns": 15960,
+        "strategy_errors": 0
+      }
+    }
+  },
+  "comparison": {
+    "estimated_requests_avoided": 10,
+    "meets_course_improvement": true
+  },
+  "tool_time_analysis": {
+    "total_baseline_tool_elapsed_ns": 108449392,
+    "total_strategy_tool_elapsed_ns": 61443353,
+    "total_saved_tool_elapsed_ns": 47006039,
+    "note": "replay of measured per-candidate elapsed_ns from collect.py"
+  }
+}

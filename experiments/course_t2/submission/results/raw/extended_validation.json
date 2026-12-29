@@ -1,0 +1,21 @@
+{
+  "config": {
+    "seed": 20261229,
+    "templates": 5,
+    "max_length": 7,
+    "exhaustive_groups": 97655,
+    "random_groups": 5000
+  },
+  "checked_groups": 102655,
+  "failures": [],
+  "elapsed_seconds": 2.77,
+  "invariants": [
+    "no strategy_error",
+    "false_accept == 0",
+    "lost_pass == 0",
+    "accepted == bool(eligible_passing_candidates)",
+    "verification_requests <= latest_verified.verification_requests",
+    "repeated_identity_requests == 0",
+    "reason non-empty"
+  ]
+}

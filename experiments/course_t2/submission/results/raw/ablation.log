@@ -1,0 +1,46 @@
+{
+  "records": "/home/dengyunjiang/人工智能辅助电路设计/题目二形式C_项目/r3e-course/experiments/course_t2/fixtures/records.json",
+  "results": {
+    "baseline": {
+      "accepted": 4,
+      "false_accept": 0,
+      "lost_pass": 0,
+      "verification_requests": 25,
+      "repeated_identity_requests": 5,
+      "strategy_errors": 0
+    },
+    "scope_only": {
+      "accepted": 4,
+      "false_accept": 0,
+      "lost_pass": 0,
+      "verification_requests": 22,
+      "repeated_identity_requests": 5,
+      "strategy_errors": 0
+    },
+    "cache_only": {
+      "accepted": 4,
+      "false_accept": 0,
+      "lost_pass": 0,
+      "verification_requests": 20,
+      "repeated_identity_requests": 0,
+      "strategy_errors": 0
+    },
+    "cache_scope_latest": {
+      "accepted": 4,
+      "false_accept": 0,
+      "lost_pass": 0,
+      "verification_requests": 17,
+      "repeated_identity_requests": 0,
+      "strategy_errors": 0
+    },
+    "full": {
+      "accepted": 4,
+      "false_accept": 0,
+      "lost_pass": 0,
+      "verification_requests": 15,
+      "repeated_identity_requests": 0,
+      "strategy_errors": 0
+    }
+  }
+}
+
