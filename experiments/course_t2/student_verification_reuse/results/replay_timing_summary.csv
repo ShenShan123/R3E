@@ -1,0 +1,13 @@
+﻿scope,method,repeats,median_ns,q1_ns,q3_ns,iqr_ns
+all,latest_verified,100,19750.0,19200.0,21500.0,2300.0
+all,student,100,41800.0,39950.0,47100.0,7150.0
+all,guarded_tiered,100,42050.0,40250.0,47850.0,7600.0
+all,reuse_disabled,100,41750.0,40400.0,49050.0,8650.0
+tool,latest_verified,100,10000.0,9700.0,10850.0,1150.0
+tool,student,100,17850.0,17100.0,20050.0,2950.0
+tool,guarded_tiered,100,18100.0,17200.0,20250.0,3050.0
+tool,reuse_disabled,100,17050.0,16500.0,19950.0,3450.0
+synthetic,latest_verified,100,9800.0,9500.0,10600.0,1100.0
+synthetic,student,100,23750.0,22650.0,27400.0,4750.0
+synthetic,guarded_tiered,100,23900.0,23000.0,26750.0,3750.0
+synthetic,reuse_disabled,100,24650.0,23700.0,28150.0,4450.0

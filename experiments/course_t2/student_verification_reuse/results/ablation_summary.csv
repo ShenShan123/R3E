@@ -1,0 +1,6 @@
+﻿mode,skip_out_of_scope,reuse_results,failure_cache,accepted,false_accept,lost_pass,total_requests,tool_requests,synthetic_requests,repeated_identity_requests,requests_saved,reduction_pct
+baseline_off,False,False,never,4,0,0,25,12,13,5,0,0.0
+scope_only,True,False,never,4,0,0,22,12,10,5,3,12.0
+reuse_only,False,True,always,4,0,0,20,9,11,0,5,20.0
+guarded_tiered,True,True,guarded,4,0,0,19,10,9,2,6,24.0
+strict_full,True,True,always,4,0,0,17,9,8,0,8,32.0

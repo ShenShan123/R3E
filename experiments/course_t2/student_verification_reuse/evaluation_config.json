@@ -1,0 +1,10 @@
+{
+  "course_commit": "7d00194161f6fc27c47d6c614c3a4e17bd627706",
+  "records": "fixtures/records.json",
+  "teacher_tool_runs": "teacher_results/tool_runs.json",
+  "baseline_method": "latest_verified",
+  "reuse_module": "my_method.py",
+  "no_reuse_module": "no_reuse.py",
+  "minimal_example": "examples/minimal.json",
+  "timing": {"warmup": 10, "repeats": 100}
+}

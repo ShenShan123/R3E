@@ -1,0 +1,25 @@
+test_fixed_budget_three_preserves_more_passing_groups_than_baseline (test_course_integration.OfficialScorerTests.test_fixed_budget_three_preserves_more_passing_groups_than_baseline) ... ok
+test_public_groups_meet_the_form_c_improvement_requirements (test_course_integration.OfficialScorerTests.test_public_groups_meet_the_form_c_improvement_requirements) ... ok
+test_unknown_retries_then_verified_pass_is_reused_by_scorer (test_course_integration.OfficialScorerTests.test_unknown_retries_then_verified_pass_is_reused_by_scorer) ... ok
+test_all_unknown_results_leave_no_verified_pass_with_recommendation (test_my_method.VerificationReuseTests.test_all_unknown_results_leave_no_verified_pass_with_recommendation) ... ok
+test_budget_reserve_novel_beats_fifo_under_unknown_retry (test_my_method.VerificationReuseTests.test_budget_reserve_novel_beats_fifo_under_unknown_retry) ... ok
+test_cache_does_not_cross_sequences (test_my_method.VerificationReuseTests.test_cache_does_not_cross_sequences) ... ok
+test_conclusive_compilation_and_functional_failures_are_reused (test_my_method.VerificationReuseTests.test_conclusive_compilation_and_functional_failures_are_reused) ... ok
+test_disable_reuse_restores_verification_of_every_candidate (test_my_method.VerificationReuseTests.test_disable_reuse_restores_verification_of_every_candidate) ... ok
+test_first_failure_followed_by_pass_selects_the_pass (test_my_method.VerificationReuseTests.test_first_failure_followed_by_pass_selects_the_pass) ... ok
+test_guarded_mode_recovers_flaky_functional_fail_but_still_reuses_after_pass (test_my_method.VerificationReuseTests.test_guarded_mode_recovers_flaky_functional_fail_but_still_reuses_after_pass)
+Guarded risk-tiered caching retries functional_fail before a pass, then reuses after. ... ok
+test_guarded_mode_still_reuses_deterministic_compile_fail (test_my_method.VerificationReuseTests.test_guarded_mode_still_reuses_deterministic_compile_fail) ... ok
+test_later_failures_do_not_replace_a_verified_pass (test_my_method.VerificationReuseTests.test_later_failures_do_not_replace_a_verified_pass) ... ok
+test_latest_passing_identity_can_refer_to_an_earlier_witness (test_my_method.VerificationReuseTests.test_latest_passing_identity_can_refer_to_an_earlier_witness) ... ok
+test_next_try_recommendation_prioritizes_oos_over_compile_fail (test_my_method.VerificationReuseTests.test_next_try_recommendation_prioritizes_oos_over_compile_fail) ... ok
+test_out_of_scope_candidates_are_skipped_by_default_and_never_accepted (test_my_method.VerificationReuseTests.test_out_of_scope_candidates_are_skipped_by_default_and_never_accepted) ... ok
+test_out_of_scope_verified_when_prefilter_disabled (test_my_method.VerificationReuseTests.test_out_of_scope_verified_when_prefilter_disabled) ... ok
+test_pass_under_the_wrong_tests_cannot_be_accepted (test_my_method.VerificationReuseTests.test_pass_under_the_wrong_tests_cannot_be_accepted) ... ok
+test_repeated_pass_uses_a_directly_verified_witness (test_my_method.VerificationReuseTests.test_repeated_pass_uses_a_directly_verified_witness) ... ok
+test_unknown_results_are_retried_under_the_same_identity (test_my_method.VerificationReuseTests.test_unknown_results_are_retried_under_the_same_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.003s
+
+OK

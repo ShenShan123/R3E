@@ -1,0 +1,13 @@
+﻿scenario,budget,strategy,selected_id,status,accepted,false_accept,lost_pass,verification_requests
+flaky_functional_fail_then_pass,unlimited,baseline_fifo,f2_pass,pass,1,0,0,3
+flaky_functional_fail_then_pass,unlimited,reuse_only_fifo,,no_verified_pass,0,0,1,2
+flaky_functional_fail_then_pass,unlimited,guarded_reserve_novel,f2_pass,pass,1,0,0,3
+flaky_functional_fail_then_pass,unlimited,strict_reserve_novel,,no_verified_pass,0,0,1,2
+budget2_unknown_retry_vs_novel_pass,2,baseline_fifo,,no_verified_pass,0,0,1,2
+budget2_unknown_retry_vs_novel_pass,2,reuse_only_fifo,,no_verified_pass,0,0,1,2
+budget2_unknown_retry_vs_novel_pass,2,guarded_reserve_novel,novel_pass,pass,1,0,0,2
+budget2_unknown_retry_vs_novel_pass,2,strict_reserve_novel,novel_pass,pass,1,0,0,2
+budget2_oos_flood_then_novel_pass,2,baseline_fifo,,no_verified_pass,0,0,1,2
+budget2_oos_flood_then_novel_pass,2,reuse_only_fifo,,no_verified_pass,0,0,1,2
+budget2_oos_flood_then_novel_pass,2,guarded_reserve_novel,real_pass,pass,1,0,0,2
+budget2_oos_flood_then_novel_pass,2,strict_reserve_novel,real_pass,pass,1,0,0,2
