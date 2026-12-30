@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "group_id": "constructed_pass_repeat_regression",
+      "origin": "synthetic",
+      "required": {
+        "tests_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "config_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      "candidates": [
+        {
+          "candidate_id": "verified",
+          "rtl_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "tests_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+          "config_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+          "status": "pass"
+        },
+        {
+          "candidate_id": "repeat",
+          "rtl_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "tests_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+          "config_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+          "status": "pass"
+        },
+        {
+          "candidate_id": "regression",
+          "rtl_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "tests_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+          "config_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+          "status": "functional_fail"
+        }
+      ]
+    }
+  ]
+}

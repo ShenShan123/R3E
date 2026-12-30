@@ -1,0 +1,10 @@
+﻿scope,method,groups,groups_with_verified_pass_available,accepted,false_accept,lost_pass,verification_requests,repeated_identity_requests,policy_replay_ns,strategy_errors
+all,latest_verified,7,4,4,0,0,25,5,43200,0
+all,last_candidate_control,7,4,2,0,2,25,5,20900,0
+all,student,7,4,4,0,0,17,0,79300,0
+synthetic,latest_verified,4,1,1,0,0,13,2,14200,0
+synthetic,last_candidate_control,4,1,1,0,0,13,2,9800,0
+synthetic,student,4,1,1,0,0,8,0,44300,0
+tool,latest_verified,3,3,3,0,0,12,3,29000,0
+tool,last_candidate_control,3,3,1,0,2,12,3,11100,0
+tool,student,3,3,3,0,0,9,0,35000,0

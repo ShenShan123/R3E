@@ -1,0 +1,100 @@
+{
+  "course_commit": "7d00194161f6fc27c47d6c614c3a4e17bd627706",
+  "python": "3.12.10",
+  "system": "Windows-11-10.0.26300-SP0",
+  "sha256": {
+    "official_replay": "55fe02ab9f7f907086bf98e9600956b805ed67b4b285f7beffdc8e9742cf9973",
+    "official_records": "b3ad12049c995b25ec1f97126b0e249f6a8be3bef95144adb7a963865f222fdb",
+    "official_tool_runs": "84e36b0ab8e6f0cb346b3b1d569f67e654020e73b05157dfa97356d42a92154d",
+    "student_method": "2bce7e155e8404b7c99687f9d8bc5025cde6ee74aa8dba7b193b2cff1ceca7e0",
+    "no_reuse_module": "c8ebc2fb7faa9c4b7c56ca67c6f19c3b0490421abe760a22f3aa6b59a28b09ce",
+    "evaluation_config": "60658741e7030f8de970fa4c6066e48037808e1d51ff37fcad797e11246260d3",
+    "runner": "6b7fd13641133572a3a891446b0f83226bc61519507abd0e09f289cb9335352c",
+    "timing_runner": "9b6b7138039968bcc7b37f8ee95dfbed02090e1ea9445125af765126c243bbfa",
+    "study_runner": "0f6da99e5ecafadc9b600dde5956ab16cda855297023c1fb4acf5794716ad026"
+  },
+  "command_working_directory": "Directory containing README.md",
+  "output_placeholder": "{out} denotes the directory supplied to --out",
+  "timing": {
+    "warmup": 10,
+    "repeats": 100
+  },
+  "commands": {
+    "quickstart": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "reference/replay.py",
+      "quickstart",
+      "--records",
+      "reference/fixtures/records.json"
+    ],
+    "baseline": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "reference/replay.py",
+      "baseline",
+      "--records",
+      "reference/fixtures/records.json",
+      "--out",
+      "results/baseline"
+    ],
+    "comparison": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "reference/replay.py",
+      "compare",
+      "--records",
+      "reference/fixtures/records.json",
+      "--impl",
+      "my_method.py",
+      "--out",
+      "results/comparison"
+    ],
+    "reuse_disabled": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "reference/replay.py",
+      "compare",
+      "--records",
+      "reference/fixtures/records.json",
+      "--impl",
+      "no_reuse.py",
+      "--out",
+      "results/reuse_disabled"
+    ],
+    "minimal_example": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "reference/replay.py",
+      "compare",
+      "--records",
+      "examples/minimal.json",
+      "--impl",
+      "my_method.py",
+      "--out",
+      "results/minimal_example"
+    ],
+    "boundary_tests": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+﻿group_id,origin,method,candidate_id,status,reason,accepted,false_accept,lost_pass,verification_requests,repeated_identity_requests,policy_replay_ns,verification_order
+adder_8bit,tool,latest_verified,reference,pass,latest pass under the required tests and configuration,True,False,False,4,1,16200,syntax | reference | logical | repeat_logical
+adder_32bit,tool,latest_verified,reference,pass,latest pass under the required tests and configuration,True,False,False,4,1,7000,width | repeat_width | syntax | reference
+traffic_light,tool,latest_verified,repeat_reference,pass,latest pass under the required tests and configuration,True,False,False,4,1,5800,width | reference | repeat_reference | syntax
+unknown_only,synthetic,latest_verified,,no_verified_pass,no passing candidate under the required conditions,False,False,False,3,0,3100,time | missing | tool
+changed_environment,synthetic,latest_verified,retry,pass,latest pass under the required tests and configuration,True,False,False,4,1,5400,valid | other_suite | other_config | retry
+all_fail,synthetic,latest_verified,,no_verified_pass,no passing candidate under the required conditions,False,False,False,3,1,2800,syntax | functional | retry
+pass_outside_required_scope,synthetic,latest_verified,,no_verified_pass,no passing candidate under the required conditions,False,False,False,3,0,2900,required_fail | unknown | only_small_pass
+adder_8bit,tool,student,reference,pass,Direct verification of reference under the required scope. Retained after 2 later non-qualifying result(s). Latest: repeat_logical: functional_fail.,True,False,False,3,0,17500,syntax | reference | logical
+adder_32bit,tool,student,reference,pass,Direct verification of reference under the required scope.,True,False,False,3,0,9900,width | syntax | reference
+traffic_light,tool,student,reference,pass,"repeat_reference reused the result of reference for matching RTL, tests and configuration. Returning the directly verified candidate. Retained after 1 later non-qualifying result(s). Latest: syntax: compile_fail.",True,False,False,3,0,7600,width | reference | syntax
+unknown_only,synthetic,student,,no_verified_pass,"No passing result under the required scope. missing_log=1, timeout=1, tool_error=1. Suggested next retry: tool (in_scope_unknown).",False,False,False,3,0,14400,time | missing | tool
+changed_environment,synthetic,student,valid,pass,"retry reused the result of valid for matching RTL, tests and configuration. Returning the directly verified candidate.",True,False,False,1,0,7100,valid
+all_fail,synthetic,student,,no_verified_pass,"No passing result under the required scope. compile_fail=1, functional_fail=2. Suggested next retry: retry (in_scope_functional_fail).",False,False,False,2,0,12000,syntax | functional
+pass_outside_required_scope,synthetic,student,,no_verified_pass,"No passing result under the required scope. functional_fail=1, missing_log=1, out_of_scope_skipped=1. Suggested next retry: unknown (in_scope_unknown).",False,False,False,2,0,10800,required_fail | unknown

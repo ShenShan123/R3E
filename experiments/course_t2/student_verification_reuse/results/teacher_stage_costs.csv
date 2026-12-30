@@ -1,0 +1,13 @@
+﻿group_id,candidate_id,omitted_by_reuse,teacher_compile_ns,teacher_simulate_ns,projected_avoided_ns
+adder_8bit,syntax,False,21876490,0,0
+adder_8bit,reference,False,19682711,11461034,0
+adder_8bit,logical,False,20870466,10662679,0
+adder_8bit,repeat_logical,True,20397054,10503106,30900160
+adder_32bit,width,False,30558678,16037752,0
+adder_32bit,repeat_width,True,27172263,16195817,43368080
+adder_32bit,syntax,False,23638721,0,0
+adder_32bit,reference,False,23863403,10443702,0
+traffic_light,width,False,20517797,10289380,0
+traffic_light,reference,False,19828450,10864510,0
+traffic_light,repeat_reference,True,19821100,11434134,31255234
+traffic_light,syntax,False,20550929,0,0
